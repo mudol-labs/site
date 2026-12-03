@@ -75,6 +75,7 @@
   .app-head h3 { margin: 0; font-size: 1.45rem; letter-spacing: -.01em; line-height: 1.25 }
   .app-head .sub { color: var(--muted); font-size: .95rem }
   .app .lead { margin: 0 0 1.25rem; font-size: 1.05rem }
+  .app + .app { margin-top: 24px }
   .features { margin: 0 0 1.75rem; padding: 0; list-style: none; display: grid; gap: .55rem }
   .features li { display: flex; gap: .65rem; color: var(--muted) }
   .features li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: .62em; border-radius: 50%; background: var(--amber) }
@@ -159,6 +160,47 @@
       <article class="app">
         <div>
           <div class="app-head">
+            <img src="assets/sleep-icon.png" alt="" width="72" height="72">
+            <div>
+              <h3 data-en>SleepSonar</h3><h3 data-ko>슬립소나</h3>
+              <div class="sub" data-en>Sleep &amp; snore recorder</div><div class="sub" data-ko>코골이·잠꼬대 수면 기록</div>
+            </div>
+          </div>
+          <p class="lead" data-en>Leave your phone by the bed and tap "Go to sleep". In the morning, listen back to your snoring and sleep talk and see why your night scored the way it did.</p>
+          <p class="lead" data-ko>폰을 머리맡에 두고 "자러 가기"만 누르세요. 아침에 코골이·잠꼬대를 다시 들어보고, 지난밤 점수가 왜 그렇게 나왔는지 알려줘요.</p>
+          <ul class="features" data-en>
+            <li><span><b>Snore &amp; sleep talk</b> clips to listen to in the morning</span></li>
+            <li><span><b>Sleep score</b> 0–100 with the reasons</span></li>
+            <li><span><b>Smart alarm</b> wakes you in light sleep</span></li>
+            <li><span><b>Weekly patterns</b> and Health Connect</span></li>
+          </ul>
+          <ul class="features" data-ko>
+            <li><span>아침에 들어보는 <b>코골이·잠꼬대</b> 클립</span></li>
+            <li><span>이유까지 알려주는 <b>0~100점 수면 점수</b></span></li>
+            <li><span>얕은 잠에 맞춰 깨우는 <b>스마트 알람</b></span></li>
+            <li><span><b>주간 패턴</b>과 Health Connect 연동</span></li>
+          </ul>
+          <div class="badges">
+            <a class="btn play" href="https://play.google.com/store/apps/details?id=com.mudol.sleep" rel="noopener" data-en>Get it on Google Play</a>
+            <a class="btn play" href="https://play.google.com/store/apps/details?id=com.mudol.sleep&amp;hl=ko" rel="noopener" data-ko>Google Play에서 받기</a>
+            <a class="btn ghost" href="sleep/privacy.html"><span data-en>Privacy policy</span><span data-ko>개인정보처리방침</span></a>
+          </div>
+        </div>
+        <div class="shots" tabindex="0" aria-label="SleepSonar screenshots">
+          <img data-en src="assets/sleep-en-1.webp" alt="Morning sleep report" width="432" height="768" loading="lazy">
+          <img data-en src="assets/sleep-en-2.webp" alt="Snoring and sleep talk clips" width="432" height="768" loading="lazy">
+          <img data-en src="assets/sleep-en-3.webp" alt="Smart alarm" width="432" height="768" loading="lazy">
+          <img data-en src="assets/sleep-en-4.webp" alt="Weekly history" width="432" height="768" loading="lazy">
+          <img data-ko src="assets/sleep-ko-1.webp" alt="아침 수면 리포트" width="432" height="768" loading="lazy">
+          <img data-ko src="assets/sleep-ko-2.webp" alt="코골이·잠꼬대 클립" width="432" height="768" loading="lazy">
+          <img data-ko src="assets/sleep-ko-3.webp" alt="스마트 알람" width="432" height="768" loading="lazy">
+          <img data-ko src="assets/sleep-ko-4.webp" alt="주간 기록" width="432" height="768" loading="lazy">
+        </div>
+      </article>
+
+      <article class="app">
+        <div>
+          <div class="app-head">
             <img src="assets/camrescue-icon.png" alt="" width="72" height="72">
             <div>
               <h3 data-en>CamRescue</h3><h3 data-ko>찰나 카메라</h3>
@@ -198,6 +240,47 @@
           <img data-ko src="assets/camrescue-ko-4.jpg" alt="첫 실행 안내" width="432" height="768" loading="lazy">
         </div>
       </article>
+
+      <article class="app">
+        <div>
+          <div class="app-head">
+            <img src="assets/hypeboard-icon.png" alt="" width="72" height="72">
+            <div>
+              <h3 data-en>Hypeboard</h3><h3 data-ko>하이프보드</h3>
+              <div class="sub" data-en>Concert LED banner</div><div class="sub" data-ko>콘서트 응원 LED 전광판</div>
+            </div>
+          </div>
+          <p class="lead" data-en>Type a message and your phone becomes a bright scrolling LED sign for concerts, games and airport pickups. No ads pop up while you cheer.</p>
+          <p class="lead" data-ko>문구만 입력하면 폰이 콘서트·야구장·공항 마중용 LED 전광판이 돼요. 응원하다 광고가 튀어나오지 않아요.</p>
+          <ul class="features" data-en>
+            <li><span><b>Live preview</b> while you type</span></li>
+            <li><span><b>Styles</b>: neon, LED dots, retro, rainbow</span></li>
+            <li><span><b>Stage mode</b>: full screen, max brightness, lock</span></li>
+            <li><span><b>Free</b>: no subscription, no sign-up</span></li>
+          </ul>
+          <ul class="features" data-ko>
+            <li><span>입력하는 동안 바로 움직이는 <b>미리보기</b></span></li>
+            <li><span>네온·LED 도트·레트로·무지개 <b>스타일</b></span></li>
+            <li><span>전체 화면·밝기 최대·잠금 <b>무대 모드</b></span></li>
+            <li><span>구독·가입 없이 <b>무료</b></span></li>
+          </ul>
+          <div class="badges">
+            <a class="btn play" href="https://play.google.com/store/apps/details?id=com.mudol.hypeboard" rel="noopener" data-en>Get it on Google Play</a>
+            <a class="btn play" href="https://play.google.com/store/apps/details?id=com.mudol.hypeboard&amp;hl=ko" rel="noopener" data-ko>Google Play에서 받기</a>
+            <a class="btn ghost" href="hypeboard/privacy.html"><span data-en>Privacy policy</span><span data-ko>개인정보처리방침</span></a>
+          </div>
+        </div>
+        <div class="shots" tabindex="0" aria-label="Hypeboard screenshots">
+          <img data-en src="assets/hypeboard-en-1.webp" alt="LED banner on stage" width="432" height="768" loading="lazy">
+          <img data-en src="assets/hypeboard-en-2.webp" alt="Editing a message" width="432" height="768" loading="lazy">
+          <img data-en src="assets/hypeboard-en-3.webp" alt="Choosing a style" width="432" height="768" loading="lazy">
+          <img data-en src="assets/hypeboard-en-4.webp" alt="Fine tuning" width="432" height="768" loading="lazy">
+          <img data-ko src="assets/hypeboard-ko-1.webp" alt="무대 위 LED 전광판" width="432" height="768" loading="lazy">
+          <img data-ko src="assets/hypeboard-ko-2.webp" alt="문구 입력" width="432" height="768" loading="lazy">
+          <img data-ko src="assets/hypeboard-ko-3.webp" alt="스타일 고르기" width="432" height="768" loading="lazy">
+          <img data-ko src="assets/hypeboard-ko-4.webp" alt="세부 조정" width="432" height="768" loading="lazy">
+        </div>
+      </article>
     </div>
   </section>
 
@@ -215,8 +298,8 @@
         <div class="principle">
           <div class="dot" style="background:linear-gradient(135deg,var(--violet),var(--cyan))"></div>
           <h3 data-en>Your data stays yours</h3><h3 data-ko>데이터는 폰에</h3>
-          <p data-en>We collect as little as possible. CamRescue works fully offline.</p>
-          <p data-ko>최소한만 다뤄요. 찰나 카메라는 인터넷을 아예 쓰지 않아요.</p>
+          <p data-en>We collect as little as possible. Our three apps don't ask for internet access, so what you record stays on your phone.</p>
+          <p data-ko>최소한만 다뤄요. 세 앱 모두 인터넷 권한이 없어서 기록은 폰 안에만 남아요.</p>
         </div>
         <div class="principle">
           <div class="dot" style="background:linear-gradient(135deg,var(--cyan),var(--orange))"></div>
