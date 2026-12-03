@@ -1,0 +1,72 @@
+{
+  "lang_name": "Dansk",
+  "lang_switch_label": "Sprog",
+  "title": "Sådan optager du din snorken og søvntale på Android",
+  "meta_description": "Snorker du eller taler du i søvne? Optag det med din Android-telefon: hvor den skal ligge, hvordan du lytter om morgenen, og hvordan du ser mønstre.",
+  "og_title": "Sådan optager du din snorken og søvntale på Android",
+  "og_description": "Hvor telefonen skal ligge, hvordan du lytter om morgenen, og hvordan du finder mønstre efter nogle nætter.",
+  "h1_main": "Optag din snorken og søvntale",
+  "h1_accent": "på Android",
+  "intro": [
+    "Før du spørger din partner „Snorker jeg?“ eller „Talte jeg i søvne?“, kan du tjekke det selv. En Android-telefon kan optage hele natten, og om morgenen kan du lytte efter.",
+    "Gør det i denne rækkefølge, så får du en klar optagelse allerede første nat."
+  ],
+  "howto_name": "Sådan optager du din snorken og søvntale med en Android-telefon",
+  "howto_description": "Optag snorken og søvntale natten over med en Android-telefon, lyt om morgenen og find mønstre over flere nætter.",
+  "steps": [
+    {
+      "title": "Læg telefonen tæt på dit hoved",
+      "body": "Placér den <b>inden for ca. 1 m</b> fra dit hoved, på natbordet eller madrassen, med skærmen opad, så mikrofonen ikke er under dynen. Den optager hele natten, så <b>lad den sidde i opladeren</b>."
+    },
+    {
+      "title": "Dæmp støjen i rummet",
+      "body": "Ventilatorer, luftrensere og tv kan overdøve snorken. Sluk dem eller flyt dem væk, hvis du kan. Slå <b>Forstyr ikke</b> til, så notifikationer ikke vækker dig."
+    },
+    {
+      "title": "Start optagelsen og sov",
+      "body": "Åbn en søvnoptager-app og start den lige før du sover. I SleepSonar trykker du bare på <b>Tid til at sove</b>. En almindelig diktafon virker også, men så skal du lede i en 8 timer lang fil."
+    },
+    {
+      "title": "Lyt til klippene om morgenen",
+      "body": "Søvnoptager-apps gemmer kun de støjende øjeblikke som <b>korte klip</b>, så du kan hoppe direkte til snorken og søvntale. Tjek, hvornår det skete, og hvor længe."
+    },
+    {
+      "title": "Gentag i nogle nætter og find mønstre",
+      "body": "Én nat er ikke nok. Optag i <b>flere nætter</b>, og skriv ned, hvad der var anderledes, fx alkohol, koffein, sen træning eller sovestilling. Så begynder du at se, hvilke nætter der er værst."
+    }
+  ],
+  "note": "Bemærk: Optage-apps på telefonen er ikke medicinsk udstyr og kan ikke diagnosticere eller behandle søvnforstyrrelser. Hvis du bemærker vejrtrækningspauser eller kraftig træthed i løbet af dagen, så tal med en sundhedsperson.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Optager af snorken og søvntale",
+  "cta_title": "Fra optagelse til morgenrapport",
+  "cta_intro": "<b>SleepSonar</b> lytter natten over efter snorken, søvntale og hoste, når du trykker på „Tid til at sove“, og viser om morgenen klip til afspilning og en søvnscore.",
+  "features": [
+    "<b>Klip af snorken og søvntale</b>: kun de støjende øjeblikke, klar til afspilning om morgenen.",
+    "<b>Søvnscore 0–100</b> med begrundelserne bag.",
+    "<b>Smart alarm</b>, der vækker dig i et let søvnøjeblik inden for dit vågnevindue.",
+    "Ingen reklamer, ingen konto. Optagelser bliver på din telefon, og du bestemmer, hvor længe klip gemmes."
+  ],
+  "cta_note": "SleepSonar er ikke medicinsk udstyr og diagnosticerer eller behandler ikke nogen tilstand.",
+  "play_button": "Hent på Google Play",
+  "video_title": "Introvideo til SleepSonar",
+  "faq_title": "Ofte stillede spørgsmål",
+  "faq": [
+    {
+      "q": "Bliver mine optagelser uploadet til en server?",
+      "a": "SleepSonar sender aldrig optagelser til en server; de bliver på din telefon. Den nuværende version bruger ikke engang internettilladelsen."
+    },
+    {
+      "q": "Dræner det ikke batteriet eller fylder lageret at optage hele natten?",
+      "a": "Mikrofonen bruger batteri hele natten, så lad telefonen sidde i opladeren. SleepSonar gemmer kun korte klip af de støjende øjeblikke og lader dig vælge, hvor længe de gemmes, så lageret fylder lidt."
+    },
+    {
+      "q": "Optager den også min partners snorken?",
+      "a": "En telefon kan ikke høre, hvem lyden kommer fra, så lyde fra alle i rummet kan blive optaget. Er telefonen tættere på dit hoved, bliver dine egne lyde højere."
+    },
+    {
+      "q": "Hvorfor bruge en søvnoptager-app i stedet for en diktafon?",
+      "a": "En diktafon giver én fil på 8 timer, du skal søge i. En søvnoptager-app gemmer kun snorken og søvntale som klip og opsummerer, hvornår og hvor ofte det skete."
+    }
+  ],
+  "back_home": "Tilbage til Mudol Labs"
+}

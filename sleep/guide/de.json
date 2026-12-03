@@ -1,0 +1,72 @@
+{
+  "lang_name": "Deutsch",
+  "lang_switch_label": "Sprache",
+  "title": "Schnarchen und Schlafsprechen mit dem Android-Handy aufnehmen",
+  "meta_description": "Schnarchst du oder sprichst im Schlaf? Mit dem Android-Handy aufnehmen: wo es hingehört, wie du morgens zuhörst und wie du Muster erkennst.",
+  "og_title": "Schnarchen und Schlafsprechen mit dem Android-Handy aufnehmen",
+  "og_description": "Wo das Handy liegen sollte, wie du morgens zuhörst und wie du nach ein paar Nächten Muster erkennst.",
+  "h1_main": "Schnarchen und Schlafsprechen aufnehmen",
+  "h1_accent": "mit dem Android-Handy",
+  "intro": [
+    "Bevor du deinen Partner fragst „Schnarche ich?“ oder „Habe ich im Schlaf geredet?“, kannst du es selbst prüfen. Ein Android-Handy nimmt die ganze Nacht auf, und morgens hörst du es dir an.",
+    "Richte alles in dieser Reihenfolge ein, dann klappt die Aufnahme schon in der ersten Nacht sauber."
+  ],
+  "howto_name": "So nimmst du Schnarchen und Schlafsprechen mit einem Android-Handy auf",
+  "howto_description": "Nimm Schnarchen und Schlafsprechen nachts mit dem Android-Handy auf, hör morgens rein und erkenne über mehrere Nächte Muster.",
+  "steps": [
+    {
+      "title": "Handy nah an den Kopf legen",
+      "body": "Leg es <b>in etwa 1 m Abstand</b> zum Kopf auf den Nachttisch oder die Matratze, Display nach oben, damit das Mikrofon nicht unter der Decke liegt. Es nimmt die ganze Nacht auf, also <b>lass es am Ladegerät</b>."
+    },
+    {
+      "title": "Störgeräusche verringern",
+      "body": "Ventilatoren, Luftreiniger und Fernseher können das Schnarchen übertönen. Schalte sie aus oder stell sie weiter weg, wenn es geht. Aktiviere <b>Bitte nicht stören</b>, damit dich keine Benachrichtigungen wecken."
+    },
+    {
+      "title": "Aufnahme starten und schlafen",
+      "body": "Öffne eine Schlafaufnahme-App und starte sie kurz vor dem Einschlafen. In SleepSonar tippst du einfach auf <b>Schlafen gehen</b>. Ein normales Diktiergerät geht auch, aber dann musst du durch eine 8-Stunden-Datei spulen."
+    },
+    {
+      "title": "Morgens die Clips anhören",
+      "body": "Schlafaufnahme-Apps behalten nur die lauten Momente als <b>kurze Clips</b>, sodass du direkt zum Schnarchen und Schlafsprechen springen kannst. Sieh nach, wann es passiert ist und wie lange."
+    },
+    {
+      "title": "Ein paar Nächte wiederholen und Muster suchen",
+      "body": "Eine Nacht reicht nicht. Nimm <b>mehrere Nächte</b> auf und notiere, was anders war, etwa Alkohol, Koffein, spätes Training oder die Schlafposition. So siehst du, welche Nächte schlechter sind."
+    }
+  ],
+  "note": "Hinweis: Aufnahme-Apps auf dem Handy sind keine Medizinprodukte und können Schlafstörungen weder diagnostizieren noch behandeln. Wenn dir Atemaussetzer oder starke Tagesmüdigkeit auffallen, sprich mit medizinischem Fachpersonal.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Schnarch- und Schlafsprech-Rekorder",
+  "cta_title": "Von der Aufnahme zum Morgenbericht",
+  "cta_intro": "<b>SleepSonar</b> hört nachts auf Schnarchen, Schlafsprechen und Husten, nachdem du auf „Schlafen gehen“ getippt hast, und zeigt dir morgens Clips zum Anhören und einen Schlafscore.",
+  "features": [
+    "<b>Clips von Schnarchen und Schlafsprechen</b>: nur die lauten Momente, morgens direkt abspielbar.",
+    "<b>Schlafscore von 0 bis 100</b> samt Begründung.",
+    "<b>Intelligenter Wecker</b>, der dich in einer Leichtschlafphase innerhalb deines Weckfensters weckt.",
+    "Keine Werbung, kein Konto. Aufnahmen bleiben auf deinem Handy, und du bestimmst, wie lange Clips aufbewahrt werden."
+  ],
+  "cta_note": "SleepSonar ist kein Medizinprodukt und diagnostiziert oder behandelt keine Erkrankung.",
+  "play_button": "Jetzt bei Google Play",
+  "video_title": "SleepSonar Vorstellungsvideo",
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "q": "Werden meine Aufnahmen auf einen Server hochgeladen?",
+      "a": "SleepSonar sendet Aufnahmen nie an einen Server; sie bleiben auf deinem Handy. Die aktuelle Version nutzt nicht einmal die Internetberechtigung."
+    },
+    {
+      "q": "Leert die Aufnahme über Nacht nicht den Akku oder füllt den Speicher?",
+      "a": "Das Mikrofon verbraucht über Nacht Akku, also lass das Handy am Ladegerät. SleepSonar behält nur kurze Clips der lauten Momente und du wählst, wie lange sie aufbewahrt werden, daher bleibt der Speicherbedarf klein."
+    },
+    {
+      "q": "Nimmt es auch das Schnarchen meines Partners auf?",
+      "a": "Ein Handy kann nicht unterscheiden, von wem ein Geräusch kommt, daher können Geräusche von allen im Raum aufgenommen werden. Liegt das Handy näher an deinem Kopf, sind deine eigenen Geräusche lauter."
+    },
+    {
+      "q": "Warum eine Schlafaufnahme-App statt eines Diktiergeräts?",
+      "a": "Ein Diktiergerät liefert eine einzige 8-Stunden-Datei, die du durchsuchen musst. Eine Schlafaufnahme-App behält nur Schnarchen und Schlafsprechen als Clips und fasst zusammen, wann und wie oft sie vorkamen."
+    }
+  ],
+  "back_home": "Zurück zur Mudol-Labs-Startseite"
+}

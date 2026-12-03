@@ -1,0 +1,72 @@
+{
+  "lang_name": "Bahasa Melayu",
+  "lang_switch_label": "Bahasa",
+  "title": "Cara Rakam Dengkur & Igauan Waktu Tidur dengan Telefon Android",
+  "meta_description": "Nak tahu sama ada anda berdengkur atau mengigau? Rakam dengan telefon Android: letak di mana, cara dengar semula dan cara kesan corak beberapa malam.",
+  "og_title": "Cara Rakam Dengkur & Igauan Waktu Tidur dengan Telefon Android",
+  "og_description": "Di mana nak letak telefon, cara dengar semula pada waktu pagi dan cara kesan corak dalam beberapa malam.",
+  "h1_main": "Rakam dengkur dan igauan anda",
+  "h1_accent": "dengan Android",
+  "intro": [
+    "Sebelum bertanya pada pasangan “Saya berdengkur ke?” atau “Saya mengigau ke?”, anda boleh semak sendiri. Telefon Android boleh merakam sepanjang malam dan anda boleh dengar semula pada waktu pagi.",
+    "Sediakan mengikut urutan ini dan rakaman anda akan jelas sejak malam pertama."
+  ],
+  "howto_name": "Cara merakam dengkur dan igauan sendiri dengan telefon Android",
+  "howto_description": "Rakam dengkur dan igauan sepanjang malam dengan telefon Android, dengar semula pada waktu pagi dan cari corak dalam beberapa malam.",
+  "steps": [
+    {
+      "title": "Letak telefon dekat kepala",
+      "body": "Letakkan dalam jarak <b>kira-kira 1 m</b> dari kepala, di atas meja sisi katil atau tilam, skrin menghadap atas supaya mikrofon tidak tertutup selimut. Ia merakam sepanjang malam, jadi <b>biarkan telefon bercas</b>."
+    },
+    {
+      "title": "Kurangkan bunyi latar",
+      "body": "Kipas, pembersih udara dan TV boleh menenggelamkan bunyi dengkur. Matikan atau jauhkan jika boleh. Hidupkan <b>Jangan Ganggu</b> supaya notifikasi tidak mengejutkan anda."
+    },
+    {
+      "title": "Mulakan rakaman dan tidur",
+      "body": "Buka aplikasi rakaman tidur dan mulakan sebelum tidur. Dalam SleepSonar, cuma ketik <b>Mari tidur</b>. Perakam suara biasa pun boleh, tetapi anda terpaksa menyemak fail sepanjang 8 jam."
+    },
+    {
+      "title": "Dengar klip pada waktu pagi",
+      "body": "Aplikasi rakaman tidur hanya menyimpan detik-detik yang bising sebagai <b>klip pendek</b>, jadi anda boleh terus ke bahagian dengkur dan igauan. Semak bila ia berlaku dan berapa lama."
+    },
+    {
+      "title": "Ulang beberapa malam dan cari corak",
+      "body": "Satu malam tidak cukup. Rakam selama <b>beberapa malam</b> dan catat perbezaannya, seperti alkohol, kafein, senaman lewat malam atau posisi tidur, dan anda akan nampak malam mana yang lebih teruk."
+    }
+  ],
+  "note": "Nota: Aplikasi rakaman telefon bukan peranti perubatan dan tidak dapat mendiagnosis atau merawat gangguan tidur. Jika anda perasan nafas terhenti atau sangat mengantuk pada siang hari, berbincanglah dengan profesional penjagaan kesihatan.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Perakam dengkur & igauan",
+  "cta_title": "Dari rakaman kepada laporan pagi",
+  "cta_intro": "<b>SleepSonar</b> mendengar dengkur, igauan dan batuk sepanjang malam selepas anda ketik “Mari tidur”, kemudian menunjukkan klip untuk dimainkan semula dan skor tidur pada waktu pagi.",
+  "features": [
+    "<b>Klip dengkur & igauan</b>: hanya detik-detik yang bising, sedia dimainkan pada waktu pagi.",
+    "<b>Skor tidur 0–100</b> berserta sebab-sebabnya.",
+    "<b>Penggera pintar</b> yang mengejutkan anda semasa tidur ringan dalam tempoh bangun anda.",
+    "Tiada iklan, tiada akaun. Rakaman kekal dalam telefon anda dan anda pilih berapa lama klip disimpan."
+  ],
+  "cta_note": "SleepSonar bukan peranti perubatan dan tidak mendiagnosis atau merawat sebarang keadaan.",
+  "play_button": "Dapatkan di Google Play",
+  "video_title": "Video pengenalan SleepSonar",
+  "faq_title": "Soalan Lazim",
+  "faq": [
+    {
+      "q": "Adakah rakaman saya dimuat naik ke pelayan?",
+      "a": "SleepSonar tidak pernah menghantar rakaman ke pelayan; ia kekal dalam telefon anda. Versi semasa malah tidak menggunakan kebenaran internet."
+    },
+    {
+      "q": "Adakah merakam sepanjang malam akan menghabiskan bateri atau ruang storan?",
+      "a": "Menggunakan mikrofon sepanjang malam memang menggunakan bateri, jadi biarkan telefon bercas. SleepSonar hanya menyimpan klip pendek bagi detik-detik yang bising dan anda boleh pilih berapa lama ia disimpan, jadi storan kekal kecil."
+    },
+    {
+      "q": "Adakah dengkur pasangan saya turut dirakam?",
+      "a": "Telefon tidak dapat membezakan bunyi siapa, jadi bunyi daripada sesiapa dalam bilik mungkin dirakam. Meletakkan telefon lebih dekat dengan kepala anda menjadikan bunyi anda lebih kuat."
+    },
+    {
+      "q": "Mengapa guna aplikasi rakaman tidur dan bukan perakam suara?",
+      "a": "Perakam suara menghasilkan satu fail 8 jam yang perlu anda selongkar. Aplikasi rakaman tidur hanya menyimpan dengkur dan igauan sebagai klip dan meringkaskan bila serta kerap mana ia berlaku."
+    }
+  ],
+  "back_home": "Kembali ke laman utama Mudol Labs"
+}

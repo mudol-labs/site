@@ -1,0 +1,72 @@
+{
+  "lang_name": "Polski",
+  "lang_switch_label": "Język",
+  "title": "Jak nagrać chrapanie i mówienie przez sen telefonem z Androidem",
+  "meta_description": "Chrapiesz albo mówisz przez sen? Nagraj to telefonem z Androidem: gdzie go położyć, jak odsłuchać rano i jak zauważyć wzorce po kilku nocach.",
+  "og_title": "Jak nagrać chrapanie i mówienie przez sen telefonem z Androidem",
+  "og_description": "Gdzie położyć telefon, jak odsłuchać nagrania rano i jak znaleźć wzorce po kilku nocach.",
+  "h1_main": "Nagraj swoje chrapanie i mówienie przez sen",
+  "h1_accent": "na Androidzie",
+  "intro": [
+    "Zanim zapytasz partnera: „Czy ja chrapię?” albo „Czy mówiłem przez sen?”, możesz sprawdzić to sam. Telefon z Androidem nagra całą noc, a rano odsłuchasz nagrania.",
+    "Przygotuj wszystko w tej kolejności, a nagranie wyjdzie czyste już pierwszej nocy."
+  ],
+  "howto_name": "Jak nagrać własne chrapanie i mówienie przez sen telefonem z Androidem",
+  "howto_description": "Nagraj chrapanie i mówienie przez sen telefonem z Androidem, odsłuchaj rano i szukaj wzorców przez kilka nocy.",
+  "steps": [
+    {
+      "title": "Połóż telefon blisko głowy",
+      "body": "Połóż go <b>w odległości do ok. 1 m</b> od głowy, na szafce nocnej lub materacu, ekranem do góry, żeby mikrofon nie był pod kołdrą. Nagrywa całą noc, więc <b>zostaw go na ładowarce</b>."
+    },
+    {
+      "title": "Ogranicz hałas w tle",
+      "body": "Wentylator, oczyszczacz powietrza i telewizor mogą zagłuszyć chrapanie. Wyłącz je albo odsuń, jeśli możesz. Włącz <b>Nie przeszkadzać</b>, żeby powiadomienia cię nie budziły."
+    },
+    {
+      "title": "Włącz nagrywanie i idź spać",
+      "body": "Otwórz aplikację do nagrywania snu i włącz ją tuż przed snem. W SleepSonar wystarczy dotknąć <b>Idę spać</b>. Zwykły dyktafon też się nada, ale będziesz przewijać 8-godzinny plik."
+    },
+    {
+      "title": "Odsłuchaj klipy rano",
+      "body": "Aplikacje do nagrywania snu zachowują tylko głośne momenty jako <b>krótkie klipy</b>, więc od razu przeskoczysz do chrapania i mówienia przez sen. Sprawdź, kiedy się to działo i jak długo."
+    },
+    {
+      "title": "Powtórz przez kilka nocy i szukaj wzorców",
+      "body": "Jedna noc to za mało. Nagrywaj przez <b>kilka nocy</b> i zapisuj, co było inaczej, np. alkohol, kofeina, późny trening czy pozycja do spania. Zobaczysz, po czym noce są gorsze."
+    }
+  ],
+  "note": "Uwaga: aplikacje do nagrywania na telefonie nie są wyrobami medycznymi i nie potrafią diagnozować ani leczyć zaburzeń snu. Jeśli zauważysz przerwy w oddychaniu lub silną senność w ciągu dnia, porozmawiaj z lekarzem lub innym specjalistą.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Rejestrator chrapania i mówienia przez sen",
+  "cta_title": "Od nagrania do porannego raportu",
+  "cta_intro": "<b>SleepSonar</b> po dotknięciu „Idę spać” nasłuchuje przez noc chrapania, mówienia przez sen i kaszlu, a rano pokazuje klipy do odtworzenia oraz wynik snu.",
+  "features": [
+    "<b>Klipy z chrapaniem i mówieniem przez sen</b>: tylko głośne momenty, gotowe do odtworzenia rano.",
+    "<b>Wynik snu 0–100</b> wraz z przyczynami.",
+    "<b>Inteligentny budzik</b>, który budzi cię w fazie lekkiego snu w wybranym przedziale czasu.",
+    "Bez reklam i bez konta. Nagrania zostają w telefonie, a ty wybierasz, jak długo przechowywać klipy."
+  ],
+  "cta_note": "SleepSonar nie jest wyrobem medycznym i nie diagnozuje ani nie leczy żadnych schorzeń.",
+  "play_button": "Pobierz z Google Play",
+  "video_title": "Film wprowadzający SleepSonar",
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "q": "Czy moje nagrania są wysyłane na serwer?",
+      "a": "SleepSonar nigdy nie wysyła nagrań na serwer; zostają w telefonie. Obecna wersja nie korzysta nawet z uprawnienia do internetu."
+    },
+    {
+      "q": "Czy całonocne nagrywanie nie rozładuje baterii i nie zapełni pamięci?",
+      "a": "Całonocne używanie mikrofonu zużywa baterię, więc zostaw telefon na ładowarce. SleepSonar zachowuje tylko krótkie klipy z głośnych momentów i pozwala wybrać, jak długo są przechowywane, więc pamięci zajmuje niewiele."
+    },
+    {
+      "q": "Czy nagra też chrapanie mojego partnera?",
+      "a": "Telefon nie rozpozna, czyj to dźwięk, więc mogą się nagrać odgłosy każdej osoby w pokoju. Gdy telefon leży bliżej twojej głowy, twoje dźwięki są głośniejsze."
+    },
+    {
+      "q": "Po co aplikacja do nagrywania snu zamiast dyktafonu?",
+      "a": "Dyktafon zostawia jeden 8-godzinny plik, w którym trzeba szukać. Aplikacja do nagrywania snu zachowuje tylko chrapanie i mówienie przez sen jako klipy i podsumowuje, kiedy i jak często to się działo."
+    }
+  ],
+  "back_home": "Wróć do strony głównej Mudol Labs"
+}

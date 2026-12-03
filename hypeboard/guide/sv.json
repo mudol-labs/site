@@ -1,0 +1,75 @@
+{
+  "lang_name": "Svenska",
+  "lang_switch_label": "Språk",
+  "title": "Så gör du en LED-skylt till konserten i mobilen",
+  "meta_description": "Gör en rullande LED-skylt till konserter och matcher i mobilen: välj text, stil, hastighet och ljusstyrka och kolla sedan arenans regler.",
+  "og_title": "Så gör du en LED-skylt till konserten i mobilen",
+  "og_description": "Välj text, stil, hastighet och ljusstyrka och kolla arenans regler. Gör mobilen till en rullande LED-skylt för konserter och matcher.",
+  "h1_main": "Gör en LED-skylt till konserten",
+  "h1_accent": "i mobilen",
+  "intro": [
+    "Längst fram på konserten, på läktaren eller i ankomsthallen på flygplatsen. Du behöver inte köpa en LED-skylt: mobilen kan visa klar, rullande text.",
+    "Följ de här stegen så får du en skylt som syns på långt håll."
+  ],
+  "howto_name": "Så gör du en LED-skylt till konserten på en Android-mobil",
+  "howto_description": "Gör en Android-mobil till en rullande LED-skylt för konserter och matcher och använd den på plats.",
+  "steps": [
+    {
+      "title": "Håll budskapet kort",
+      "body": "<b>Kortare är lättare</b> att läsa på avstånd. Ett namn, ett kort hejarop och kanske en emoji räcker gott."
+    },
+    {
+      "title": "Välj stil och färger",
+      "body": "Välj en stil som <b>neon, LED-prickar, retro eller regnbåge</b> och anpassa text- och bakgrundsfärg efter ditt lag eller din artist. Ljus text på mörk bakgrund syns bäst."
+    },
+    {
+      "title": "Ställ in hastighet och riktning",
+      "body": "Text som rullar för fort är svår att läsa. <b>Sänk hastigheten</b>, eller låt ett kort budskap stå still."
+    },
+    {
+      "title": "Max ljusstyrka och skärmen på",
+      "body": "Det är mörkt i salen men scenljuset är starkt. Slå på <b>max ljusstyrka</b> och <b>skärmen på</b> så att skärmen inte dämpas mitt i showen."
+    },
+    {
+      "title": "Håll mobilen liggande, helskärm och lås",
+      "body": "Håll mobilen på tvären och visa skylten i <b>helskärm</b>. Slå på <b>skärmlåset</b> så att skylten inte stängs medan du viftar."
+    },
+    {
+      "title": "Kolla allt före showen",
+      "body": "Ladda batteriet och ta med en powerbank. Arenor kan ha <b>regler för skyltars storlek och ljusstyrka</b>, så kolla dem i förväg."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Rullande LED-skylt",
+  "cta_title": "Skriv ett meddelande, få en skylt",
+  "cta_intro": "<b>Hypeboard</b> gör mobilen till en rullande LED-skylt så fort du skriver. Inga annonser dyker upp medan du hejar.",
+  "features": [
+    "<b>Liveförhandsvisning</b> medan du skriver.",
+    "<b>Stilar</b>: neon, LED-prickar, retro, regnbåge samt dussintals färger och toningar.",
+    "<b>Scenläge</b>: helskärm, liggande, max ljusstyrka, skärmen på, lås.",
+    "Gratis utan prenumeration, konto eller annonser, och fungerar utan internet."
+  ],
+  "cta_note": "Hypeboard fungerar utan internetbehörighet, och dina skyltar stannar i mobilen.",
+  "play_button": "Hämta på Google Play",
+  "video_title": "Introduktionsfilm för Hypeboard",
+  "faq_title": "Vanliga frågor",
+  "faq": [
+    {
+      "q": "Är den gratis?",
+      "a": "Ja. Hypeboard har ingen prenumeration, ingen betalvägg och inga annonser."
+    },
+    {
+      "q": "Fungerar den utan täckning på arenan?",
+      "a": "Ja. Hypeboard använder inte internet, så den fungerar även när arenan saknar mobildata."
+    },
+    {
+      "q": "Rullar lång text utan att klippas?",
+      "a": "Ja. Långa meddelanden rullar mjukt i alla hastigheter, utan att hacka eller försvinna."
+    },
+    {
+      "q": "Kan jag använda en LED-skylt i mobilen på en konsert?",
+      "a": "Oftast ja, men varje arena har egna regler för skyltar, så kolla först. Håll skylten under ögonhöjd så att du inte skymmer för dem bakom dig."
+    }
+  ],
+  "back_home": "Tillbaka till Mudol Labs startsida"
+}

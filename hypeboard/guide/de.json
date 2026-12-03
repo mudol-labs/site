@@ -1,0 +1,75 @@
+{
+  "lang_name": "Deutsch",
+  "lang_switch_label": "Sprache",
+  "title": "LED-Laufschrift fürs Konzert: So geht's mit dem Handy",
+  "meta_description": "Mach dir mit dem Handy eine LED-Laufschrift fürs Konzert oder Spiel: Text, Stil, Tempo und Helligkeit wählen, vorab die Regeln des Orts prüfen.",
+  "og_title": "LED-Laufschrift fürs Konzert: So geht's mit dem Handy",
+  "og_description": "Text, Stil, Tempo und Helligkeit wählen und die Regeln des Veranstaltungsorts prüfen. So wird dein Handy zur LED-Laufschrift fürs Konzert.",
+  "h1_main": "LED-Laufschrift fürs Konzert",
+  "h1_accent": "mit dem Handy",
+  "intro": [
+    "Erste Reihe beim Konzert, Fankurve im Stadion oder Ankunftshalle am Flughafen. Ein LED-Schild musst du nicht kaufen: Dein Handy zeigt hell leuchtende Laufschrift.",
+    "Mit diesen Schritten bekommst du ein Schild, das man auch von Weitem lesen kann."
+  ],
+  "howto_name": "So machst du mit einem Android-Handy eine LED-Laufschrift fürs Konzert",
+  "howto_description": "Verwandle ein Android-Handy in ein LED-Laufschild für Konzerte und Spiele und nutze es vor Ort.",
+  "steps": [
+    {
+      "title": "Halte die Nachricht kurz",
+      "body": "<b>Kürzer ist besser</b> lesbar, auch aus der Ferne. Ein Name, ein kurzer Anfeuerungsruf und vielleicht ein Emoji reichen völlig."
+    },
+    {
+      "title": "Wähle Stil und Farben",
+      "body": "Such dir einen Stil wie <b>Neon, LED-Punkte, Retro oder Regenbogen</b> aus und passe Text- und Hintergrundfarbe an dein Team oder deine Fangruppe an. Helle Schrift auf dunklem Grund ist am besten lesbar."
+    },
+    {
+      "title": "Stell Tempo und Richtung ein",
+      "body": "Zu schnelle Schrift ist schwer zu lesen. <b>Mach sie langsamer</b> oder lass eine kurze Nachricht einfach stehen."
+    },
+    {
+      "title": "Maximale Helligkeit und Display an",
+      "body": "In der Halle ist es dunkel, aber das Bühnenlicht ist grell. Schalte <b>maximale Helligkeit</b> und <b>Display bleibt an</b> ein, damit nichts mitten in der Show dunkel wird."
+    },
+    {
+      "title": "Querformat, Vollbild und Sperre",
+      "body": "Halte das Handy quer und zeig das Schild im <b>Vollbild</b>. Aktiviere die <b>Sperre</b>, damit es beim Schwenken nicht geschlossen wird."
+    },
+    {
+      "title": "Vor der Show prüfen",
+      "body": "Lade den Akku und nimm eine Powerbank mit. Veranstaltungsorte können <b>Regeln zu Größe und Helligkeit von Schildern</b> haben, also informier dich vorab."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "LED Laufschrift",
+  "cta_title": "Text eintippen, Schild bekommen",
+  "cta_intro": "<b>Hypeboard</b> macht dein Handy zur LED-Laufschrift, sobald du tippst. Beim Anfeuern poppt keine Werbung auf.",
+  "features": [
+    "<b>Live-Vorschau</b> beim Tippen.",
+    "<b>Stile</b>: Neon, LED-Punkte, Retro, Regenbogen sowie Dutzende Farben und Verläufe.",
+    "<b>Bühnenmodus</b>: Vollbild, Querformat, maximale Helligkeit, Display bleibt an, Sperre.",
+    "Kostenlos, ohne Abo, Anmeldung oder Werbung, und es funktioniert ohne Internet."
+  ],
+  "cta_note": "Hypeboard funktioniert ohne Internetberechtigung, und deine Schilder bleiben auf deinem Handy.",
+  "play_button": "Jetzt bei Google Play",
+  "video_title": "Hypeboard Vorstellungsvideo",
+  "faq_title": "Häufige Fragen",
+  "faq": [
+    {
+      "q": "Ist es kostenlos?",
+      "a": "Ja. Hypeboard hat kein Abo, keine Paywall und keine Werbung."
+    },
+    {
+      "q": "Funktioniert es ohne Empfang in der Halle?",
+      "a": "Ja. Hypeboard nutzt kein Internet, deshalb läuft es auch, wenn vor Ort kein Netz da ist."
+    },
+    {
+      "q": "Läuft langer Text ohne Abschneiden durch?",
+      "a": "Ja. Lange Nachrichten laufen bei jedem Tempo flüssig durch, ohne abzubrechen oder zu verschwinden."
+    },
+    {
+      "q": "Darf ich beim Konzert ein LED-Schild auf dem Handy benutzen?",
+      "a": "Meistens ja, aber jeder Veranstaltungsort hat eigene Regeln für Schilder, also prüf das vorher. Halte es unterhalb der Augenhöhe, damit du den Leuten hinter dir nicht die Sicht versperrst."
+    }
+  ],
+  "back_home": "Zurück zur Mudol Labs Startseite"
+}

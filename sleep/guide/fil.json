@@ -1,0 +1,72 @@
+{
+  "lang_name": "Filipino",
+  "lang_switch_label": "Wika",
+  "title": "Paano I-record ang Hilik at Pagsasalita sa Tulog sa Android",
+  "meta_description": "Humihilik ka ba o nagsasalita habang tulog? I-record gamit ang Android phone: saan ilalagay, paano pakikinggan sa umaga, at paano makita ang pattern.",
+  "og_title": "Paano I-record ang Hilik at Pagsasalita sa Tulog sa Android",
+  "og_description": "Saan ilalagay ang phone, paano pakikinggan ang mga clip sa umaga, at paano makita ang pattern pagkalipas ng ilang gabi.",
+  "h1_main": "I-record ang hilik at pagsasalita mo habang tulog",
+  "h1_accent": "gamit ang Android",
+  "intro": [
+    "Bago mo itanong sa partner mo ang “Humihilik ba ako?” o “Nagsalita ba ako habang tulog?”, ikaw mismo ang makakapag-check. Kayang mag-record ng Android phone buong gabi, at pakikinggan mo ito sa umaga.",
+    "Ayusin ito ayon sa pagkakasunod-sunod na ito para malinaw ang recording mula sa unang gabi."
+  ],
+  "howto_name": "Paano i-record ang hilik at pagsasalita habang tulog gamit ang Android phone",
+  "howto_description": "I-record ang hilik at pagsasalita habang tulog buong gabi gamit ang Android phone, pakinggan sa umaga, at hanapin ang pattern sa loob ng ilang gabi.",
+  "steps": [
+    {
+      "title": "Ilagay ang phone malapit sa ulo mo",
+      "body": "Ilagay ito <b>sa loob ng mga 1 m</b> mula sa ulo mo, sa side table o sa kutson, nakaharap pataas ang screen para hindi matakpan ng kumot ang mic. Buong gabi itong nagre-record, kaya <b>panatilihin itong nakasaksak sa charger</b>."
+    },
+    {
+      "title": "Bawasan ang ingay sa paligid",
+      "body": "Puwedeng matabunan ng bentilador, air purifier, at TV ang hilik. Patayin o ilayo ang mga ito kung kaya. I-on ang <b>Do Not Disturb</b> para hindi ka magising sa mga notification."
+    },
+    {
+      "title": "Simulan ang recording at matulog",
+      "body": "Magbukas ng sleep recording app at simulan ito bago ka matulog. Sa SleepSonar, i-tap lang ang <b>Matulog na</b>. Puwede rin ang karaniwang voice recorder, pero kailangan mong hanapin ang gusto sa 8-oras na file."
+    },
+    {
+      "title": "Pakinggan ang mga clip sa umaga",
+      "body": "Ang mga sleep recording app ay nag-iingat lang ng maiingay na sandali bilang <b>maiikling clip</b>, kaya diretso ka na sa hilik at pagsasalita habang tulog. Tingnan kung kailan ito nangyari at gaano katagal."
+    },
+    {
+      "title": "Ulitin nang ilang gabi at hanapin ang pattern",
+      "body": "Hindi sapat ang isang gabi. Mag-record nang <b>ilang gabi</b> at isulat kung ano ang naiiba, tulad ng alak, caffeine, late na ehersisyo, o posisyon sa pagtulog, at makikita mo kung aling mga gabi ang mas malala."
+    }
+  ],
+  "note": "Paalala: Ang mga recording app sa phone ay hindi medical device at hindi nakakapag-diagnose o nakakagamot ng sleep disorder. Kung napansin mong humihinto ang paghinga mo o sobra kang inaantok sa araw, kumonsulta sa healthcare professional.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Snore & sleep talk recorder",
+  "cta_title": "Mula recording hanggang ulat sa umaga",
+  "cta_intro": "Pagkatapos mong i-tap ang “Matulog na”, <b>SleepSonar</b> ay nakikinig buong gabi para sa hilik, pagsasalita habang tulog, at ubo, tapos magpapakita ng mga clip na mapapakinggan at sleep score sa umaga.",
+  "features": [
+    "<b>Mga clip ng hilik at pagsasalita habang tulog</b>: maiingay na sandali lang, handa nang pakinggan sa umaga.",
+    "<b>Sleep score na 0–100</b> kasama ang mga dahilan nito.",
+    "<b>Smart alarm</b> na gigising sa iyo sa magaan na tulog sa loob ng wake window mo.",
+    "Walang ad, walang account. Nasa phone mo lang ang mga recording at ikaw ang pipili kung gaano katagal itatago ang mga clip."
+  ],
+  "cta_note": "Ang SleepSonar ay hindi medical device at hindi nagda-diagnose o gumagamot ng anumang kondisyon.",
+  "play_button": "Kunin sa Google Play",
+  "video_title": "Intro video ng SleepSonar",
+  "faq_title": "Mga Madalas na Tanong",
+  "faq": [
+    {
+      "q": "Ina-upload ba sa server ang mga recording ko?",
+      "a": "Hindi kailanman nagpapadala ng recording sa server ang SleepSonar; nananatili ang mga ito sa phone mo. Ang kasalukuyang bersyon ay hindi man lang gumagamit ng internet permission."
+    },
+    {
+      "q": "Hindi ba mauubos ang baterya o mapupuno ang storage kapag nagre-record buong gabi?",
+      "a": "Kumakain ng baterya ang mic buong gabi, kaya panatilihing nakasaksak ang phone. Maiikling clip lang ng maiingay na sandali ang itinatago ng SleepSonar at ikaw ang pipili kung gaano katagal, kaya maliit lang ang storage na magagamit."
+    },
+    {
+      "q": "Marerecord din ba ang hilik ng partner ko?",
+      "a": "Hindi alam ng phone kung kanino galing ang tunog, kaya puwedeng ma-record ang tunog ng sinuman sa kuwarto. Kapag mas malapit ang phone sa ulo mo, mas malakas ang sarili mong tunog."
+    },
+    {
+      "q": "Bakit sleep recording app at hindi voice recorder?",
+      "a": "Ang voice recorder ay nag-iiwan ng iisang 8-oras na file na kailangan mong hanapan. Ang sleep recording app ay nag-iingat lang ng hilik at pagsasalita habang tulog bilang mga clip at ibinubuod kung kailan at gaano kadalas nangyari."
+    }
+  ],
+  "back_home": "Bumalik sa home ng Mudol Labs"
+}

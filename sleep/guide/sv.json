@@ -1,0 +1,72 @@
+{
+  "lang_name": "Svenska",
+  "lang_switch_label": "Språk",
+  "title": "Så spelar du in snarkning och sömnpratning med en Android-telefon",
+  "meta_description": "Snarkar du eller pratar i sömnen? Spela in med din Android-telefon: var du lägger den, hur du lyssnar på morgonen och hur du hittar mönster.",
+  "og_title": "Så spelar du in snarkning och sömnpratning med en Android-telefon",
+  "og_description": "Var du lägger telefonen, hur du lyssnar tillbaka på morgonen och hur du hittar mönster över några nätter.",
+  "h1_main": "Spela in din snarkning och sömnpratning",
+  "h1_accent": "på Android",
+  "intro": [
+    "Innan du frågar din partner “Snarkar jag?” eller “Pratade jag i sömnen?” kan du kolla själv. En Android-telefon kan spela in hela natten så att du kan lyssna på morgonen.",
+    "Gör i den här ordningen så får du en tydlig inspelning redan första natten."
+  ],
+  "howto_name": "Så spelar du in din egen snarkning och sömnpratning med en Android-telefon",
+  "howto_description": "Spela in snarkning och sömnpratning över natten med en Android-telefon, lyssna tillbaka på morgonen och leta efter mönster över flera nätter.",
+  "steps": [
+    {
+      "title": "Lägg telefonen nära huvudet",
+      "body": "Lägg den <b>inom ungefär 1 m</b> från huvudet, på nattduksbordet eller madrassen, med skärmen uppåt så att mikrofonen inte hamnar under täcket. Den spelar in hela natten, så <b>låt den ligga på laddaren</b>."
+    },
+    {
+      "title": "Minska bakgrundsljud",
+      "body": "Fläktar, luftrenare och tv kan dränka snarkningen. Stäng av dem eller flytta dem om du kan. Slå på <b>Stör ej</b> så att notiser inte väcker dig."
+    },
+    {
+      "title": "Starta inspelningen och sov",
+      "body": "Öppna en app för sömninspelning och starta den strax innan du somnar. I SleepSonar trycker du bara på <b>Dags att sova</b>. En vanlig röstinspelare fungerar också, men då får du leta i en fil på 8 timmar."
+    },
+    {
+      "title": "Lyssna på klippen på morgonen",
+      "body": "Appar för sömninspelning sparar bara de ljudliga ögonblicken som <b>korta klipp</b>, så du hoppar direkt till snarkningen och sömnpratet. Se när det hände och hur länge."
+    },
+    {
+      "title": "Upprepa i några nätter och leta mönster",
+      "body": "En natt räcker inte. Spela in under <b>flera nätter</b> och anteckna vad som var annorlunda, som alkohol, koffein, sen träning eller sovställning, så ser du vilka nätter som är värst."
+    }
+  ],
+  "note": "Obs: Inspelningsappar i telefonen är inte medicintekniska produkter och kan inte diagnostisera eller behandla sömnstörningar. Om du märker andningsuppehåll eller svår trötthet på dagen, prata med vårdpersonal.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Inspelare för snarkning och sömnprat",
+  "cta_title": "Från inspelning till morgonrapport",
+  "cta_intro": "<b>SleepSonar</b> lyssnar efter snarkning, sömnprat och hosta under natten när du trycker på “Dags att sova” och visar klipp att spela upp samt ett sömnbetyg på morgonen.",
+  "features": [
+    "<b>Klipp med snarkning och sömnprat</b>: bara de ljudliga ögonblicken, redo att spelas upp på morgonen.",
+    "<b>Sömnpoäng 0–100</b> med orsakerna bakom.",
+    "<b>Smart väckarklocka</b> som väcker dig i lätt sömn inom ditt väckningsfönster.",
+    "Inga annonser, inget konto. Inspelningarna stannar på din telefon och du väljer hur länge klippen sparas."
+  ],
+  "cta_note": "SleepSonar är inte en medicinteknisk produkt och diagnostiserar eller behandlar inga tillstånd.",
+  "play_button": "Hämta på Google Play",
+  "video_title": "SleepSonar introduktionsvideo",
+  "faq_title": "Vanliga frågor",
+  "faq": [
+    {
+      "q": "Laddas mina inspelningar upp till en server?",
+      "a": "SleepSonar skickar aldrig inspelningar till en server; de stannar på din telefon. Den nuvarande versionen använder inte ens internetbehörigheten."
+    },
+    {
+      "q": "Tömmer inte inspelning hela natten batteriet eller fyller lagringen?",
+      "a": "Att använda mikrofonen hela natten drar batteri, så låt telefonen ligga på laddaren. SleepSonar sparar bara korta klipp av de ljudliga ögonblicken och låter dig välja hur länge de sparas, så lagringen förblir liten."
+    },
+    {
+      "q": "Spelas min partners snarkning också in?",
+      "a": "En telefon kan inte avgöra vems ljud det är, så ljud från alla i rummet kan spelas in. Ligger telefonen närmare ditt huvud hörs dina egna ljud tydligare."
+    },
+    {
+      "q": "Varför en app för sömninspelning i stället för en röstinspelare?",
+      "a": "En röstinspelare ger en enda fil på 8 timmar som du måste leta i. En app för sömninspelning sparar bara snarkningen och sömnpratet som klipp och sammanfattar när och hur ofta det hände."
+    }
+  ],
+  "back_home": "Tillbaka till Mudol Labs startsida"
+}

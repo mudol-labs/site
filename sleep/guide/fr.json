@@ -1,0 +1,72 @@
+{
+  "lang_name": "Français",
+  "lang_switch_label": "Langue",
+  "title": "Enregistrer ses ronflements et sa somniloquie sur Android",
+  "meta_description": "Vous ronflez ou parlez en dormant ? Enregistrez-vous avec votre téléphone Android : où le poser, comment réécouter le matin et repérer des habitudes.",
+  "og_title": "Enregistrer ses ronflements et sa somniloquie sur Android",
+  "og_description": "Où poser le téléphone, comment réécouter les extraits le matin et repérer des habitudes au fil des nuits.",
+  "h1_main": "Enregistrez vos ronflements et votre somniloquie",
+  "h1_accent": "sur Android",
+  "intro": [
+    "Avant de demander à votre partenaire « Est-ce que je ronfle ? » ou « Est-ce que j'ai parlé en dormant ? », vous pouvez vérifier vous-même. Un téléphone Android enregistre toute la nuit et vous réécoutez le matin.",
+    "Préparez tout dans cet ordre et vous aurez un enregistrement net dès la première nuit."
+  ],
+  "howto_name": "Comment enregistrer ses ronflements et sa somniloquie avec un téléphone Android",
+  "howto_description": "Enregistrez vos ronflements et vos paroles en dormant toute la nuit avec un téléphone Android, réécoutez-les le matin et repérez des habitudes sur plusieurs nuits.",
+  "steps": [
+    {
+      "title": "Placez le téléphone près de votre tête",
+      "body": "Posez-le <b>à environ 1 m</b> de votre tête, sur la table de chevet ou le matelas, écran vers le haut pour que le micro ne soit pas sous la couette. Il enregistre toute la nuit, donc <b>laissez-le en charge</b>."
+    },
+    {
+      "title": "Réduisez le bruit ambiant",
+      "body": "Ventilateurs, purificateurs d'air et télévision peuvent couvrir les ronflements. Éteignez-les ou éloignez-les si possible. Activez <b>Ne pas déranger</b> pour que les notifications ne vous réveillent pas."
+    },
+    {
+      "title": "Lancez l'enregistrement et dormez",
+      "body": "Ouvrez une appli d'enregistrement du sommeil et lancez-la juste avant de dormir. Dans SleepSonar, il suffit d'appuyer sur <b>Aller dormir</b>. Un simple dictaphone fonctionne aussi, mais vous devrez parcourir un fichier de 8 heures."
+    },
+    {
+      "title": "Écoutez les extraits le matin",
+      "body": "Les applis d'enregistrement du sommeil ne gardent que les moments bruyants sous forme de <b>courts extraits</b>, pour aller droit aux ronflements et aux paroles. Regardez quand cela s'est produit et pendant combien de temps."
+    },
+    {
+      "title": "Répétez plusieurs nuits et cherchez des habitudes",
+      "body": "Une nuit ne suffit pas. Enregistrez pendant <b>plusieurs nuits</b> et notez ce qui change, comme l'alcool, la caféine, le sport tardif ou la position de sommeil, et vous verrez quelles nuits sont les pires."
+    }
+  ],
+  "note": "Remarque : les applis d'enregistrement sur téléphone ne sont pas des dispositifs médicaux et ne peuvent pas diagnostiquer ni traiter les troubles du sommeil. Si vous remarquez des pauses respiratoires ou une forte somnolence en journée, parlez-en à un professionnel de santé.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Enregistreur de ronflements et de paroles",
+  "cta_title": "De l'enregistrement au rapport du matin",
+  "cta_intro": "<b>SleepSonar</b> écoute toute la nuit les ronflements, les paroles en dormant et la toux après que vous avez appuyé sur « Aller dormir », puis affiche le matin des extraits à écouter et un score de sommeil.",
+  "features": [
+    "<b>Extraits de ronflements et de paroles</b> : seulement les moments bruyants, prêts à écouter le matin.",
+    "<b>Score de sommeil de 0 à 100</b> avec les raisons.",
+    "<b>Réveil intelligent</b> qui vous réveille pendant un moment de sommeil léger dans votre plage de réveil.",
+    "Sans publicité ni compte. Les enregistrements restent sur votre téléphone et vous choisissez combien de temps les extraits sont conservés."
+  ],
+  "cta_note": "SleepSonar n'est pas un dispositif médical et ne diagnostique ni ne traite aucune affection.",
+  "play_button": "Télécharger sur Google Play",
+  "video_title": "Vidéo de présentation de SleepSonar",
+  "faq_title": "FAQ",
+  "faq": [
+    {
+      "q": "Mes enregistrements sont-ils envoyés sur un serveur ?",
+      "a": "SleepSonar n'envoie jamais d'enregistrements à un serveur ; ils restent sur votre téléphone. La version actuelle n'utilise même pas l'autorisation internet."
+    },
+    {
+      "q": "Enregistrer toute la nuit ne vide-t-il pas la batterie ou ne remplit-il pas le stockage ?",
+      "a": "Utiliser le micro toute la nuit consomme de la batterie, donc laissez le téléphone en charge. SleepSonar ne garde que de courts extraits des moments bruyants et vous laisse choisir leur durée de conservation, donc le stockage reste réduit."
+    },
+    {
+      "q": "Va-t-il aussi enregistrer les ronflements de mon partenaire ?",
+      "a": "Un téléphone ne sait pas de qui vient un son, donc les bruits de n'importe qui dans la pièce peuvent être enregistrés. Placer le téléphone plus près de votre tête rend vos propres sons plus forts."
+    },
+    {
+      "q": "Pourquoi une appli d'enregistrement du sommeil plutôt qu'un dictaphone ?",
+      "a": "Un dictaphone laisse un seul fichier de 8 heures à parcourir. Une appli d'enregistrement du sommeil ne garde que les ronflements et les paroles sous forme d'extraits et résume quand et à quelle fréquence ils se sont produits."
+    }
+  ],
+  "back_home": "Retour à l'accueil de Mudol Labs"
+}

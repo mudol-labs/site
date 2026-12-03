@@ -1,0 +1,72 @@
+{
+  "lang_name": "Bahasa Indonesia",
+  "lang_switch_label": "Bahasa",
+  "title": "Cara Merekam Dengkuran dan Bicara Saat Tidur di HP Android",
+  "meta_description": "Apakah kamu mendengkur atau mengigau? Rekam dengan HP Android: letak HP, cara mendengarkan di pagi hari, dan cara menemukan pola.",
+  "og_title": "Cara Merekam Dengkuran dan Bicara Saat Tidur di HP Android",
+  "og_description": "Letak HP yang tepat, cara mendengarkan klip di pagi hari, dan cara melihat pola setelah beberapa malam.",
+  "h1_main": "Rekam dengkuran dan igauanmu",
+  "h1_accent": "di Android",
+  "intro": [
+    "Sebelum bertanya ke pasangan “Aku mendengkur nggak?” atau “Aku mengigau nggak?”, kamu bisa memeriksanya sendiri. HP Android bisa merekam semalaman, lalu paginya kamu dengarkan.",
+    "Siapkan sesuai urutan ini, dan kamu akan mendapat rekaman yang jernih sejak malam pertama."
+  ],
+  "howto_name": "Cara merekam dengkuran dan igauan dengan HP Android",
+  "howto_description": "Rekam dengkuran dan igauan semalaman dengan HP Android, dengarkan di pagi hari, lalu cari pola selama beberapa malam.",
+  "steps": [
+    {
+      "title": "Taruh HP dekat kepala",
+      "body": "Letakkan <b>dalam jarak sekitar 1 m</b> dari kepala, di meja samping tempat tidur atau di kasur, dengan layar menghadap atas agar mikrofon tidak tertutup selimut. HP merekam semalaman, jadi <b>biarkan tetap dicas</b>."
+    },
+    {
+      "title": "Kurangi kebisingan sekitar",
+      "body": "Kipas angin, pemurni udara, dan TV bisa menutupi suara dengkuran. Matikan atau jauhkan jika bisa. Aktifkan <b>Jangan Ganggu</b> agar notifikasi tidak membangunkanmu."
+    },
+    {
+      "title": "Mulai merekam lalu tidur",
+      "body": "Buka aplikasi perekam tidur dan mulai tepat sebelum tidur. Di SleepSonar, cukup ketuk <b>Ayo tidur</b>. Perekam suara biasa juga bisa, tapi kamu harus mencari-cari di file berdurasi 8 jam."
+    },
+    {
+      "title": "Dengarkan klip di pagi hari",
+      "body": "Aplikasi perekam tidur hanya menyimpan momen yang berisik sebagai <b>klip pendek</b>, jadi kamu bisa langsung ke dengkuran dan igauan. Cek kapan terjadinya dan berapa lama."
+    },
+    {
+      "title": "Ulangi beberapa malam dan cari pola",
+      "body": "Satu malam belum cukup. Rekam selama <b>beberapa malam</b> dan catat apa yang berbeda, misalnya alkohol, kafein, olahraga larut malam, atau posisi tidur, lalu kamu akan melihat malam mana yang lebih buruk."
+    }
+  ],
+  "note": "Catatan: Aplikasi perekam di ponsel bukan alat medis dan tidak dapat mendiagnosis atau mengobati gangguan tidur. Jika kamu mengalami henti napas atau rasa kantuk berat di siang hari, bicarakan dengan tenaga kesehatan.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Perekam dengkuran & igauan",
+  "cta_title": "Dari rekaman sampai laporan pagi",
+  "cta_intro": "Setelah kamu mengetuk “Ayo tidur”, <b>SleepSonar</b> mendengarkan dengkuran, igauan, dan batuk semalaman, lalu menampilkan klip yang bisa diputar dan skor tidur di pagi hari.",
+  "features": [
+    "<b>Klip dengkuran & igauan</b>: hanya momen berisik, siap diputar di pagi hari.",
+    "<b>Skor tidur 0–100</b> beserta alasannya.",
+    "<b>Alarm pintar</b> yang membangunkanmu saat tidur ringan dalam rentang waktu bangun yang kamu atur.",
+    "Tanpa iklan, tanpa akun. Rekaman tetap di ponselmu dan kamu yang memilih berapa lama klip disimpan."
+  ],
+  "cta_note": "SleepSonar bukan alat medis dan tidak mendiagnosis atau mengobati kondisi apa pun.",
+  "play_button": "Dapatkan di Google Play",
+  "video_title": "Video pengenalan SleepSonar",
+  "faq_title": "Tanya Jawab",
+  "faq": [
+    {
+      "q": "Apakah rekamanku diunggah ke server?",
+      "a": "SleepSonar tidak pernah mengirim rekaman ke server; semuanya tetap di ponselmu. Versi saat ini bahkan tidak menggunakan izin internet."
+    },
+    {
+      "q": "Apakah merekam semalaman tidak menguras baterai atau memenuhi penyimpanan?",
+      "a": "Memakai mikrofon semalaman memang menghabiskan baterai, jadi biarkan ponsel tetap dicas. SleepSonar hanya menyimpan klip pendek dari momen berisik dan kamu bisa memilih berapa lama disimpan, sehingga penyimpanan tetap kecil."
+    },
+    {
+      "q": "Apakah dengkuran pasanganku juga terekam?",
+      "a": "Ponsel tidak bisa membedakan suara siapa, jadi suara siapa pun di kamar bisa terekam. Menaruh ponsel lebih dekat ke kepalamu membuat suaramu sendiri lebih keras."
+    },
+    {
+      "q": "Kenapa pakai aplikasi perekam tidur, bukan perekam suara?",
+      "a": "Perekam suara menghasilkan satu file 8 jam yang harus kamu cari-cari. Aplikasi perekam tidur hanya menyimpan dengkuran dan igauan sebagai klip, lalu merangkum kapan dan seberapa sering terjadi."
+    }
+  ],
+  "back_home": "Kembali ke beranda Mudol Labs"
+}

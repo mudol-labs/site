@@ -1,0 +1,72 @@
+{
+  "lang_name": "Română",
+  "lang_switch_label": "Limbă",
+  "title": "Cum să-ți înregistrezi sforăitul și vorbitul în somn pe Android",
+  "meta_description": "Sforăi sau vorbești în somn? Înregistrează-te cu telefonul Android: unde îl pui, cum asculți dimineața și cum observi tipare după câteva nopți.",
+  "og_title": "Cum să-ți înregistrezi sforăitul și vorbitul în somn pe Android",
+  "og_description": "Unde pui telefonul, cum asculți dimineața și cum observi tipare după câteva nopți.",
+  "h1_main": "Înregistrează-ți sforăitul și vorbitul în somn",
+  "h1_accent": "pe Android",
+  "intro": [
+    "Înainte să-ți întrebi partenerul „Sforăi?” sau „Am vorbit în somn?”, poți verifica singur. Un telefon Android poate înregistra toată noaptea, iar dimineața asculți ce s-a întâmplat.",
+    "Pregătește totul în ordinea asta și vei avea o înregistrare curată din prima noapte."
+  ],
+  "howto_name": "Cum să-ți înregistrezi sforăitul și vorbitul în somn cu un telefon Android",
+  "howto_description": "Înregistrează sforăitul și vorbitul în somn toată noaptea cu un telefon Android, ascultă dimineața și caută tipare pe parcursul mai multor nopți.",
+  "steps": [
+    {
+      "title": "Pune telefonul aproape de cap",
+      "body": "Așază-l <b>la cel mult 1 m</b> de cap, pe noptieră sau pe saltea, cu ecranul în sus, ca microfonul să nu fie sub pătură. Înregistrează toată noaptea, așa că <b>lasă-l la încărcat</b>."
+    },
+    {
+      "title": "Redu zgomotul de fond",
+      "body": "Ventilatoarele, purificatoarele de aer și televizorul pot acoperi sforăitul. Oprește-le sau mută-le dacă poți. Activează <b>Nu deranja</b> ca notificările să nu te trezească."
+    },
+    {
+      "title": "Pornește înregistrarea și culcă-te",
+      "body": "Deschide o aplicație de înregistrare a somnului și pornește-o chiar înainte să adormi. În SleepSonar, atingi doar <b>Merg la culcare</b>. Un reportofon obișnuit merge și el, dar va trebui să cauți într-un fișier de 8 ore."
+    },
+    {
+      "title": "Ascultă clipurile dimineața",
+      "body": "Aplicațiile de înregistrare a somnului păstrează doar momentele zgomotoase ca <b>clipuri scurte</b>, deci sari direct la sforăit și la vorbitul în somn. Vezi când s-a întâmplat și cât a durat."
+    },
+    {
+      "title": "Repetă câteva nopți și caută tipare",
+      "body": "O noapte nu e de ajuns. Înregistrează <b>mai multe nopți</b> și notează ce a fost diferit, de exemplu alcool, cafeină, sport târziu sau poziția de dormit, și vei vedea ce nopți sunt mai grele."
+    }
+  ],
+  "note": "Notă: aplicațiile de înregistrare de pe telefon nu sunt dispozitive medicale și nu pot diagnostica sau trata tulburările de somn. Dacă observi pauze în respirație sau somnolență puternică în timpul zilei, vorbește cu un specialist din domeniul sănătății.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Înregistrare sforăit și vorbit în somn",
+  "cta_title": "De la înregistrare la raportul de dimineață",
+  "cta_intro": "<b>SleepSonar</b> ascultă toată noaptea sforăitul, vorbitul în somn și tusea după ce atingi „Merg la culcare”, apoi îți arată dimineața clipuri de redat și un scor al somnului.",
+  "features": [
+    "<b>Clipuri cu sforăit și vorbit în somn</b>: doar momentele zgomotoase, gata de redat dimineața.",
+    "<b>Scor al somnului de la 0 la 100</b>, cu motivele din spate.",
+    "<b>Alarmă inteligentă</b> care te trezește într-un moment de somn ușor, în intervalul ales.",
+    "Fără reclame, fără cont. Înregistrările rămân pe telefon, iar tu alegi cât timp se păstrează clipurile."
+  ],
+  "cta_note": "SleepSonar nu este un dispozitiv medical și nu diagnostichează și nu tratează nicio afecțiune.",
+  "play_button": "Descarcă din Google Play",
+  "video_title": "Videoclip de prezentare SleepSonar",
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "q": "Înregistrările mele sunt încărcate pe un server?",
+      "a": "SleepSonar nu trimite niciodată înregistrări pe un server; ele rămân pe telefon. Versiunea actuală nici nu folosește permisiunea de internet."
+    },
+    {
+      "q": "Înregistrarea toată noaptea nu îmi consumă bateria sau nu îmi umple memoria?",
+      "a": "Folosirea microfonului toată noaptea consumă baterie, așa că lasă telefonul la încărcat. SleepSonar păstrează doar clipuri scurte din momentele zgomotoase și te lasă să alegi cât timp se păstrează, deci spațiul ocupat rămâne mic."
+    },
+    {
+      "q": "Va înregistra și sforăitul partenerului meu?",
+      "a": "Un telefon nu poate ști al cui este sunetul, deci pot fi înregistrate sunetele oricui din cameră. Dacă ții telefonul mai aproape de cap, sunetele tale se aud mai tare."
+    },
+    {
+      "q": "De ce o aplicație de înregistrare a somnului și nu un reportofon?",
+      "a": "Un reportofon lasă un singur fișier de 8 ore prin care trebuie să cauți. O aplicație de înregistrare a somnului păstrează doar sforăitul și vorbitul în somn ca clipuri și rezumă când și cât de des s-au întâmplat."
+    }
+  ],
+  "back_home": "Înapoi la pagina principală Mudol Labs"
+}

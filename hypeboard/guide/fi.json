@@ -1,0 +1,75 @@
+{
+  "lang_name": "Suomi",
+  "lang_switch_label": "Kieli",
+  "title": "LED-juoksuteksti konserttiin puhelimella: näin teet sen",
+  "meta_description": "Tee puhelimella LED-juoksuteksti konserttiin tai peliin: valitse teksti, tyyli, nopeus ja kirkkaus ja tarkista paikan säännöt ennen tapahtumaa.",
+  "og_title": "LED-juoksuteksti konserttiin puhelimella: näin teet sen",
+  "og_description": "Valitse teksti, tyyli, nopeus ja kirkkaus ja tarkista paikan säännöt. Muuta puhelimesi LED-juoksutekstiksi konserttiin tai peliin.",
+  "h1_main": "LED-juoksuteksti konserttiin",
+  "h1_accent": "puhelimella",
+  "intro": [
+    "Eturivi konsertissa, katsomo ottelussa tai saapuvien aula lentokentällä. LED-kylttiä ei tarvitse ostaa: puhelimesi näyttää kirkasta juoksutekstiä.",
+    "Näillä vaiheilla saat kyltin, joka näkyy kauas."
+  ],
+  "howto_name": "Näin teet LED-juoksutekstin konserttiin Android-puhelimella",
+  "howto_description": "Muuta Android-puhelin LED-juoksutekstiksi konserttiin tai peliin ja käytä sitä tapahtumapaikalla.",
+  "steps": [
+    {
+      "title": "Pidä viesti lyhyenä",
+      "body": "<b>Mitä lyhyempi</b>, sitä helpompi lukea kaukaa. Nimi, lyhyt kannustushuuto ja ehkä yksi emoji riittää."
+    },
+    {
+      "title": "Valitse tyyli ja värit",
+      "body": "Valitse tyyli, esimerkiksi <b>Neon, LED-pisteet, Retro tai Sateenkaari</b>, ja sovita tekstin ja taustan värit joukkueesi tai fanijoukkosi mukaan. Vaalea teksti tummalla taustalla näkyy parhaiten."
+    },
+    {
+      "title": "Säädä nopeus ja suunta",
+      "body": "Liian nopeasti kulkevaa tekstiä on vaikea lukea. <b>Hidasta sitä</b> tai jätä lyhyt viesti paikalleen."
+    },
+    {
+      "title": "Suurin kirkkaus ja näyttö päälle",
+      "body": "Sali on pimeä, mutta lavavalot ovat kirkkaat. Ota käyttöön <b>suurin kirkkaus</b> ja <b>näyttö pysyy päällä</b>, ettei se himmene kesken esityksen."
+    },
+    {
+      "title": "Vaaka-asento, koko näyttö ja lukitus",
+      "body": "Pidä puhelinta vaakasuunnassa ja näytä kyltti <b>koko näytöllä</b>. Ota <b>lukitus</b> käyttöön, ettei kyltti sulkeudu heiluttaessasi sitä."
+    },
+    {
+      "title": "Tarkista ennen esitystä",
+      "body": "Lataa akku ja ota mukaan varavirtalähde. Tapahtumapaikalla voi olla <b>sääntöjä kylttien koosta ja kirkkaudesta</b>, joten selvitä ne etukäteen."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "LED-juoksuteksti",
+  "cta_title": "Kirjoita viesti, saat kyltin",
+  "cta_intro": "<b>Hypeboard</b> muuttaa puhelimesi LED-juoksutekstiksi heti kun alat kirjoittaa. Kannustaessasi mikään mainos ei pomppaa esiin.",
+  "features": [
+    "<b>Live-esikatselu</b> kirjoittaessasi.",
+    "<b>Tyylit</b>: Neon, LED-pisteet, Retro, Sateenkaari sekä kymmeniä värejä ja liukuvärejä.",
+    "<b>Lavatila</b>: koko näyttö, vaaka-asento, suurin kirkkaus, näyttö päällä, lukitus.",
+    "Ilmainen ilman tilausta, rekisteröitymistä tai mainoksia, ja toimii ilman nettiä."
+  ],
+  "cta_note": "Hypeboard toimii ilman internet-oikeutta, ja kylttisi pysyvät puhelimessasi.",
+  "play_button": "Lataa Google Playsta",
+  "video_title": "Hypeboardin esittelyvideo",
+  "faq_title": "Usein kysytyt kysymykset",
+  "faq": [
+    {
+      "q": "Onko se ilmainen?",
+      "a": "Kyllä. Hypeboardissa ei ole tilausta, maksumuuria eikä mainoksia."
+    },
+    {
+      "q": "Toimiiko se ilman kenttää tapahtumapaikalla?",
+      "a": "Kyllä. Hypeboard ei käytä internetiä, joten se toimii vaikka paikalla ei olisi dataa."
+    },
+    {
+      "q": "Kulkeeko pitkä teksti katkeamatta?",
+      "a": "Kyllä. Pitkät viestit kulkevat sulavasti millä tahansa nopeudella katkeamatta tai katoamatta."
+    },
+    {
+      "q": "Saanko käyttää puhelimen LED-kylttiä konsertissa?",
+      "a": "Yleensä kyllä, mutta jokaisella paikalla on omat sääntönsä kylteille, joten tarkista ne ensin. Pidä kylttiä silmien tason alapuolella, ettet peitä näkyvyyttä takana oleville."
+    }
+  ],
+  "back_home": "Takaisin Mudol Labsin etusivulle"
+}

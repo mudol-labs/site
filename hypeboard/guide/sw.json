@@ -1,0 +1,75 @@
+{
+  "lang_name": "Kiswahili",
+  "lang_switch_label": "Lugha",
+  "title": "Jinsi ya Kutengeneza Bango la LED la Tamasha kwenye Simu",
+  "meta_description": "Tengeneza bango la LED linalosogea kwa matamasha na mechi kwenye simu: chagua maandishi, mtindo, kasi na mwangaza, kisha angalia kanuni za ukumbi.",
+  "og_title": "Jinsi ya Kutengeneza Bango la LED la Tamasha kwenye Simu",
+  "og_description": "Chagua maandishi, mtindo, kasi na mwangaza, kisha angalia kanuni za ukumbi. Geuza simu yako kuwa bango la LED linalosogea kwa matamasha na mechi.",
+  "h1_main": "Tengeneza bango la LED la tamasha",
+  "h1_accent": "kwenye simu yako",
+  "intro": [
+    "Mstari wa mbele kwenye tamasha, jukwaani uwanjani, au kwenye lango la wanaowasili uwanja wa ndege. Huhitaji kununua bango la LED: simu yako inaweza kuonyesha maandishi angavu yanayosogea.",
+    "Fuata hatua hizi nawe utakuwa na bango linalosomeka kutoka mbali."
+  ],
+  "howto_name": "Jinsi ya kutengeneza bango la LED la tamasha kwenye simu ya Android",
+  "howto_description": "Geuza simu ya Android kuwa bango la LED linalosogea kwa matamasha na mechi, na ulitumie ukumbini.",
+  "steps": [
+    {
+      "title": "Weka ujumbe mfupi",
+      "body": "<b>Mfupi ni rahisi zaidi</b> kusoma kutoka mbali. Jina, kauli fupi ya kushangilia na labda emoji moja vinatosha."
+    },
+    {
+      "title": "Chagua mtindo na rangi",
+      "body": "Chagua mtindo kama <b>neon, vitone vya LED, retro au upinde wa mvua</b>, kisha weka rangi za maandishi na mandharinyuma zilingane na timu au msanii wako. Maandishi angavu kwenye mandharinyuma meusi husomeka vizuri zaidi."
+    },
+    {
+      "title": "Weka kasi na mwelekeo",
+      "body": "Maandishi yanayosogea haraka sana ni magumu kusoma. <b>Yapunguzie kasi</b>, au acha ujumbe mfupi usimame."
+    },
+    {
+      "title": "Mwangaza wa juu kabisa na skrini iwake",
+      "body": "Ukumbi una giza lakini taa za jukwaani ni kali. Washa <b>mwangaza wa juu kabisa</b> na <b>skrini iendelee kuwaka</b> ili isififie katikati ya onyesho."
+    },
+    {
+      "title": "Tumia mlalo, skrini nzima na ufunge",
+      "body": "Shika simu kwa mlalo na uonyeshe bango kwenye <b>skrini nzima</b>. Washa <b>kufunga skrini</b> ili lisifungwe unapolipeperusha."
+    },
+    {
+      "title": "Hakiki kabla ya onyesho",
+      "body": "Chaji betri na ubebe power bank. Kumbi zinaweza kuwa na <b>kanuni kuhusu ukubwa na mwangaza wa mabango</b>, kwa hiyo zikague mapema."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Bango la LED",
+  "cta_title": "Andika ujumbe, upate bango",
+  "cta_intro": "<b>Hypeboard</b> inageuza simu yako kuwa bango la LED linalosogea mara tu unapoandika. Hakuna tangazo linalojitokeza unaposhangilia.",
+  "features": [
+    "<b>Onyesho la moja kwa moja</b> unapoandika.",
+    "<b>Mitindo</b>: neon, vitone vya LED, retro, upinde wa mvua, rangi na michanganyiko mingi.",
+    "<b>Hali ya jukwaa</b>: skrini nzima, mlalo, mwangaza wa juu kabisa, skrini iendelee kuwaka, kufunga.",
+    "Bure bila usajili, akaunti wala matangazo, na inafanya kazi bila intaneti."
+  ],
+  "cta_note": "Hypeboard inafanya kazi bila ruhusa ya intaneti, na mabango yako yanabaki kwenye simu yako.",
+  "play_button": "Ipate kwenye Google Play",
+  "video_title": "Video ya utangulizi ya Hypeboard",
+  "faq_title": "Maswali yanayoulizwa mara kwa mara",
+  "faq": [
+    {
+      "q": "Je, ni bure?",
+      "a": "Ndiyo. Hypeboard haina usajili wa malipo, ukuta wa malipo wala matangazo."
+    },
+    {
+      "q": "Je, inafanya kazi bila mtandao ukumbini?",
+      "a": "Ndiyo. Hypeboard haitumii intaneti, kwa hiyo inafanya kazi hata ukumbi usipokuwa na data."
+    },
+    {
+      "q": "Je, maandishi marefu husogea bila kukatika?",
+      "a": "Ndiyo. Ujumbe mrefu husogea vizuri kwa kasi yoyote bila kukatika wala kutoweka."
+    },
+    {
+      "q": "Naweza kutumia bango la LED la simu kwenye tamasha?",
+      "a": "Mara nyingi ndiyo, lakini kila ukumbi una kanuni zake kuhusu mabango, kwa hiyo angalia kwanza, na ulishike chini ya usawa wa macho ili usiwazibie walio nyuma yako."
+    }
+  ],
+  "back_home": "Rudi ukurasa wa mwanzo wa Mudol Labs"
+}

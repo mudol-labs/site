@@ -1,0 +1,75 @@
+{
+  "lang_name": "Română",
+  "lang_switch_label": "Limbă",
+  "title": "Cum faci un panou LED de concert pe telefon",
+  "meta_description": "Fă un panou LED cu text defilant pentru concerte și meciuri pe telefon: alege textul, stilul, viteza și luminozitatea, apoi verifică regulile locației.",
+  "og_title": "Cum faci un panou LED de concert pe telefon",
+  "og_description": "Alege textul, stilul, viteza și luminozitatea, apoi verifică regulile locației. Transformă telefonul într-un panou LED defilant pentru concerte și meciuri.",
+  "h1_main": "Fă un panou LED de concert",
+  "h1_accent": "pe telefon",
+  "intro": [
+    "În primul rând la concert, în tribună la meci sau în sala de sosiri a aeroportului. Nu trebuie să cumperi un panou LED: telefonul poate afișa un text defilant, foarte luminos.",
+    "Urmează acești pași și vei avea un panou care se citește de departe."
+  ],
+  "howto_name": "Cum faci un panou LED de concert pe un telefon Android",
+  "howto_description": "Transformă un telefon Android într-un panou LED defilant pentru concerte și meciuri și folosește-l la eveniment.",
+  "steps": [
+    {
+      "title": "Păstrează mesajul scurt",
+      "body": "<b>Cu cât e mai scurt</b>, cu atât se citește mai ușor de la distanță. Un nume, o urare scurtă și poate un emoji sunt suficiente."
+    },
+    {
+      "title": "Alege un stil și culorile",
+      "body": "Alege un stil precum <b>neon, puncte LED, retro sau curcubeu</b> și potrivește culorile textului și fundalului cu echipa sau artistul tău. Textul deschis pe fundal închis se citește cel mai bine."
+    },
+    {
+      "title": "Setează viteza și direcția",
+      "body": "Un text care defilează prea repede se citește greu. <b>Încetinește-l</b> sau lasă un mesaj scurt nemișcat."
+    },
+    {
+      "title": "Luminozitate maximă și ecran mereu aprins",
+      "body": "Sala e întunecată, dar luminile de pe scenă sunt puternice. Activează <b>luminozitatea maximă</b> și <b>ecranul mereu aprins</b>, ca să nu se întunece în timpul spectacolului."
+    },
+    {
+      "title": "Folosește modul peisaj, ecran complet și blochează",
+      "body": "Ține telefonul pe orizontală și afișează panoul pe <b>ecran complet</b>. Activează <b>blocarea ecranului</b>, ca să nu se închidă în timp ce flutui telefonul."
+    },
+    {
+      "title": "Verifică înainte de spectacol",
+      "body": "Încarcă bateria și ia o baterie externă. Locațiile pot avea <b>reguli privind dimensiunea și luminozitatea panourilor</b>, așa că verifică din timp."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Panou LED Defilant",
+  "cta_title": "Scrii un mesaj și ai panoul",
+  "cta_intro": "<b>Hypeboard</b> transformă telefonul într-un panou LED defilant imediat ce scrii. Nicio reclamă nu apare cât timp încurajezi.",
+  "features": [
+    "<b>Previzualizare live</b> în timp ce scrii.",
+    "<b>Stiluri</b>: neon, puncte LED, retro, curcubeu, zeci de culori și gradienți.",
+    "<b>Mod scenă</b>: ecran complet, peisaj, luminozitate maximă, ecran mereu aprins, blocare.",
+    "Gratuit, fără abonament, cont sau reclame, și funcționează fără internet."
+  ],
+  "cta_note": "Hypeboard funcționează fără permisiunea de internet, iar panourile tale rămân pe telefon.",
+  "play_button": "Descarcă din Google Play",
+  "video_title": "Videoclip de prezentare Hypeboard",
+  "faq_title": "Întrebări frecvente",
+  "faq": [
+    {
+      "q": "Este gratuit?",
+      "a": "Da. Hypeboard nu are abonament, paywall sau reclame."
+    },
+    {
+      "q": "Funcționează fără semnal la eveniment?",
+      "a": "Da. Hypeboard nu folosește internetul, deci funcționează chiar și când locația nu are date."
+    },
+    {
+      "q": "Textul lung defilează fără să se taie?",
+      "a": "Da. Mesajele lungi defilează fluid la orice viteză, fără să se întrerupă sau să dispară."
+    },
+    {
+      "q": "Pot folosi un panou LED pe telefon la un concert?",
+      "a": "De obicei da, dar fiecare locație are propriile reguli pentru panouri, așa că verifică mai întâi. Ține panoul sub nivelul ochilor, ca să nu blochezi vederea celor din spate."
+    }
+  ],
+  "back_home": "Înapoi la pagina principală Mudol Labs"
+}

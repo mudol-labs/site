@@ -1,0 +1,75 @@
+{
+  "lang_name": "Magyar",
+  "lang_switch_label": "Nyelv",
+  "title": "LED futószöveg koncertre telefonnal: így készítsd el",
+  "meta_description": "Készíts telefonnal LED futószöveget koncertre vagy meccsre: válaszd ki a szöveget, stílust, sebességet és fényerőt, és nézd meg a helyszín szabályait.",
+  "og_title": "LED futószöveg koncertre telefonnal: így készítsd el",
+  "og_description": "Válaszd ki a szöveget, stílust, sebességet és fényerőt, és nézd meg a helyszín szabályait. Változtasd telefonod LED futószöveggé koncertre és meccsre.",
+  "h1_main": "LED futószöveg koncertre",
+  "h1_accent": "telefonnal",
+  "intro": [
+    "Első sor a koncerten, szurkolói szektor a meccsen vagy az érkezési csarnok a reptéren. LED-táblát nem kell venned: a telefonod fényes, futó szöveget tud mutatni.",
+    "Kövesd ezeket a lépéseket, és olyan táblád lesz, amelyet messziről is el lehet olvasni."
+  ],
+  "howto_name": "Így készíts LED futószöveget koncertre Android-telefonnal",
+  "howto_description": "Változtass egy Android-telefont futó LED-táblává koncertekhez és meccsekhez, és használd a helyszínen.",
+  "steps": [
+    {
+      "title": "Tartsd rövidre az üzenetet",
+      "body": "<b>Minél rövidebb</b>, annál könnyebb messziről elolvasni. Egy név, egy rövid biztatás és talán egy emoji bőven elég."
+    },
+    {
+      "title": "Válassz stílust és színeket",
+      "body": "Válassz stílust, például <b>Neon, LED-pontok, Retró vagy Szivárvány</b>, és igazítsd a szöveg és a háttér színét a csapatodhoz vagy a rajongótáborodhoz. A világos szöveg sötét háttéren olvasható a legjobban."
+    },
+    {
+      "title": "Állítsd be a sebességet és az irányt",
+      "body": "A túl gyorsan futó szöveget nehéz olvasni. <b>Lassítsd le</b>, vagy a rövid üzenetet hagyd állni."
+    },
+    {
+      "title": "Maximális fényerő és bekapcsolva tartott képernyő",
+      "body": "A helyszín sötét, de a színpadi fények erősek. Kapcsold be a <b>maximális fényerőt</b> és a <b>képernyő bekapcsolva tartását</b>, hogy a show közben ne halványodjon el."
+    },
+    {
+      "title": "Fekvő mód, teljes képernyő és zárolás",
+      "body": "Tartsd a telefont fektetve, és mutasd a táblát <b>teljes képernyőn</b>. Kapcsold be a <b>zárolást</b>, hogy lengetés közben ne záródjon be."
+    },
+    {
+      "title": "Ellenőrizd a show előtt",
+      "body": "Töltsd fel az akkumulátort, és vigyél powerbankot. A helyszíneken lehetnek <b>szabályok a táblák méretére és fényerejére</b>, ezért előre érdeklődj."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "LED futószöveg",
+  "cta_title": "Írd be az üzenetet, kész a tábla",
+  "cta_intro": "A <b>Hypeboard</b> a gépelés pillanatában futó LED-táblává alakítja a telefonodat. Szurkolás közben nem ugrik fel reklám.",
+  "features": [
+    "<b>Élő előnézet</b> gépelés közben.",
+    "<b>Stílusok</b>: Neon, LED-pontok, Retró, Szivárvány, valamint több tucat szín és színátmenet.",
+    "<b>Színpad mód</b>: teljes képernyő, fekvő nézet, maximális fényerő, bekapcsolva tartott képernyő, zárolás.",
+    "Ingyenes, előfizetés, regisztráció és reklám nélkül, és internet nélkül is működik."
+  ],
+  "cta_note": "A Hypeboard internetengedély nélkül működik, és a tábláid a telefonodon maradnak.",
+  "play_button": "Letöltés a Google Playen",
+  "video_title": "A Hypeboard bemutatóvideója",
+  "faq_title": "Gyakori kérdések",
+  "faq": [
+    {
+      "q": "Ingyenes?",
+      "a": "Igen. A Hypeboardban nincs előfizetés, fizetőfal vagy reklám."
+    },
+    {
+      "q": "Működik térerő nélkül a helyszínen?",
+      "a": "Igen. A Hypeboard nem használ internetet, ezért akkor is működik, ha a helyszínen nincs adat."
+    },
+    {
+      "q": "A hosszú szöveg is levágás nélkül fut?",
+      "a": "Igen. A hosszú üzenetek bármilyen sebességnél simán futnak, nem törnek meg és nem tűnnek el."
+    },
+    {
+      "q": "Használhatok telefonos LED-táblát koncerten?",
+      "a": "Általában igen, de minden helyszínnek megvannak a saját szabályai a táblákra, ezért előbb nézd meg őket. Szemmagasság alatt tartsd, hogy ne takard el a mögötted állók elől a kilátást."
+    }
+  ],
+  "back_home": "Vissza a Mudol Labs főoldalára"
+}

@@ -1,0 +1,75 @@
+{
+  "lang_name": "Filipino",
+  "lang_switch_label": "Wika",
+  "title": "Paano gumawa ng LED banner sign para sa concert sa phone",
+  "meta_description": "Gumawa ng umaandar na LED banner sign para sa concert at laro gamit ang phone: piliin ang text, style, bilis at liwanag, at alamin ang rules ng venue.",
+  "og_title": "Paano gumawa ng LED banner sign para sa concert sa phone",
+  "og_description": "Piliin ang text, style, bilis at liwanag, at alamin ang rules ng venue. Gawing umaandar na LED banner ang phone mo para sa concert at laro.",
+  "h1_main": "Gumawa ng LED banner sign para sa concert",
+  "h1_accent": "gamit ang phone",
+  "intro": [
+    "Front row sa concert, bleachers sa laro, o arrival gate sa airport. Hindi mo kailangang bumili ng LED sign: kaya ng phone mo na magpakita ng maliwanag na umaandar na text.",
+    "Sundin ang mga hakbang na ito at magkakaroon ka ng sign na nababasa kahit malayo."
+  ],
+  "howto_name": "Paano gumawa ng LED banner sign para sa concert sa Android phone",
+  "howto_description": "Gawing umaandar na LED banner sign ang Android phone para sa concert at laro, at gamitin ito sa venue.",
+  "steps": [
+    {
+      "title": "Gawing maikli ang mensahe",
+      "body": "<b>Mas madaling basahin</b> ang maikli kahit malayo. Sapat na ang pangalan, maikling sigaw ng suporta, at siguro isang emoji."
+    },
+    {
+      "title": "Pumili ng style at kulay",
+      "body": "Pumili ng style gaya ng <b>Neon, LED dots, Retro o Bahaghari</b> at itugma ang kulay ng text at background sa team o fandom mo. Pinakamalinaw ang maliwanag na text sa madilim na background."
+    },
+    {
+      "title": "I-set ang bilis at direksyon",
+      "body": "Mahirap basahin ang text na masyadong mabilis. <b>Pabagalin ito</b>, o iwanang hindi gumagalaw ang maikling mensahe."
+    },
+    {
+      "title": "Max na liwanag at laging bukas ang screen",
+      "body": "Madilim ang venue pero malakas ang ilaw sa stage. I-on ang <b>max na liwanag</b> at ang <b>pagpapanatiling bukas ng screen</b> para hindi ito mag-dim sa gitna ng show."
+    },
+    {
+      "title": "Landscape, full screen, at i-lock",
+      "body": "Hawakan ang phone nang pahiga at ipakita ang sign sa <b>full screen</b>. I-on ang <b>lock</b> para hindi ito magsara habang winawagayway mo."
+    },
+    {
+      "title": "Mag-check bago ang show",
+      "body": "I-charge ang baterya at magdala ng power bank. Maaaring may <b>rules ang venue sa laki at liwanag ng sign</b>, kaya alamin ito nang maaga."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "LED Banner & Sign",
+  "cta_title": "Mag-type ng mensahe, may sign ka na",
+  "cta_intro": "Ginagawang umaandar na LED banner ng <b>Hypeboard</b> ang phone mo pagka-type mo. Walang lalabas na ad habang nagchi-cheer ka.",
+  "features": [
+    "<b>Live preview</b> habang nagta-type.",
+    "<b>Mga style</b>: Neon, LED dots, Retro, Bahaghari, at dose-dosenang kulay at gradient.",
+    "<b>Stage mode</b>: full screen, landscape, max na liwanag, laging bukas ang screen, lock.",
+    "Libre, walang subscription, sign-up o ad, at gumagana kahit walang internet."
+  ],
+  "cta_note": "Gumagana ang Hypeboard nang walang internet permission, at nasa phone mo lang ang mga sign mo.",
+  "play_button": "Kunin sa Google Play",
+  "video_title": "Intro video ng Hypeboard",
+  "faq_title": "Mga madalas itanong",
+  "faq": [
+    {
+      "q": "Libre ba ito?",
+      "a": "Oo. Walang subscription, paywall o ad ang Hypeboard."
+    },
+    {
+      "q": "Gumagana ba ito kahit walang signal sa venue?",
+      "a": "Oo. Hindi gumagamit ng internet ang Hypeboard, kaya gumagana ito kahit walang data sa venue."
+    },
+    {
+      "q": "Tuloy-tuloy ba ang pag-scroll ng mahabang text nang hindi naputol?",
+      "a": "Oo. Maayos na umaandar ang mahahabang mensahe sa kahit anong bilis nang hindi nabubuwag o nawawala."
+    },
+    {
+      "q": "Puwede bang gumamit ng LED sign sa phone sa concert?",
+      "a": "Kadalasan oo, pero may sariling rules ang bawat venue tungkol sa mga sign, kaya mag-check muna. Hawakan ito sa ibaba ng eye level para hindi mo harangan ang nasa likod mo."
+    }
+  ],
+  "back_home": "Bumalik sa home ng Mudol Labs"
+}

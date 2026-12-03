@@ -1,0 +1,75 @@
+{
+  "lang_name": "Türkçe",
+  "lang_switch_label": "Dil",
+  "title": "Telefonda Konser LED Tabelası Nasıl Yapılır",
+  "meta_description": "Konser ve maçlar için telefonda kayan yazılı LED tabela yap: metni, stili, hızı ve parlaklığı seç, sonra mekânın kurallarını kontrol et.",
+  "og_title": "Telefonda Konser LED Tabelası Nasıl Yapılır",
+  "og_description": "Metni, stili, hızı ve parlaklığı seç, sonra mekânın kurallarını kontrol et. Telefonunu konser ve maçlar için kayan yazılı LED tabelaya çevir.",
+  "h1_main": "Telefonda konser LED tabelası",
+  "h1_accent": "yap",
+  "intro": [
+    "Konserde ön sıra, tribün ya da havalimanında karşılama. LED tabela almana gerek yok: telefonun parlak, kayan bir yazı gösterebilir.",
+    "Bu adımları izlersen uzaktan okunan bir tabelan olur."
+  ],
+  "howto_name": "Android telefonda konser LED tabelası nasıl yapılır",
+  "howto_description": "Android telefonunu konserler ve maçlar için kayan yazılı LED tabelaya çevir ve mekânda kullan.",
+  "steps": [
+    {
+      "title": "Mesajı kısa tut",
+      "body": "Uzaktan okumak için <b>kısa olan daha iyi</b>. Bir isim, kısa bir tezahürat ve belki bir emoji yeter."
+    },
+    {
+      "title": "Stil ve renkleri seç",
+      "body": "<b>Neon, LED noktalar, retro ya da gökkuşağı</b> gibi bir stil seç, yazı ve arka plan renklerini takımına ya da sanatçına göre ayarla. Koyu arka planda parlak yazı en iyi okunur."
+    },
+    {
+      "title": "Hızı ve yönü ayarla",
+      "body": "Çok hızlı kayan yazı okunmaz. <b>Hızı düşür</b> ya da kısa bir mesajı sabit bırak."
+    },
+    {
+      "title": "Maksimum parlaklık ve ekranı açık tut",
+      "body": "Salon karanlık ama sahne ışıkları güçlü. <b>Maksimum parlaklığı</b> ve <b>ekranı açık tutmayı</b> aç ki gösteri sırasında ekran kararmasın."
+    },
+    {
+      "title": "Yatay, tam ekran ve kilitli kullan",
+      "body": "Telefonu yatay tut ve tabelayı <b>tam ekranda</b> göster. Sallarken kapanmasın diye <b>kilidi</b> aç."
+    },
+    {
+      "title": "Gösteriden önce kontrol et",
+      "body": "Bataryayı şarj et ve yanına powerbank al. Mekânların <b>tabela boyutu ve parlaklığıyla ilgili kuralları</b> olabilir, bu yüzden önceden kontrol et."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "LED Kayan Yazı",
+  "cta_title": "Mesajı yaz, tabelan hazır",
+  "cta_intro": "<b>Hypeboard</b>, sen yazar yazmaz telefonunu kayan yazılı bir LED tabelaya çevirir. Tezahürat ederken reklam çıkmaz.",
+  "features": [
+    "Yazarken <b>canlı önizleme</b>.",
+    "<b>Stiller</b>: neon, LED noktalar, retro, gökkuşağı, onlarca renk ve geçiş.",
+    "<b>Sahne modu</b>: tam ekran, yatay, maksimum parlaklık, ekranı açık tut, kilit.",
+    "Ücretsiz; abonelik, üyelik ya da reklam yok ve internetsiz çalışır."
+  ],
+  "cta_note": "Hypeboard internet izni olmadan çalışır ve tabelaların telefonunda kalır.",
+  "play_button": "Google Play'den indir",
+  "video_title": "Hypeboard tanıtım videosu",
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "q": "Ücretsiz mi?",
+      "a": "Evet. Hypeboard'da abonelik, ödeme duvarı ve reklam yok."
+    },
+    {
+      "q": "Mekânda sinyal olmasa da çalışır mı?",
+      "a": "Evet. Hypeboard internet kullanmaz, bu yüzden mekânda veri olmasa bile çalışır."
+    },
+    {
+      "q": "Uzun yazı kesilmeden kayar mı?",
+      "a": "Evet. Uzun mesajlar her hızda takılmadan ve kaybolmadan akıcı şekilde kayar."
+    },
+    {
+      "q": "Konserde telefon LED tabelası kullanabilir miyim?",
+      "a": "Genellikle evet, ama her mekânın tabelalarla ilgili kendi kuralları var, bu yüzden önce kontrol et. Arkandakilerin görüşünü kapatmamak için tabelayı göz hizasının altında tut."
+    }
+  ],
+  "back_home": "Mudol Labs ana sayfasına dön"
+}

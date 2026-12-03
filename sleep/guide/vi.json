@@ -1,0 +1,72 @@
+{
+  "lang_name": "Tiếng Việt",
+  "lang_switch_label": "Ngôn ngữ",
+  "title": "Cách ghi âm tiếng ngáy và nói mơ khi ngủ bằng điện thoại Android",
+  "meta_description": "Bạn có ngáy hay nói mơ không? Hãy ghi âm bằng điện thoại Android: đặt máy ở đâu, nghe lại vào buổi sáng và nhận ra quy luật sau vài đêm như thế nào.",
+  "og_title": "Cách ghi âm tiếng ngáy và nói mơ khi ngủ bằng điện thoại Android",
+  "og_description": "Đặt điện thoại ở đâu, nghe lại vào buổi sáng và nhận ra quy luật sau vài đêm như thế nào.",
+  "h1_main": "Ghi âm tiếng ngáy và nói mơ của bạn",
+  "h1_accent": "trên Android",
+  "intro": [
+    "Trước khi hỏi người bên cạnh “Mình có ngáy không?” hay “Mình có nói mơ không?”, bạn có thể tự kiểm tra. Điện thoại Android có thể ghi âm suốt đêm để sáng ra bạn nghe lại.",
+    "Chuẩn bị theo thứ tự này, bạn sẽ có bản ghi rõ ràng ngay từ đêm đầu tiên."
+  ],
+  "howto_name": "Cách tự ghi âm tiếng ngáy và nói mơ bằng điện thoại Android",
+  "howto_description": "Ghi âm tiếng ngáy và nói mơ suốt đêm bằng điện thoại Android, nghe lại vào buổi sáng và tìm quy luật qua nhiều đêm.",
+  "steps": [
+    {
+      "title": "Đặt điện thoại gần đầu",
+      "body": "Đặt máy <b>trong khoảng 1 m</b> tính từ đầu, trên tủ đầu giường hoặc nệm, màn hình hướng lên để micro không bị chăn che. Máy ghi âm cả đêm nên hãy <b>cắm sạc</b>."
+    },
+    {
+      "title": "Giảm tiếng ồn xung quanh",
+      "body": "Quạt, máy lọc không khí và TV có thể át tiếng ngáy. Hãy tắt hoặc để xa nếu được. Bật <b>Không làm phiền</b> để thông báo không đánh thức bạn."
+    },
+    {
+      "title": "Bắt đầu ghi âm rồi đi ngủ",
+      "body": "Mở ứng dụng ghi âm giấc ngủ và bắt đầu ngay trước khi ngủ. Trong SleepSonar, bạn chỉ cần nhấn <b>Đi ngủ thôi</b>. Máy ghi âm thông thường cũng được, nhưng bạn sẽ phải tua qua tệp dài 8 tiếng."
+    },
+    {
+      "title": "Nghe lại các đoạn ghi vào buổi sáng",
+      "body": "Ứng dụng ghi âm giấc ngủ chỉ giữ những lúc có tiếng động dưới dạng <b>đoạn ngắn</b>, nên bạn có thể nhảy thẳng tới tiếng ngáy và tiếng nói mơ. Xem nó xảy ra lúc nào và kéo dài bao lâu."
+    },
+    {
+      "title": "Lặp lại vài đêm và tìm quy luật",
+      "body": "Một đêm là chưa đủ. Hãy ghi âm <b>nhiều đêm</b> và ghi lại điều khác biệt như rượu bia, caffeine, tập muộn hay tư thế ngủ, bạn sẽ dần thấy đêm nào tệ hơn."
+    }
+  ],
+  "note": "Lưu ý: Ứng dụng ghi âm trên điện thoại không phải thiết bị y tế và không thể chẩn đoán hay điều trị rối loạn giấc ngủ. Nếu bạn nhận thấy có lúc ngừng thở hoặc buồn ngủ nặng vào ban ngày, hãy trao đổi với chuyên gia y tế.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Ghi âm tiếng ngáy và nói mơ",
+  "cta_title": "Từ bản ghi âm đến báo cáo buổi sáng",
+  "cta_intro": "Sau khi bạn nhấn “Đi ngủ thôi”, <b>SleepSonar</b> lắng nghe tiếng ngáy, tiếng nói mơ và tiếng ho suốt đêm, rồi buổi sáng hiển thị các đoạn ghi để phát lại cùng điểm giấc ngủ.",
+  "features": [
+    "<b>Đoạn ghi tiếng ngáy và nói mơ</b>: chỉ những lúc có tiếng động, sẵn sàng phát vào buổi sáng.",
+    "<b>Điểm giấc ngủ 0–100</b> kèm lý do.",
+    "<b>Báo thức thông minh</b> đánh thức bạn lúc ngủ nông trong khung giờ thức dậy của bạn.",
+    "Không quảng cáo, không cần tài khoản. Bản ghi nằm trên điện thoại của bạn và bạn chọn giữ các đoạn ghi trong bao lâu."
+  ],
+  "cta_note": "SleepSonar không phải thiết bị y tế và không chẩn đoán hay điều trị bất kỳ tình trạng nào.",
+  "play_button": "Tải trên Google Play",
+  "video_title": "Video giới thiệu SleepSonar",
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "q": "Bản ghi âm của tôi có bị tải lên máy chủ không?",
+      "a": "SleepSonar không bao giờ gửi bản ghi lên máy chủ; chúng nằm trên điện thoại của bạn. Phiên bản hiện tại thậm chí không dùng quyền truy cập internet."
+    },
+    {
+      "q": "Ghi âm cả đêm có làm hao pin hoặc đầy bộ nhớ không?",
+      "a": "Dùng micro cả đêm có tốn pin, vì vậy hãy cắm sạc. SleepSonar chỉ giữ các đoạn ngắn của những lúc có tiếng động và cho bạn chọn thời gian lưu giữ, nên dung lượng vẫn nhỏ."
+    },
+    {
+      "q": "Nó có ghi cả tiếng ngáy của người bên cạnh không?",
+      "a": "Điện thoại không phân biệt được âm thanh của ai, nên âm thanh của bất kỳ ai trong phòng đều có thể được ghi. Đặt điện thoại gần đầu bạn hơn sẽ làm âm thanh của bạn to hơn."
+    },
+    {
+      "q": "Tại sao dùng ứng dụng ghi âm giấc ngủ thay vì máy ghi âm?",
+      "a": "Máy ghi âm để lại một tệp dài 8 tiếng mà bạn phải tự dò tìm. Ứng dụng ghi âm giấc ngủ chỉ giữ tiếng ngáy và tiếng nói mơ dưới dạng đoạn ghi và tóm tắt khi nào, bao nhiêu lần chúng xảy ra."
+    }
+  ],
+  "back_home": "Quay lại trang chủ Mudol Labs"
+}

@@ -1,0 +1,75 @@
+{
+  "lang_name": "Tiếng Việt",
+  "lang_switch_label": "Ngôn ngữ",
+  "title": "Cách làm bảng LED chữ chạy đi concert trên điện thoại",
+  "meta_description": "Làm bảng LED chữ chạy cho concert và trận đấu ngay trên điện thoại: chọn chữ, kiểu, tốc độ, độ sáng rồi xem quy định của địa điểm.",
+  "og_title": "Cách làm bảng LED chữ chạy đi concert trên điện thoại",
+  "og_description": "Chọn chữ, kiểu, tốc độ, độ sáng rồi xem quy định của địa điểm. Biến điện thoại thành bảng LED chữ chạy cho concert và trận đấu.",
+  "h1_main": "Làm bảng LED chữ chạy đi concert",
+  "h1_accent": "trên điện thoại",
+  "intro": [
+    "Hàng đầu concert, khán đài cổ vũ hay cổng đón người ở sân bay. Bạn không cần mua bảng LED: điện thoại có thể hiện dòng chữ chạy sáng rực.",
+    "Làm theo các bước này và bạn sẽ có tấm bảng đọc được từ xa."
+  ],
+  "howto_name": "Cách làm bảng LED chữ chạy đi concert trên điện thoại Android",
+  "howto_description": "Biến điện thoại Android thành bảng LED chữ chạy cho concert và trận đấu, rồi dùng ngay tại địa điểm.",
+  "steps": [
+    {
+      "title": "Giữ thông điệp ngắn gọn",
+      "body": "<b>Càng ngắn càng dễ đọc</b> từ xa. Một cái tên, một câu cổ vũ ngắn và có thể thêm một emoji là đủ."
+    },
+    {
+      "title": "Chọn kiểu và màu",
+      "body": "Chọn kiểu như <b>neon, chấm LED, retro hoặc cầu vồng</b>, rồi đặt màu chữ và màu nền hợp với đội hoặc thần tượng của bạn. Chữ sáng trên nền tối dễ đọc nhất."
+    },
+    {
+      "title": "Đặt tốc độ và hướng chạy",
+      "body": "Chữ chạy quá nhanh rất khó đọc. Hãy <b>giảm tốc độ</b>, hoặc để dòng chữ ngắn đứng yên."
+    },
+    {
+      "title": "Độ sáng tối đa và giữ màn hình luôn sáng",
+      "body": "Khán phòng tối nhưng đèn sân khấu rất chói. Bật <b>độ sáng tối đa</b> và <b>giữ màn hình luôn sáng</b> để màn hình không bị mờ đi giữa buổi diễn."
+    },
+    {
+      "title": "Xoay ngang, toàn màn hình và khóa",
+      "body": "Cầm điện thoại nằm ngang và hiện bảng ở chế độ <b>toàn màn hình</b>. Bật <b>khóa màn hình</b> để bảng không bị đóng khi bạn vẫy."
+    },
+    {
+      "title": "Kiểm tra trước buổi diễn",
+      "body": "Sạc đầy pin và mang theo pin dự phòng. Địa điểm có thể có <b>quy định về kích thước và độ sáng của bảng</b>, nên hãy xem trước."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Bảng LED chữ chạy",
+  "cta_title": "Gõ chữ là có bảng",
+  "cta_intro": "<b>Hypeboard</b> biến điện thoại thành bảng LED chữ chạy ngay khi bạn gõ. Không có quảng cáo bật lên lúc bạn đang cổ vũ.",
+  "features": [
+    "<b>Xem trước trực tiếp</b> khi bạn gõ.",
+    "<b>Kiểu</b>: neon, chấm LED, retro, cầu vồng, hàng chục màu và dải chuyển màu.",
+    "<b>Chế độ sân khấu</b>: toàn màn hình, nằm ngang, độ sáng tối đa, giữ màn hình luôn sáng, khóa.",
+    "Miễn phí, không đăng ký, không thuê bao, không quảng cáo, và dùng được khi không có internet."
+  ],
+  "cta_note": "Hypeboard hoạt động mà không cần quyền internet, và các bảng của bạn chỉ nằm trong điện thoại.",
+  "play_button": "Tải trên Google Play",
+  "video_title": "Video giới thiệu Hypeboard",
+  "faq_title": "Câu hỏi thường gặp",
+  "faq": [
+    {
+      "q": "Có miễn phí không?",
+      "a": "Có. Hypeboard không có thuê bao, không có tường phí và không có quảng cáo."
+    },
+    {
+      "q": "Không có sóng ở địa điểm thì có dùng được không?",
+      "a": "Được. Hypeboard không dùng internet nên vẫn chạy khi địa điểm không có dữ liệu."
+    },
+    {
+      "q": "Chữ dài có chạy mượt không bị cắt không?",
+      "a": "Có. Tin nhắn dài chạy mượt ở mọi tốc độ, không bị ngắt quãng hay biến mất."
+    },
+    {
+      "q": "Có thể dùng bảng LED trên điện thoại ở concert không?",
+      "a": "Thường là được, nhưng mỗi địa điểm có quy định riêng về bảng cổ vũ, nên hãy hỏi trước. Hãy cầm bảng thấp hơn tầm mắt để không che người phía sau."
+    }
+  ],
+  "back_home": "Về trang chủ Mudol Labs"
+}

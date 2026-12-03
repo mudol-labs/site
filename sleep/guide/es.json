@@ -1,0 +1,72 @@
+{
+  "lang_name": "Español",
+  "lang_switch_label": "Idioma",
+  "title": "Cómo grabarte roncando y hablando dormido con el móvil Android",
+  "meta_description": "¿Roncas o hablas dormido? Grábalo con tu móvil Android: dónde ponerlo, cómo escuchar los clips por la mañana y cómo detectar patrones.",
+  "og_title": "Cómo grabarte roncando y hablando dormido con el móvil Android",
+  "og_description": "Dónde poner el móvil, cómo escuchar los clips por la mañana y cómo detectar patrones tras unas noches.",
+  "h1_main": "Graba tus ronquidos y tu hablar dormido",
+  "h1_accent": "con Android",
+  "intro": [
+    "Antes de preguntarle a tu pareja “¿Ronco?” o “¿Hablé dormido?”, puedes comprobarlo tú mismo. Un móvil Android graba toda la noche y por la mañana lo escuchas.",
+    "Prepáralo en este orden y tendrás una grabación limpia desde la primera noche."
+  ],
+  "howto_name": "Cómo grabar tus ronquidos y tu hablar dormido con un móvil Android",
+  "howto_description": "Graba ronquidos y hablar dormido toda la noche con un móvil Android, escúchalos por la mañana y busca patrones durante varias noches.",
+  "steps": [
+    {
+      "title": "Pon el móvil cerca de la cabeza",
+      "body": "Colócalo a <b>menos de 1 m</b> de tu cabeza, en la mesita de noche o sobre el colchón, con la pantalla hacia arriba para que el micrófono no quede bajo la manta. Graba toda la noche, así que <b>déjalo cargando</b>."
+    },
+    {
+      "title": "Reduce el ruido ambiente",
+      "body": "Ventiladores, purificadores de aire y la tele pueden tapar los ronquidos. Apágalos o aléjalos si puedes. Activa <b>No molestar</b> para que las notificaciones no te despierten."
+    },
+    {
+      "title": "Empieza a grabar y duerme",
+      "body": "Abre una app de grabación del sueño y arráncala justo antes de dormir. En SleepSonar solo tienes que tocar <b>A dormir</b>. Una grabadora de voz normal también sirve, pero tendrás que buscar en un archivo de 8 horas."
+    },
+    {
+      "title": "Escucha los clips por la mañana",
+      "body": "Las apps de grabación del sueño guardan solo los momentos con ruido como <b>clips cortos</b>, así que vas directo a los ronquidos y al hablar dormido. Mira cuándo ocurrió y cuánto duró."
+    },
+    {
+      "title": "Repite varias noches y busca patrones",
+      "body": "Una noche no basta. Graba durante <b>varias noches</b> y anota qué fue distinto, como alcohol, cafeína, ejercicio tardío o la postura al dormir, y verás qué noches son peores."
+    }
+  ],
+  "note": "Nota: Las apps de grabación del móvil no son productos sanitarios y no pueden diagnosticar ni tratar trastornos del sueño. Si notas pausas en la respiración o somnolencia intensa durante el día, habla con un profesional sanitario.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Grabador de ronquidos y habla dormido",
+  "cta_title": "De la grabación al informe de la mañana",
+  "cta_intro": "<b>SleepSonar</b> escucha toda la noche ronquidos, habla dormido y tos después de que toques “A dormir”, y por la mañana te muestra clips para reproducir y una puntuación de sueño.",
+  "features": [
+    "<b>Clips de ronquidos y habla dormido</b>: solo los momentos con ruido, listos para escuchar por la mañana.",
+    "<b>Puntuación de sueño de 0 a 100</b> con sus motivos.",
+    "<b>Alarma inteligente</b> que te despierta en un momento de sueño ligero dentro de tu margen de despertar.",
+    "Sin anuncios y sin cuenta. Las grabaciones se quedan en tu móvil y tú eliges cuánto tiempo se guardan los clips."
+  ],
+  "cta_note": "SleepSonar no es un producto sanitario y no diagnostica ni trata ninguna afección.",
+  "play_button": "Consíguelo en Google Play",
+  "video_title": "Vídeo de presentación de SleepSonar",
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "q": "¿Se suben mis grabaciones a un servidor?",
+      "a": "SleepSonar nunca envía grabaciones a un servidor; se quedan en tu móvil. La versión actual ni siquiera usa el permiso de internet."
+    },
+    {
+      "q": "¿Grabar toda la noche no gasta batería ni llena el almacenamiento?",
+      "a": "Usar el micrófono toda la noche gasta batería, así que deja el móvil cargando. SleepSonar guarda solo clips cortos de los momentos con ruido y te deja elegir cuánto tiempo se conservan, así que el almacenamiento se mantiene pequeño."
+    },
+    {
+      "q": "¿También captará los ronquidos de mi pareja?",
+      "a": "Un móvil no distingue de quién es el sonido, así que pueden grabarse sonidos de cualquiera en la habitación. Si el móvil está más cerca de tu cabeza, tus propios sonidos se oyen más fuertes."
+    },
+    {
+      "q": "¿Por qué una app de grabación del sueño y no una grabadora de voz?",
+      "a": "Una grabadora de voz deja un único archivo de 8 horas en el que tienes que buscar. Una app de grabación del sueño guarda solo los ronquidos y el hablar dormido como clips y resume cuándo y con qué frecuencia ocurrieron."
+    }
+  ],
+  "back_home": "Volver al inicio de Mudol Labs"
+}

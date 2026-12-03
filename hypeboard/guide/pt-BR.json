@@ -1,0 +1,75 @@
+{
+  "lang_name": "Português (Brasil)",
+  "lang_switch_label": "Idioma",
+  "title": "Como fazer um letreiro LED de show no celular",
+  "meta_description": "Faça um letreiro LED rolante para shows e jogos no celular: escolha texto, estilo, velocidade e brilho e confira as regras do local antes de ir.",
+  "og_title": "Como fazer um letreiro LED de show no celular",
+  "og_description": "Escolha texto, estilo, velocidade e brilho e confira as regras do local. Transforme seu celular em um letreiro LED rolante para shows e jogos.",
+  "h1_main": "Faça um letreiro LED de show",
+  "h1_accent": "no celular",
+  "intro": [
+    "Na grade do show, na arquibancada ou no desembarque do aeroporto. Você não precisa comprar um letreiro de LED: seu celular mostra um texto rolante bem brilhante.",
+    "Siga estes passos e você terá um letreiro que dá para ler de longe."
+  ],
+  "howto_name": "Como fazer um letreiro LED de show em um celular Android",
+  "howto_description": "Transforme um celular Android em um letreiro LED rolante para shows e jogos e use no local do evento.",
+  "steps": [
+    {
+      "title": "Deixe a mensagem curta",
+      "body": "<b>Quanto mais curta</b>, mais fácil de ler de longe. Um nome, um grito de torcida curto e talvez um emoji já bastam."
+    },
+    {
+      "title": "Escolha o estilo e as cores",
+      "body": "Escolha um estilo como <b>neon, pontos de LED, retrô ou arco-íris</b> e ajuste as cores do texto e do fundo para combinar com seu time ou ídolo. Texto claro em fundo escuro é o que se lê melhor."
+    },
+    {
+      "title": "Ajuste a velocidade e a direção",
+      "body": "Texto que rola rápido demais é difícil de ler. <b>Diminua a velocidade</b> ou deixe uma mensagem curta parada."
+    },
+    {
+      "title": "Brilho máximo e tela sempre ligada",
+      "body": "O local é escuro, mas as luzes do palco são fortes. Ative o <b>brilho máximo</b> e a <b>tela sempre ligada</b> para ela não escurecer no meio do show."
+    },
+    {
+      "title": "Use na horizontal, em tela cheia e bloqueie",
+      "body": "Segure o celular deitado e mostre o letreiro em <b>tela cheia</b>. Ative o <b>bloqueio de tela</b> para ele não fechar enquanto você balança o celular."
+    },
+    {
+      "title": "Confira tudo antes do show",
+      "body": "Carregue a bateria e leve um carregador portátil. Os locais podem ter <b>regras sobre o tamanho e o brilho de letreiros</b>, então confira com antecedência."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Letreiro LED",
+  "cta_title": "Digite uma mensagem e pronto",
+  "cta_intro": "O <b>Hypeboard</b> transforma seu celular em um letreiro LED rolante assim que você digita. Nenhum anúncio aparece enquanto você torce.",
+  "features": [
+    "<b>Prévia ao vivo</b> enquanto você digita.",
+    "<b>Estilos</b>: neon, pontos de LED, retrô, arco-íris, dezenas de cores e degradês.",
+    "<b>Modo palco</b>: tela cheia, horizontal, brilho máximo, tela sempre ligada, bloqueio.",
+    "Grátis, sem assinatura, cadastro nem anúncios, e funciona sem internet."
+  ],
+  "cta_note": "O Hypeboard funciona sem a permissão de internet, e seus letreiros ficam no seu celular.",
+  "play_button": "Baixar no Google Play",
+  "video_title": "Vídeo de apresentação do Hypeboard",
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "q": "É grátis?",
+      "a": "Sim. O Hypeboard não tem assinatura, paywall nem anúncios."
+    },
+    {
+      "q": "Funciona sem sinal no local do evento?",
+      "a": "Sim. O Hypeboard não usa internet, então funciona mesmo quando o local está sem dados."
+    },
+    {
+      "q": "Textos longos rolam sem cortar?",
+      "a": "Sim. Mensagens longas rolam com fluidez em qualquer velocidade, sem travar nem sumir."
+    },
+    {
+      "q": "Posso usar um letreiro LED no celular em um show?",
+      "a": "Normalmente sim, mas cada local tem suas próprias regras para letreiros, então confira antes. Segure abaixo da altura dos olhos para não atrapalhar quem está atrás de você."
+    }
+  ],
+  "back_home": "Voltar para a página inicial da Mudol Labs"
+}

@@ -1,0 +1,72 @@
+{
+  "lang_name": "Italiano",
+  "lang_switch_label": "Lingua",
+  "title": "Come registrare il tuo russare e il parlare nel sonno con Android",
+  "meta_description": "Russi o parli nel sonno? Registrati con il telefono Android: dove metterlo, come riascoltare al mattino e come individuare gli schemi nel tempo.",
+  "og_title": "Come registrare il tuo russare e il parlare nel sonno con Android",
+  "og_description": "Dove mettere il telefono, come riascoltare le clip al mattino e come notare gli schemi dopo qualche notte.",
+  "h1_main": "Registra il tuo russare e il parlare nel sonno",
+  "h1_accent": "su Android",
+  "intro": [
+    "Prima di chiedere al partner “Russo?” o “Ho parlato nel sonno?”, puoi controllare da solo. Un telefono Android registra tutta la notte e al mattino puoi riascoltare.",
+    "Preparati in quest'ordine e avrai una registrazione pulita già dalla prima notte."
+  ],
+  "howto_name": "Come registrare il russare e il parlare nel sonno con un telefono Android",
+  "howto_description": "Registra il russare e il parlare nel sonno tutta la notte con un telefono Android, riascolta al mattino e cerca gli schemi su più notti.",
+  "steps": [
+    {
+      "title": "Metti il telefono vicino alla testa",
+      "body": "Posizionalo <b>entro circa 1 m</b> dalla testa, sul comodino o sul materasso, con lo schermo verso l'alto così il microfono non resta sotto le coperte. Registra tutta la notte, quindi <b>lascialo in carica</b>."
+    },
+    {
+      "title": "Riduci i rumori di fondo",
+      "body": "Ventilatori, purificatori d'aria e TV possono coprire il russare. Spegnili o allontanali se puoi. Attiva <b>Non disturbare</b> così le notifiche non ti svegliano."
+    },
+    {
+      "title": "Avvia la registrazione e dormi",
+      "body": "Apri un'app per registrare il sonno e avviala subito prima di dormire. In SleepSonar basta toccare <b>Vado a dormire</b>. Va bene anche un normale registratore vocale, ma dovrai cercare in un file di 8 ore."
+    },
+    {
+      "title": "Ascolta le clip al mattino",
+      "body": "Le app per registrare il sonno conservano solo i momenti rumorosi come <b>brevi clip</b>, così vai dritto al russare e al parlare nel sonno. Controlla quando è successo e per quanto tempo."
+    },
+    {
+      "title": "Ripeti per qualche notte e cerca gli schemi",
+      "body": "Una notte non basta. Registra per <b>più notti</b> e annota cosa cambia, come alcol, caffeina, allenamento serale o posizione nel sonno, e vedrai quali notti sono peggiori."
+    }
+  ],
+  "note": "Nota: le app di registrazione sul telefono non sono dispositivi medici e non possono diagnosticare né curare i disturbi del sonno. Se noti pause del respiro o forte sonnolenza diurna, parlane con un professionista sanitario.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Registratore di russare e sonniloquio",
+  "cta_title": "Dalla registrazione al report del mattino",
+  "cta_intro": "<b>SleepSonar</b> ascolta tutta la notte russare, parlare nel sonno e tosse dopo che tocchi “Vado a dormire”, poi al mattino mostra le clip da riascoltare e un punteggio del sonno.",
+  "features": [
+    "<b>Clip di russare e parlare nel sonno</b>: solo i momenti rumorosi, pronte da ascoltare al mattino.",
+    "<b>Punteggio del sonno da 0 a 100</b> con i motivi.",
+    "<b>Sveglia intelligente</b> che ti sveglia in un momento di sonno leggero entro la tua finestra di risveglio.",
+    "Niente pubblicità e nessun account. Le registrazioni restano sul tuo telefono e sei tu a scegliere per quanto tempo conservare le clip."
+  ],
+  "cta_note": "SleepSonar non è un dispositivo medico e non diagnostica né tratta alcuna condizione.",
+  "play_button": "Scarica da Google Play",
+  "video_title": "Video di presentazione di SleepSonar",
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "q": "Le mie registrazioni vengono caricate su un server?",
+      "a": "SleepSonar non invia mai le registrazioni a un server; restano sul tuo telefono. La versione attuale non usa nemmeno il permesso internet."
+    },
+    {
+      "q": "Registrare tutta la notte non scarica la batteria e non riempie la memoria?",
+      "a": "Usare il microfono tutta la notte consuma batteria, quindi lascia il telefono in carica. SleepSonar conserva solo brevi clip dei momenti rumorosi e ti lascia scegliere per quanto tempo, così la memoria occupata resta poca."
+    },
+    {
+      "q": "Registrerà anche il russare del mio partner?",
+      "a": "Un telefono non sa distinguere di chi è un suono, quindi possono essere registrati i rumori di chiunque nella stanza. Tenere il telefono più vicino alla testa rende più forti i tuoi suoni."
+    },
+    {
+      "q": "Perché usare un'app per registrare il sonno invece di un registratore vocale?",
+      "a": "Un registratore vocale lascia un unico file di 8 ore in cui devi cercare. Un'app per registrare il sonno conserva solo il russare e il parlare nel sonno come clip e riassume quando e quanto spesso sono successi."
+    }
+  ],
+  "back_home": "Torna alla home di Mudol Labs"
+}
