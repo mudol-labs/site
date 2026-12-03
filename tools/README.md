@@ -1,6 +1,14 @@
 # 안내 페이지 생성기 (tools/)
 
-`camrescue/camera-error*.html` 은 손으로 고치지 않고 아래에서 만들어요.
+앱별 검색 안내 페이지는 손으로 고치지 않고 아래에서 만들어요. 앱 목록은 `build_guides.py` 의 `GUIDES`.
+
+| 앱 | 글 | 페이지 | 언어 |
+|---|---|---|---|
+| 찰나 | `camrescue/guide/` | `camrescue/camera-error*.html` | 34 |
+| 슬립소나 | `sleep/guide/` | `sleep/snore-recording*.html` | ko, en |
+| 하이프보드 | `hypeboard/guide/` | `hypeboard/concert-led-sign*.html` | ko, en |
+
+선택 키 `note` 가 있으면 단계 아래에 참고 박스로 나와요(슬립소나 의료 고지).
 
 - 틀: `tools/guide_template.html` (CSS·머리말·구조는 여기 한 곳)
 - 글: `camrescue/guide/<코드>.json` (언어마다 하나, 기준은 `en.json`)
@@ -25,7 +33,7 @@ JSON 이 있는 언어만 HTML 을 만들고 `sitemap.xml` 도 다시 써요. JS
 4. 커밋해요. (`ko` → `camera-error.html`, `en` → `camera-error-en.html`, 그 밖의 언어는 `camera-error-<코드>.html`)
 
 `iw` 는 파일 이름에는 `iw`, HTML 의 `lang`/hreflang 에는 `he` 를 써요. `ar fa iw ur` 은 `dir="rtl"` 로 만들어져요.
-영상은 한국어만 `gGhgxkQdpfE`, 나머지는 `Wu2mAjuBOtQ` 이고, Play 링크는 `&hl=<코드>` 가 붙어요.
+영상 ID 는 `GUIDES` 에 앱별로 있어요(한국어 / 그 밖의 언어), Play 링크는 `&hl=<코드>` 가 붙어요.
 
 ## JSON 키
 
