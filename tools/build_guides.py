@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""CamRescue 카메라 오류 안내 페이지 생성기 (python3 표준 라이브러리만 사용).
+"""앱별 검색 안내 페이지 생성기 (python3 표준 라이브러리만 사용).
 
-camrescue/guide/<lang>.json + tools/guide_template.html -> camrescue/camera-error*.html
+<app>/guide/<lang>.json + tools/guide_template.html -> <app>/<base>*.html (GUIDES 참고)
 그리고 sitemap.xml 을 다시 쓴다. 사용법은 tools/README.md 참고.
 """
 import html
@@ -11,12 +11,17 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-GUIDE_DIR = ROOT / "camrescue" / "guide"
-OUT_DIR = ROOT / "camrescue"
 TEMPLATE = Path(__file__).resolve().parent / "guide_template.html"
 SITE = "https://mudol-labs.github.io/site"
-VIDEO_KO = "DMsPSosLQgg"
-VIDEO_OTHER = "R0OdsinKOEU"
+# 앱마다: 폴더, 파일 이름 앞부분, 패키지, 영상(ko / 그 밖의 언어)
+GUIDES = [
+    {"app": "camrescue", "base": "camera-error", "package": "com.mudol.camrescue",
+     "video_ko": "DMsPSosLQgg", "video_other": "R0OdsinKOEU"},
+    {"app": "sleep", "base": "snore-recording", "package": "com.mudol.sleep",
+     "video_ko": "FSZ07lrUNnc", "video_other": "qo8fGlgf1uQ"},
+    {"app": "hypeboard", "base": "concert-led-sign", "package": "com.mudol.hypeboard",
+     "video_ko": "npXJFpSf7-A", "video_other": "55PQZsDu3qs"},
+]
 META_MAX = 155
 
 # 코드 -> (html lang / hreflang, og:locale, Play hl, 방향)
@@ -64,12 +69,12 @@ STRING_KEYS = [
 BOLD = re.compile(r"</?b>")
 
 
-def filename(code):
-    return {"ko": "camera-error.html", "en": "camera-error-en.html"}.get(code, f"camera-error-{code}.html")
+def filename(g, code):
+    return f"{g['base']}.html" if code == "ko" else f"{g['base']}-{code}.html"
 
 
-def url(code):
-    return f"{SITE}/camrescue/{filename(code)}"
+def url(g, code):
+    return f"{SITE}/{g['app']}/{filename(g, code)}"
 
 
 def esc(text):
@@ -121,13 +126,13 @@ def check_shape(code, data, ref):
         sys.exit(f"[{code}.json] 오류:\n  " + "\n  ".join(errors))
 
 
-def render(code, data, codes, names):
+def render(g, code, data, codes, names):
     html_lang, og_locale, play_hl, direction = LANGS[code]
-    page = url(code)
+    page = url(g, code)
     hreflang = [
-        f'<link rel="alternate" hreflang="{LANGS[c][0]}" href="{url(c)}">' for c in codes
+        f'<link rel="alternate" hreflang="{LANGS[c][0]}" href="{url(g, c)}">' for c in codes
     ]
-    hreflang.append(f'<link rel="alternate" hreflang="x-default" href="{url("en")}">')
+    hreflang.append(f'<link rel="alternate" hreflang="x-default" href="{url(g, "en")}">')
     alternates = [
         f'<meta property="og:locale:alternate" content="{LANGS[c][1]}">' for c in codes if c != code
     ]
@@ -135,7 +140,7 @@ def render(code, data, codes, names):
     for c in codes:
         cur = ' aria-current="page"' if c == code else ""
         lang_links.append(
-            f'          <li><a href="{filename(c)}" hreflang="{LANGS[c][0]}" lang="{LANGS[c][0]}"{cur}>'
+            f'          <li><a href="{filename(g, c)}" hreflang="{LANGS[c][0]}" lang="{LANGS[c][0]}"{cur}>'
             f"{html.escape(names[c], quote=False)}</a></li>"
         )
     steps_html, steps_ld = [], []
@@ -169,7 +174,8 @@ def render(code, data, codes, names):
         "features": "\n".join(f"        <li><span>{esc(f)}</span></li>" for f in data["features"]),
         "cta_note": esc(data["cta_note"]),
         "play_hl": play_hl, "play_button": esc(data["play_button"]),
-        "video_id": VIDEO_KO if code == "ko" else VIDEO_OTHER, "video_title": attr(data["video_title"]),
+        "video_id": g["video_ko"] if code == "ko" else g["video_other"],
+        "app_key": g["app"], "package": g["package"], "video_title": attr(data["video_title"]),
         "faq_title": esc(data["faq_title"]), "faq": "\n".join(faq_html), "back_home": esc(data["back_home"]),
     }
     out = TEMPLATE.read_text(encoding="utf-8")
@@ -177,11 +183,14 @@ def render(code, data, codes, names):
     return out
 
 
-def write_sitemap(codes):
+def write_sitemap(built):
+    """built: [(g, codes)] — 안내 페이지 주소는 지우고 GUIDES 순서대로 다시 넣는다."""
     path = ROOT / "sitemap.xml"
     old = re.findall(r"<loc>(.*?)</loc>", path.read_text(encoding="utf-8")) if path.exists() else []
-    guide = [url(c) for c in sorted(codes, key=lambda c: (c not in ("ko", "en"), c != "ko", c))]
-    is_guide = re.compile(re.escape(f"{SITE}/camrescue/camera-error") + r"(-[A-Za-z-]+)?\.html$")
+    guide = [url(g, c) for g, codes in built
+             for c in sorted(codes, key=lambda c: (c not in ("ko", "en"), c != "ko", c))]
+    is_guide = re.compile("|".join(re.escape(f"{SITE}/{g['app']}/{g['base']}") + r"(-[A-Za-z-]+)?\.html$"
+                                   for g in GUIDES))
     locs, inserted = [], False
     for loc in old:
         if is_guide.match(loc):
@@ -198,33 +207,38 @@ def write_sitemap(codes):
                     encoding="utf-8")
 
 
-def main():
-    en_path = GUIDE_DIR / "en.json"
+def build(g):
+    guide_dir = ROOT / g["app"] / "guide"
+    en_path = guide_dir / "en.json"
     if not en_path.exists():
-        sys.exit("camrescue/guide/en.json 이 없습니다 (기준 파일)")
+        print(f"{g['app']}: guide/en.json 이 없어 건너뜀 (기준 파일)")
+        return []
     ref = json.loads(en_path.read_text(encoding="utf-8"))
-    for stray in sorted(GUIDE_DIR.glob("*.json")):
+    for stray in sorted(guide_dir.glob("*.json")):
         if stray.stem not in LANGS:
-            sys.exit(f"{stray.name}: 알 수 없는 언어 코드입니다 (허용: {' '.join(LANGS)})")
+            sys.exit(f"{g['app']}/guide/{stray.name}: 알 수 없는 언어 코드입니다 (허용: {' '.join(LANGS)})")
     codes, data, skipped = [], {}, []
     for code in LANGS:  # LANGS 순서 = 언어 전환 목록 순서
-        p = GUIDE_DIR / f"{code}.json"
+        p = guide_dir / f"{code}.json"
         if not p.exists():
             skipped.append(code)
             continue
         try:
             data[code] = json.loads(p.read_text(encoding="utf-8"))
         except json.JSONDecodeError as e:
-            sys.exit(f"[{code}.json] JSON 문법 오류: {e}")
-        check_shape(code, data[code], ref)
+            sys.exit(f"[{g['app']}/{code}.json] JSON 문법 오류: {e}")
+        check_shape(f"{g['app']}/{code}", data[code], ref)
         codes.append(code)
     names = {c: data[c]["lang_name"] for c in codes}
     for code in codes:
-        (OUT_DIR / filename(code)).write_text(render(code, data[code], codes, names), encoding="utf-8")
-    write_sitemap(codes)
-    print(f"생성 {len(codes)}개: {' '.join(codes)}")
-    if skipped:
-        print(f"건너뜀(JSON 없음) {len(skipped)}개: {' '.join(skipped)}")
+        (ROOT / g["app"] / filename(g, code)).write_text(render(g, code, data[code], codes, names), encoding="utf-8")
+    print(f"{g['app']}: 생성 {len(codes)}개: {' '.join(codes)}")
+    return codes
+
+
+def main():
+    built = [(g, build(g)) for g in GUIDES]
+    write_sitemap([(g, c) for g, c in built if c])
 
 
 if __name__ == "__main__":
