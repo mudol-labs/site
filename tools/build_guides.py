@@ -15,8 +15,8 @@ GUIDE_DIR = ROOT / "camrescue" / "guide"
 OUT_DIR = ROOT / "camrescue"
 TEMPLATE = Path(__file__).resolve().parent / "guide_template.html"
 SITE = "https://mudol-labs.github.io/site"
-VIDEO_KO = "gGhgxkQdpfE"
-VIDEO_OTHER = "Wu2mAjuBOtQ"
+VIDEO_KO = "DMsPSosLQgg"
+VIDEO_OTHER = "R0OdsinKOEU"
 META_MAX = 155
 
 # 코드 -> (html lang / hreflang, og:locale, Play hl, 방향)
