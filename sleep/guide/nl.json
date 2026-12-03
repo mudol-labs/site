@@ -1,0 +1,72 @@
+{
+  "lang_name": "Nederlands",
+  "lang_switch_label": "Taal",
+  "title": "Snurken en praten in je slaap opnemen met een Android-telefoon",
+  "meta_description": "Snurk je of praat je in je slaap? Neem het op met je Android-telefoon: waar je hem neerlegt, hoe je terugluistert en hoe je patronen ziet.",
+  "og_title": "Snurken en praten in je slaap opnemen met een Android-telefoon",
+  "og_description": "Waar je je telefoon neerlegt, hoe je 's ochtends terugluistert en hoe je patronen ziet over een paar nachten.",
+  "h1_main": "Neem je snurken en slaappraten op",
+  "h1_accent": "op Android",
+  "intro": [
+    "Voordat je je partner vraagt: “Snurk ik?” of “Praatte ik in mijn slaap?”, kun je het zelf controleren. Een Android-telefoon kan de hele nacht opnemen, zodat je 's ochtends kunt terugluisteren.",
+    "Doe het in deze volgorde en je hebt al de eerste nacht een duidelijke opname."
+  ],
+  "howto_name": "Zo neem je je eigen snurken en slaappraten op met een Android-telefoon",
+  "howto_description": "Neem snurken en slaappraten een hele nacht op met een Android-telefoon, luister 's ochtends terug en zoek naar patronen over meerdere nachten.",
+  "steps": [
+    {
+      "title": "Leg de telefoon dicht bij je hoofd",
+      "body": "Leg hem <b>binnen ongeveer 1 m</b> van je hoofd, op het nachtkastje of het matras, met het scherm omhoog zodat de microfoon niet onder het dekbed ligt. Hij neemt de hele nacht op, dus <b>laat hem aan de oplader</b>."
+    },
+    {
+      "title": "Verminder achtergrondgeluid",
+      "body": "Ventilatoren, luchtreinigers en een tv kunnen snurken overstemmen. Zet ze uit of verplaats ze als het kan. Zet <b>Niet storen</b> aan zodat meldingen je niet wekken."
+    },
+    {
+      "title": "Start de opname en ga slapen",
+      "body": "Open een slaapopname-app en start die vlak voor je gaat slapen. In SleepSonar tik je gewoon op <b>Ga slapen</b>. Een gewone voice recorder werkt ook, maar dan moet je door een bestand van 8 uur heen."
+    },
+    {
+      "title": "Luister de clips 's ochtends af",
+      "body": "Slaapopname-apps bewaren alleen de luidruchtige momenten als <b>korte clips</b>, zodat je direct naar het snurken en slaappraten kunt springen. Kijk wanneer het gebeurde en hoe lang."
+    },
+    {
+      "title": "Herhaal een paar nachten en zoek patronen",
+      "body": "Eén nacht is niet genoeg. Neem <b>meerdere nachten</b> op en noteer wat er anders was, zoals alcohol, cafeïne, laat sporten of je slaaphouding. Dan zie je welke nachten erger zijn."
+    }
+  ],
+  "note": "Let op: opname-apps op je telefoon zijn geen medische hulpmiddelen en kunnen slaapstoornissen niet vaststellen of behandelen. Merk je ademstops of ernstige slaperigheid overdag op, praat dan met een zorgverlener.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Snurk- en slaappraatrecorder",
+  "cta_title": "Van opname naar ochtendrapport",
+  "cta_intro": "<b>SleepSonar</b> luistert de hele nacht naar snurken, slaappraten en hoesten nadat je op “Ga slapen” tikt. 's Ochtends zie je clips om af te spelen en een slaapscore.",
+  "features": [
+    "<b>Snurk- en slaappraatclips</b>: alleen de luidruchtige momenten, klaar om 's ochtends af te spelen.",
+    "<b>Slaapscore van 0–100</b> met de redenen erachter.",
+    "<b>Slimme wekker</b> die je wekt tijdens een lichte slaap binnen je wektijdvak.",
+    "Geen advertenties, geen account. Opnames blijven op je telefoon en je kiest hoe lang clips bewaard worden."
+  ],
+  "cta_note": "SleepSonar is geen medisch hulpmiddel en stelt geen aandoeningen vast en behandelt ze niet.",
+  "play_button": "Downloaden via Google Play",
+  "video_title": "SleepSonar introductievideo",
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "q": "Worden mijn opnames naar een server geüpload?",
+      "a": "SleepSonar stuurt opnames nooit naar een server; ze blijven op je telefoon. De huidige versie gebruikt zelfs de internetmachtiging niet."
+    },
+    {
+      "q": "Slurpt de hele nacht opnemen niet mijn batterij leeg of vult het mijn opslag?",
+      "a": "De microfoon de hele nacht gebruiken kost wel batterij, dus laat de telefoon aan de oplader. SleepSonar bewaart alleen korte clips van de luidruchtige momenten en laat je kiezen hoe lang ze bewaard blijven, dus de opslag blijft klein."
+    },
+    {
+      "q": "Neemt hij ook het snurken van mijn partner op?",
+      "a": "Een telefoon kan niet horen van wie een geluid is, dus geluiden van iedereen in de kamer kunnen worden opgenomen. Leg de telefoon dichter bij je eigen hoofd, dan klinken jouw geluiden luider."
+    },
+    {
+      "q": "Waarom een slaapopname-app in plaats van een voice recorder?",
+      "a": "Een voice recorder levert één bestand van 8 uur op waar je doorheen moet zoeken. Een slaapopname-app bewaart alleen het snurken en slaappraten als clips en vat samen wanneer en hoe vaak het gebeurde."
+    }
+  ],
+  "back_home": "Terug naar de Mudol Labs-homepage"
+}

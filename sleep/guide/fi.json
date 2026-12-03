@@ -1,0 +1,72 @@
+{
+  "lang_name": "Suomi",
+  "lang_switch_label": "Kieli",
+  "title": "Kuinka tallentaa kuorsaus ja unissapuhuminen Android-puhelimella",
+  "meta_description": "Kuorsaatko tai puhutko unissasi? Tallenna se Android-puhelimella: minne puhelin laitetaan, miten kuuntelet aamulla ja miten löydät toistuvat kuviot.",
+  "og_title": "Kuinka tallentaa kuorsaus ja unissapuhuminen Android-puhelimella",
+  "og_description": "Minne puhelin laitetaan, miten kuuntelet klipit aamulla ja miten huomaat kuviot muutaman yön jälkeen.",
+  "h1_main": "Tallenna kuorsauksesi ja unissapuhumisesi",
+  "h1_accent": "Androidilla",
+  "intro": [
+    "Ennen kuin kysyt kumppaniltasi ”kuorsaanko?” tai ”puhuinko unissani?”, voit tarkistaa asian itse. Android-puhelin tallentaa koko yön, ja aamulla voit kuunnella tallenteen.",
+    "Valmistele kaikki tässä järjestyksessä, niin saat selkeän tallenteen jo ensimmäisenä yönä."
+  ],
+  "howto_name": "Kuinka tallentaa kuorsaus ja unissapuhuminen Android-puhelimella",
+  "howto_description": "Tallenna kuorsaus ja unissapuhuminen yön yli Android-puhelimella, kuuntele aamulla ja etsi kuvioita usean yön ajalta.",
+  "steps": [
+    {
+      "title": "Laita puhelin lähelle päätäsi",
+      "body": "Aseta se <b>noin metrin säteelle</b> päästäsi yöpöydälle tai patjalle näyttö ylöspäin, jotta mikrofoni ei jää peiton alle. Tallennus kestää koko yön, joten <b>pidä puhelin laturissa</b>."
+    },
+    {
+      "title": "Vähennä taustamelua",
+      "body": "Tuulettimet, ilmanpuhdistimet ja televisio voivat peittää kuorsauksen. Sammuta ne tai siirrä kauemmas, jos voit. Laita <b>Älä häiritse</b> päälle, etteivät ilmoitukset herätä sinua."
+    },
+    {
+      "title": "Aloita tallennus ja mene nukkumaan",
+      "body": "Avaa unen tallennussovellus ja käynnistä se juuri ennen nukkumaanmenoa. SleepSonarissa riittää, että napautat <b>Nukkumaan</b>. Tavallinen sanelin käy myös, mutta joudut selaamaan 8 tunnin tiedostoa."
+    },
+    {
+      "title": "Kuuntele klipit aamulla",
+      "body": "Unen tallennussovellukset säilyttävät vain äänekkäät hetket <b>lyhyinä klippeinä</b>, joten pääset suoraan kuorsaukseen ja unissapuhumiseen. Katso, milloin se tapahtui ja kuinka kauan."
+    },
+    {
+      "title": "Toista muutaman yön ajan ja etsi kuvioita",
+      "body": "Yksi yö ei riitä. Tallenna <b>useita öitä</b> ja kirjaa ylös, mikä oli erilaista, kuten alkoholi, kofeiini, myöhäinen treeni tai nukkuma-asento, niin alat nähdä, mitkä yöt ovat huonompia."
+    }
+  ],
+  "note": "Huomio: Puhelimen tallennussovellukset eivät ole lääkinnällisiä laitteita, eivätkä ne voi diagnosoida tai hoitaa unihäiriöitä. Jos huomaat hengityskatkoja tai voimakasta päiväväsymystä, keskustele terveydenhuollon ammattilaisen kanssa.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Kuorsauksen ja unissapuhumisen tallennin",
+  "cta_title": "Tallenteesta aamuraporttiin",
+  "cta_intro": "<b>SleepSonar</b> kuuntelee yön yli kuorsausta, unissapuhumista ja yskää, kun napautat ”Nukkumaan”, ja näyttää aamulla toistettavat klipit sekä unipisteet.",
+  "features": [
+    "<b>Kuorsaus- ja unissapuhumisklipit</b>: vain äänekkäät hetket, valmiina kuunneltaviksi aamulla.",
+    "<b>Unipisteet 0–100</b> perusteluineen.",
+    "<b>Älykäs herätys</b>, joka herättää kevyen unen hetkellä heräämisikkunasi sisällä.",
+    "Ei mainoksia, ei tiliä. Tallenteet pysyvät puhelimessasi, ja sinä valitset, kuinka kauan klippejä säilytetään."
+  ],
+  "cta_note": "SleepSonar ei ole lääkinnällinen laite eikä se diagnosoi tai hoida mitään sairautta.",
+  "play_button": "Lataa Google Playsta",
+  "video_title": "SleepSonar-esittelyvideo",
+  "faq_title": "Usein kysyttyä",
+  "faq": [
+    {
+      "q": "Ladataanko tallenteeni palvelimelle?",
+      "a": "SleepSonar ei koskaan lähetä tallenteita palvelimelle; ne pysyvät puhelimessasi. Nykyinen versio ei käytä edes internet-oikeutta."
+    },
+    {
+      "q": "Eikö koko yön tallennus kuluta akkua tai täytä tallennustilaa?",
+      "a": "Mikrofonin käyttö koko yön kuluttaa akkua, joten pidä puhelin laturissa. SleepSonar säilyttää vain lyhyet klipit äänekkäistä hetkistä ja antaa sinun valita säilytysajan, joten tilaa kuluu vähän."
+    },
+    {
+      "q": "Tallentuuko myös kumppanini kuorsaus?",
+      "a": "Puhelin ei erota, kenen ääni on kyseessä, joten huoneessa olevien äänet voivat tallentua. Kun puhelin on lähempänä päätäsi, omat äänesi kuuluvat voimakkaammin."
+    },
+    {
+      "q": "Miksi unen tallennussovellus eikä sanelin?",
+      "a": "Sanelin jättää yhden 8 tunnin tiedoston, jota joudut selaamaan. Unen tallennussovellus säilyttää vain kuorsauksen ja unissapuhumisen klippeinä ja tiivistää, milloin ja kuinka usein ne tapahtuivat."
+    }
+  ],
+  "back_home": "Takaisin Mudol Labsin etusivulle"
+}

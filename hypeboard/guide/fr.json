@@ -1,0 +1,75 @@
+{
+  "lang_name": "Français",
+  "lang_switch_label": "Langue",
+  "title": "Comment faire un panneau LED de concert avec son téléphone",
+  "meta_description": "Faites un panneau LED à texte défilant pour concerts et matchs avec votre téléphone : style, vitesse, luminosité, puis vérifiez le règlement de la salle.",
+  "og_title": "Comment faire un panneau LED de concert avec son téléphone",
+  "og_description": "Choisissez texte, style, vitesse et luminosité, puis vérifiez le règlement de la salle. Faites de votre téléphone un panneau LED défilant.",
+  "h1_main": "Faites un panneau LED de concert",
+  "h1_accent": "avec votre téléphone",
+  "intro": [
+    "Premier rang au concert, tribune au stade ou hall des arrivées à l'aéroport. Inutile d'acheter un panneau LED : votre téléphone peut afficher un texte lumineux qui défile.",
+    "Suivez ces étapes et vous aurez un panneau lisible de loin."
+  ],
+  "howto_name": "Comment faire un panneau LED de concert avec un téléphone Android",
+  "howto_description": "Transformez un téléphone Android en panneau LED à texte défilant pour concerts et matchs, et utilisez-le sur place.",
+  "steps": [
+    {
+      "title": "Gardez un message court",
+      "body": "<b>Plus c'est court</b>, plus c'est lisible de loin. Un prénom, un petit encouragement et peut-être un emoji suffisent."
+    },
+    {
+      "title": "Choisissez un style et des couleurs",
+      "body": "Choisissez un style comme <b>Néon, Points LED, Rétro ou Arc-en-ciel</b> et accordez les couleurs du texte et du fond à votre équipe ou à votre groupe préféré. Un texte clair sur fond sombre se lit le mieux."
+    },
+    {
+      "title": "Réglez la vitesse et le sens",
+      "body": "Un texte qui défile trop vite est difficile à lire. <b>Ralentissez-le</b> ou laissez un message court immobile."
+    },
+    {
+      "title": "Luminosité maximale et écran allumé",
+      "body": "La salle est sombre mais les lumières de la scène sont fortes. Activez la <b>luminosité maximale</b> et le maintien de l'<b>écran allumé</b> pour qu'il ne s'atténue pas en plein spectacle."
+    },
+    {
+      "title": "En paysage, plein écran, et verrouillé",
+      "body": "Tenez le téléphone à l'horizontale et affichez le panneau en <b>plein écran</b>. Activez le <b>verrouillage</b> pour qu'il ne se ferme pas quand vous l'agitez."
+    },
+    {
+      "title": "Vérifiez avant le spectacle",
+      "body": "Chargez la batterie et prenez une batterie externe. Les salles peuvent avoir des <b>règles sur la taille et la luminosité des panneaux</b>, renseignez-vous à l'avance."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Texte LED défilant",
+  "cta_title": "Tapez un message, c'est prêt",
+  "cta_intro": "<b>Hypeboard</b> transforme votre téléphone en panneau LED défilant dès que vous tapez. Aucune pub n'apparaît pendant que vous encouragez.",
+  "features": [
+    "<b>Aperçu en direct</b> pendant la saisie.",
+    "<b>Styles</b> : Néon, Points LED, Rétro, Arc-en-ciel, et des dizaines de couleurs et de dégradés.",
+    "<b>Mode scène</b> : plein écran, paysage, luminosité maximale, écran allumé, verrouillage.",
+    "Gratuit, sans abonnement, sans compte ni pub, et il fonctionne sans internet."
+  ],
+  "cta_note": "Hypeboard fonctionne sans la permission internet, et vos panneaux restent sur votre téléphone.",
+  "play_button": "Télécharger sur Google Play",
+  "video_title": "Vidéo de présentation d'Hypeboard",
+  "faq_title": "Questions fréquentes",
+  "faq": [
+    {
+      "q": "Est-ce gratuit ?",
+      "a": "Oui. Hypeboard n'a ni abonnement, ni paywall, ni publicité."
+    },
+    {
+      "q": "Ça marche sans réseau dans la salle ?",
+      "a": "Oui. Hypeboard n'utilise pas internet, il fonctionne donc même sans données dans la salle."
+    },
+    {
+      "q": "Un long texte défile-t-il sans être coupé ?",
+      "a": "Oui. Les longs messages défilent de façon fluide à toutes les vitesses, sans se couper ni disparaître."
+    },
+    {
+      "q": "Puis-je utiliser un panneau LED sur téléphone en concert ?",
+      "a": "En général oui, mais chaque salle a ses propres règles sur les panneaux, vérifiez-les d'abord. Tenez-le sous la hauteur des yeux pour ne pas gêner les personnes derrière vous."
+    }
+  ],
+  "back_home": "Retour à l'accueil de Mudol Labs"
+}

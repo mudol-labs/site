@@ -1,0 +1,72 @@
+{
+  "lang_name": "Kiswahili",
+  "lang_switch_label": "Lugha",
+  "title": "Jinsi ya Kurekodi Kukoroma na Kuongea Usingizini kwa Android",
+  "meta_description": "Je, unakoroma au kuongea usingizini? Rekodi kwa simu ya Android: mahali pa kuiweka, jinsi ya kusikiliza asubuhi na kutambua mwelekeo kwa usiku kadhaa.",
+  "og_title": "Jinsi ya Kurekodi Kukoroma na Kuongea Usingizini kwa Android",
+  "og_description": "Mahali pa kuweka simu, jinsi ya kusikiliza asubuhi na jinsi ya kutambua mwelekeo kwa usiku kadhaa.",
+  "h1_main": "Rekodi kukoroma na kuongea usingizini",
+  "h1_accent": "kwenye Android",
+  "intro": [
+    "Kabla ya kumuuliza mwenzi wako “Je, nakoroma?” au “Niliongea usingizini?”, unaweza kujiangalia mwenyewe. Simu ya Android inaweza kurekodi usiku kucha na asubuhi unasikiliza ulichorekodi.",
+    "Andaa kwa mpangilio huu na utapata rekodi safi tangu usiku wa kwanza."
+  ],
+  "howto_name": "Jinsi ya kurekodi kukoroma na kuongea usingizini kwa simu ya Android",
+  "howto_description": "Rekodi kukoroma na kuongea usingizini usiku kucha kwa simu ya Android, sikiliza asubuhi na tafuta mwelekeo kwa usiku kadhaa.",
+  "steps": [
+    {
+      "title": "Weka simu karibu na kichwa",
+      "body": "Iweke <b>ndani ya mita 1 hivi</b> kutoka kichwani, juu ya meza ya kando ya kitanda au godoro, skrini ikiangalia juu ili kipaza sauti kisifunikwe na shuka. Inarekodi usiku kucha, kwa hiyo <b>iache kwenye chaja</b>."
+    },
+    {
+      "title": "Punguza kelele za mazingira",
+      "body": "Feni, kisafisha hewa na TV vinaweza kuzima sauti ya kukoroma. Vizime au viweke mbali ikiwezekana. Washa hali ya <b>kutosumbua</b> ili arifa zisikuamshe."
+    },
+    {
+      "title": "Anza kurekodi kisha lala",
+      "body": "Fungua programu ya kurekodi usingizi na uianze kabla tu ya kulala. Ndani ya SleepSonar, gusa tu <b>Twende kulala</b>. Kinasa sauti cha kawaida pia kinafaa, lakini utalazimika kupitia faili ya saa 8."
+    },
+    {
+      "title": "Sikiliza vipande asubuhi",
+      "body": "Programu za kurekodi usingizi huhifadhi tu nyakati zenye kelele kama <b>vipande vifupi</b>, kwa hiyo unaruka moja kwa moja kwenye kukoroma na kuongea usingizini. Angalia lini kulitokea na kwa muda gani."
+    },
+    {
+      "title": "Rudia kwa usiku kadhaa na tafuta mwelekeo",
+      "body": "Usiku mmoja hautoshi. Rekodi kwa <b>usiku kadhaa</b> na andika kilichotofautiana, kama pombe, kafeini, mazoezi ya usiku au mkao wa kulala, nawe utaanza kuona usiku gani ni mbaya zaidi."
+    }
+  ],
+  "note": "Kumbuka: Programu za kurekodi kwenye simu si vifaa vya matibabu na haziwezi kugundua wala kutibu matatizo ya usingizi. Ukigundua kusimama kwa kupumua au usingizi mzito mchana, zungumza na mtaalamu wa afya.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Kinasa kukoroma na kuongea usingizini",
+  "cta_title": "Kutoka kurekodi hadi ripoti ya asubuhi",
+  "cta_intro": "Ukigusa “Twende kulala”, <b>SleepSonar</b> husikiliza usiku kucha kukoroma, kuongea usingizini na kikohozi, kisha asubuhi hukuonyesha vipande vya kusikiliza na alama ya usingizi.",
+  "features": [
+    "<b>Vipande vya kukoroma na kuongea usingizini</b>: nyakati zenye kelele tu, tayari kusikilizwa asubuhi.",
+    "<b>Alama ya usingizi 0–100</b> pamoja na sababu zake.",
+    "<b>Kengele mahiri</b> inayokuamsha wakati wa usingizi mwepesi ndani ya dirisha lako la kuamka.",
+    "Hakuna matangazo, hakuna akaunti. Rekodi hubaki kwenye simu yako na wewe huchagua vipande vihifadhiwe kwa muda gani."
+  ],
+  "cta_note": "SleepSonar si kifaa cha matibabu na haigundui wala kutibu hali yoyote.",
+  "play_button": "Pakua kwenye Google Play",
+  "video_title": "Video ya utangulizi ya SleepSonar",
+  "faq_title": "Maswali yanayoulizwa mara kwa mara",
+  "faq": [
+    {
+      "q": "Je, rekodi zangu hupakiwa kwenye seva?",
+      "a": "SleepSonar haitumi rekodi kwenye seva kamwe; hubaki kwenye simu yako. Toleo la sasa hata halitumii ruhusa ya intaneti."
+    },
+    {
+      "q": "Je, kurekodi usiku kucha hakutamaliza betri au kujaza hifadhi?",
+      "a": "Kutumia kipaza sauti usiku kucha kunatumia betri, kwa hiyo iache simu kwenye chaja. SleepSonar huhifadhi tu vipande vifupi vya nyakati zenye kelele na hukuruhusu kuchagua muda wa kuvihifadhi, kwa hiyo hifadhi hubaki ndogo."
+    },
+    {
+      "q": "Je, itarekodi pia kukoroma kwa mwenzi wangu?",
+      "a": "Simu haiwezi kujua sauti ni ya nani, kwa hiyo sauti za mtu yeyote chumbani zinaweza kurekodiwa. Kuweka simu karibu zaidi na kichwa chako hufanya sauti zako kuwa kubwa zaidi."
+    },
+    {
+      "q": "Kwa nini utumie programu ya kurekodi usingizi badala ya kinasa sauti?",
+      "a": "Kinasa sauti huacha faili moja ya saa 8 ambayo lazima uitafute. Programu ya kurekodi usingizi huhifadhi kukoroma na kuongea usingizini tu kama vipande na hufupisha lini na mara ngapi yalitokea."
+    }
+  ],
+  "back_home": "Rudi kwenye ukurasa wa mwanzo wa Mudol Labs"
+}

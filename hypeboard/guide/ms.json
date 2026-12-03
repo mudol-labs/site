@@ -1,0 +1,75 @@
+{
+  "lang_name": "Bahasa Melayu",
+  "lang_switch_label": "Bahasa",
+  "title": "Cara Buat Papan LED Konsert pada Telefon Anda",
+  "meta_description": "Buat papan tanda LED bergerak untuk konsert dan perlawanan pada telefon: pilih teks, gaya, kelajuan dan kecerahan, kemudian semak peraturan lokasi.",
+  "og_title": "Cara Buat Papan LED Konsert pada Telefon Anda",
+  "og_description": "Pilih teks, gaya, kelajuan dan kecerahan, kemudian semak peraturan lokasi. Jadikan telefon anda papan LED bergerak untuk konsert dan perlawanan.",
+  "h1_main": "Buat papan LED konsert",
+  "h1_accent": "pada telefon anda",
+  "intro": [
+    "Barisan depan konsert, tempat duduk di stadium atau pintu ketibaan lapangan terbang. Anda tidak perlu beli papan LED: telefon anda boleh memaparkan teks bergerak yang terang.",
+    "Ikut langkah ini dan anda akan ada papan tanda yang boleh dibaca dari jauh."
+  ],
+  "howto_name": "Cara buat papan LED konsert pada telefon Android",
+  "howto_description": "Jadikan telefon Android papan tanda LED bergerak untuk konsert dan perlawanan, dan gunakannya di lokasi acara.",
+  "steps": [
+    {
+      "title": "Pastikan mesej pendek",
+      "body": "<b>Lebih pendek lebih mudah</b> dibaca dari jauh. Sebuah nama, sorakan pendek dan mungkin satu emoji sudah cukup."
+    },
+    {
+      "title": "Pilih gaya dan warna",
+      "body": "Pilih gaya seperti <b>neon, titik LED, retro atau pelangi</b>, dan tetapkan warna teks serta latar mengikut pasukan atau peminat kegemaran anda. Teks cerah pada latar gelap paling mudah dibaca."
+    },
+    {
+      "title": "Tetapkan kelajuan dan arah",
+      "body": "Teks yang bergerak terlalu laju susah dibaca. <b>Perlahankan</b>, atau biarkan mesej pendek kekal statik."
+    },
+    {
+      "title": "Kecerahan maksimum dan biar skrin sentiasa hidup",
+      "body": "Lokasi gelap tetapi lampu pentas sangat terang. Hidupkan <b>kecerahan maksimum</b> dan <b>skrin sentiasa hidup</b> supaya skrin tidak malap semasa persembahan."
+    },
+    {
+      "title": "Gunakan mod landskap, skrin penuh dan kunci",
+      "body": "Pegang telefon secara mendatar dan paparkan papan dalam <b>skrin penuh</b>. Hidupkan <b>kunci skrin</b> supaya ia tidak tertutup semasa anda melambainya."
+    },
+    {
+      "title": "Semak sebelum persembahan",
+      "body": "Cas bateri dan bawa bank kuasa. Lokasi mungkin ada <b>peraturan tentang saiz dan kecerahan papan tanda</b>, jadi semaknya lebih awal."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Papan LED Bergerak",
+  "cta_title": "Taip mesej, terus jadi papan",
+  "cta_intro": "<b>Hypeboard</b> menjadikan telefon anda papan LED bergerak sebaik sahaja anda menaip. Tiada iklan muncul semasa anda bersorak.",
+  "features": [
+    "<b>Pratonton langsung</b> semasa anda menaip.",
+    "<b>Gaya</b>: neon, titik LED, retro, pelangi, berpuluh warna dan kecerunan.",
+    "<b>Mod pentas</b>: skrin penuh, landskap, kecerahan maksimum, skrin sentiasa hidup, kunci.",
+    "Percuma tanpa langganan, tanpa daftar dan tanpa iklan, dan berfungsi tanpa internet."
+  ],
+  "cta_note": "Hypeboard berfungsi tanpa kebenaran internet, dan papan tanda anda kekal dalam telefon anda.",
+  "play_button": "Dapatkan di Google Play",
+  "video_title": "Video pengenalan Hypeboard",
+  "faq_title": "Soalan Lazim",
+  "faq": [
+    {
+      "q": "Adakah percuma?",
+      "a": "Ya. Hypeboard tiada langganan, tiada paywall dan tiada iklan."
+    },
+    {
+      "q": "Adakah ia berfungsi tanpa isyarat di lokasi?",
+      "a": "Ya. Hypeboard tidak menggunakan internet, jadi ia tetap berfungsi walaupun lokasi tiada data."
+    },
+    {
+      "q": "Adakah teks panjang bergerak tanpa terpotong?",
+      "a": "Ya. Mesej panjang bergerak lancar pada sebarang kelajuan tanpa terputus atau hilang."
+    },
+    {
+      "q": "Bolehkah saya guna papan LED telefon di konsert?",
+      "a": "Biasanya boleh, tetapi setiap lokasi ada peraturan sendiri untuk papan tanda, jadi semak dahulu, dan pegang di bawah paras mata supaya tidak menghalang orang di belakang."
+    }
+  ],
+  "back_home": "Kembali ke laman utama Mudol Labs"
+}

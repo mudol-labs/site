@@ -1,0 +1,75 @@
+{
+  "lang_name": "Bahasa Indonesia",
+  "lang_switch_label": "Bahasa",
+  "title": "Cara Membuat LED Running Text untuk Konser di HP",
+  "meta_description": "Buat LED running text untuk konser dan pertandingan di HP: pilih teks, gaya, kecepatan, dan kecerahan, lalu cek aturan tempat acaranya.",
+  "og_title": "Cara Membuat LED Running Text untuk Konser di HP",
+  "og_description": "Pilih teks, gaya, kecepatan, dan kecerahan, lalu cek aturan tempat acara. Ubah HP-mu jadi papan LED berjalan untuk konser dan pertandingan.",
+  "h1_main": "Buat LED running text untuk konser",
+  "h1_accent": "di HP",
+  "intro": [
+    "Barisan depan di konser, tribun di stadion, atau pintu kedatangan di bandara. Kamu tidak perlu beli papan LED: HP-mu bisa menampilkan teks berjalan yang terang.",
+    "Ikuti langkah-langkah ini dan kamu akan punya papan yang terbaca dari jauh."
+  ],
+  "howto_name": "Cara membuat LED running text untuk konser di HP Android",
+  "howto_description": "Ubah HP Android jadi papan LED running text untuk konser dan pertandingan, lalu pakai di lokasi acara.",
+  "steps": [
+    {
+      "title": "Buat pesan singkat",
+      "body": "<b>Makin singkat</b>, makin mudah dibaca dari jauh. Nama, yel-yel pendek, dan mungkin satu emoji sudah cukup."
+    },
+    {
+      "title": "Pilih gaya dan warna",
+      "body": "Pilih gaya seperti <b>Neon, Titik LED, Retro, atau Pelangi</b>, lalu sesuaikan warna teks dan latar dengan tim atau fandom-mu. Teks terang di latar gelap paling mudah dibaca."
+    },
+    {
+      "title": "Atur kecepatan dan arah",
+      "body": "Teks yang bergerak terlalu cepat sulit dibaca. <b>Pelankan</b>, atau biarkan pesan singkat diam di tempat."
+    },
+    {
+      "title": "Kecerahan maksimal dan layar tetap menyala",
+      "body": "Tempat acara gelap, tapi lampu panggung terang sekali. Nyalakan <b>kecerahan maksimal</b> dan <b>layar tetap menyala</b> supaya layar tidak meredup di tengah acara."
+    },
+    {
+      "title": "Landscape, layar penuh, dan kunci",
+      "body": "Pegang HP secara mendatar dan tampilkan papan dalam <b>layar penuh</b>. Aktifkan <b>kunci</b> supaya tidak tertutup saat kamu mengayunkannya."
+    },
+    {
+      "title": "Cek sebelum acara",
+      "body": "Isi daya baterai dan bawa power bank. Tempat acara bisa punya <b>aturan soal ukuran dan kecerahan papan</b>, jadi cek dulu sebelumnya."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "LED Running Text",
+  "cta_title": "Ketik pesan, jadi papan",
+  "cta_intro": "<b>Hypeboard</b> mengubah HP-mu jadi papan LED berjalan begitu kamu mengetik. Tidak ada iklan yang muncul saat kamu bersorak.",
+  "features": [
+    "<b>Pratinjau langsung</b> saat mengetik.",
+    "<b>Gaya</b>: Neon, Titik LED, Retro, Pelangi, dan puluhan warna serta gradasi.",
+    "<b>Mode panggung</b>: layar penuh, landscape, kecerahan maksimal, layar tetap menyala, kunci.",
+    "Gratis tanpa langganan, daftar akun, atau iklan, dan bisa dipakai tanpa internet."
+  ],
+  "cta_note": "Hypeboard berjalan tanpa izin internet, dan papan buatanmu tersimpan di HP-mu.",
+  "play_button": "Dapatkan di Google Play",
+  "video_title": "Video pengenalan Hypeboard",
+  "faq_title": "Pertanyaan umum",
+  "faq": [
+    {
+      "q": "Apakah gratis?",
+      "a": "Ya. Hypeboard tidak punya langganan, paywall, maupun iklan."
+    },
+    {
+      "q": "Apakah bisa dipakai tanpa sinyal di lokasi acara?",
+      "a": "Ya. Hypeboard tidak memakai internet, jadi tetap jalan walau di lokasi tidak ada data."
+    },
+    {
+      "q": "Apakah teks panjang berjalan tanpa terpotong?",
+      "a": "Ya. Pesan panjang berjalan mulus di kecepatan berapa pun, tanpa terpotong atau hilang."
+    },
+    {
+      "q": "Bolehkah memakai papan LED di HP saat konser?",
+      "a": "Biasanya boleh, tapi tiap tempat punya aturan sendiri soal papan, jadi cek dulu. Pegang di bawah tinggi mata supaya tidak menghalangi orang di belakangmu."
+    }
+  ],
+  "back_home": "Kembali ke beranda Mudol Labs"
+}

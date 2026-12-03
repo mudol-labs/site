@@ -1,0 +1,75 @@
+{
+  "lang_name": "Nederlands",
+  "lang_switch_label": "Taal",
+  "title": "Zo maak je een LED-lichtkrant voor concerten op je telefoon",
+  "meta_description": "Maak een scrollende LED-lichtkrant voor concerten en wedstrijden op je telefoon: kies tekst, stijl, snelheid, helderheid en check de regels.",
+  "og_title": "Zo maak je een LED-lichtkrant voor concerten op je telefoon",
+  "og_description": "Kies tekst, stijl, snelheid en helderheid en check de regels van de locatie. Maak van je telefoon een scrollende LED-lichtkrant voor concerten en wedstrijden.",
+  "h1_main": "Maak een LED-lichtkrant voor concerten",
+  "h1_accent": "op je telefoon",
+  "intro": [
+    "Vooraan bij een concert, op de tribune bij een wedstrijd of bij de aankomsthal op Schiphol. Je hoeft geen LED-bord te kopen: je telefoon kan felle, scrollende tekst tonen.",
+    "Volg deze stappen en je hebt een bord dat van ver te lezen is."
+  ],
+  "howto_name": "Zo maak je een LED-lichtkrant voor concerten op een Android-telefoon",
+  "howto_description": "Maak van een Android-telefoon een scrollende LED-lichtkrant voor concerten en wedstrijden en gebruik hem op de locatie.",
+  "steps": [
+    {
+      "title": "Hou je boodschap kort",
+      "body": "<b>Korter is makkelijker</b> te lezen van een afstand. Een naam, een korte aanmoediging en eventueel één emoji is genoeg."
+    },
+    {
+      "title": "Kies een stijl en kleuren",
+      "body": "Kies een stijl zoals <b>neon, LED-puntjes, retro of regenboog</b> en pas tekst- en achtergrondkleur aan op je team of idool. Felle tekst op een donkere achtergrond leest het best."
+    },
+    {
+      "title": "Stel snelheid en richting in",
+      "body": "Tekst die te snel scrolt is lastig te lezen. <b>Zet de snelheid lager</b>, of laat een korte boodschap stilstaan."
+    },
+    {
+      "title": "Maximale helderheid en scherm aan laten",
+      "body": "Zalen zijn donker, maar de podiumlichten zijn fel. Zet <b>maximale helderheid</b> en <b>scherm aan laten</b> aan, zodat het scherm tijdens de show niet dimt."
+    },
+    {
+      "title": "Ga liggend, schermvullend en vergrendel",
+      "body": "Houd je telefoon horizontaal en toon het bord <b>schermvullend</b>. Zet <b>scherm vergrendelen</b> aan zodat het bord niet sluit terwijl je zwaait."
+    },
+    {
+      "title": "Check alles voor de show",
+      "body": "Laad je batterij op en neem een powerbank mee. Locaties kunnen <b>regels hebben voor de grootte en helderheid van borden</b>, dus kijk dat vooraf na."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "LED Lichtkrant",
+  "cta_title": "Typ een tekst, krijg een bord",
+  "cta_intro": "<b>Hypeboard</b> maakt van je telefoon een scrollende LED-lichtkrant zodra je typt. Geen advertenties tijdens het juichen.",
+  "features": [
+    "<b>Live voorbeeld</b> terwijl je typt.",
+    "<b>Stijlen</b>: neon, LED-puntjes, retro, regenboog, tientallen kleuren en verlopen.",
+    "<b>Podiummodus</b>: schermvullend, liggend, maximale helderheid, scherm aan, vergrendelen.",
+    "Gratis zonder abonnement, account of advertenties, en het werkt zonder internet."
+  ],
+  "cta_note": "Hypeboard werkt zonder internetrechten en je borden blijven op je telefoon.",
+  "play_button": "Download via Google Play",
+  "video_title": "Introductievideo van Hypeboard",
+  "faq_title": "Veelgestelde vragen",
+  "faq": [
+    {
+      "q": "Is het gratis?",
+      "a": "Ja. Hypeboard heeft geen abonnement, geen betaalmuur en geen advertenties."
+    },
+    {
+      "q": "Werkt het zonder bereik op de locatie?",
+      "a": "Ja. Hypeboard gebruikt geen internet, dus het werkt ook als er op de locatie geen data is."
+    },
+    {
+      "q": "Blijft lange tekst scrollen zonder af te kappen?",
+      "a": "Ja. Lange berichten scrollen soepel op elke snelheid, zonder te haperen of te verdwijnen."
+    },
+    {
+      "q": "Mag ik een LED-bord op mijn telefoon gebruiken bij een concert?",
+      "a": "Meestal wel, maar elke locatie heeft eigen regels voor borden, dus check dat eerst. Houd het bord onder ooghoogte, zodat je de mensen achter je niet het zicht ontneemt."
+    }
+  ],
+  "back_home": "Terug naar de Mudol Labs-homepage"
+}

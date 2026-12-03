@@ -1,0 +1,75 @@
+{
+  "lang_name": "Italiano",
+  "lang_switch_label": "Lingua",
+  "title": "Come fare una scritta LED da concerto con il telefono",
+  "meta_description": "Crea con il telefono una scritta LED scorrevole per concerti e partite: scegli testo, stile, velocità e luminosità, poi controlla le regole del locale.",
+  "og_title": "Come fare una scritta LED da concerto con il telefono",
+  "og_description": "Scegli testo, stile, velocità e luminosità, poi controlla le regole del locale. Trasforma il telefono in una scritta LED scorrevole per concerti e partite.",
+  "h1_main": "Fai una scritta LED da concerto",
+  "h1_accent": "con il telefono",
+  "intro": [
+    "Prima fila al concerto, curva allo stadio o uscita arrivi in aeroporto. Non serve comprare un'insegna LED: il telefono può mostrare un testo luminoso che scorre.",
+    "Segui questi passaggi e avrai un cartello leggibile anche da lontano."
+  ],
+  "howto_name": "Come fare una scritta LED da concerto con un telefono Android",
+  "howto_description": "Trasforma un telefono Android in una scritta LED scorrevole per concerti e partite e usala sul posto.",
+  "steps": [
+    {
+      "title": "Scrivi un messaggio breve",
+      "body": "<b>Più è corto</b>, più si legge da lontano. Bastano un nome, un breve incitamento e magari un'emoji."
+    },
+    {
+      "title": "Scegli stile e colori",
+      "body": "Scegli uno stile come <b>Neon, Punti LED, Retrò o Arcobaleno</b> e abbina i colori di testo e sfondo alla tua squadra o al tuo gruppo preferito. Il testo chiaro su sfondo scuro si legge meglio."
+    },
+    {
+      "title": "Imposta velocità e direzione",
+      "body": "Un testo troppo veloce è difficile da leggere. <b>Rallentalo</b> oppure lascia fermo un messaggio breve."
+    },
+    {
+      "title": "Luminosità al massimo e schermo sempre acceso",
+      "body": "Il locale è buio ma le luci del palco sono forti. Attiva la <b>luminosità massima</b> e lo <b>schermo sempre acceso</b>, così non si abbassa a metà spettacolo."
+    },
+    {
+      "title": "In orizzontale, a schermo intero e bloccato",
+      "body": "Tieni il telefono in orizzontale e mostra il cartello a <b>schermo intero</b>. Attiva il <b>blocco</b> perché non si chiuda mentre lo agiti."
+    },
+    {
+      "title": "Controlla prima dello spettacolo",
+      "body": "Carica la batteria e porta un power bank. I locali possono avere <b>regole su dimensioni e luminosità dei cartelli</b>, quindi informati prima."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Scritta LED",
+  "cta_title": "Scrivi un messaggio, ecco il cartello",
+  "cta_intro": "<b>Hypeboard</b> trasforma il telefono in una scritta LED scorrevole appena digiti. Mentre fai il tifo non compare nessuna pubblicità.",
+  "features": [
+    "<b>Anteprima in tempo reale</b> mentre scrivi.",
+    "<b>Stili</b>: Neon, Punti LED, Retrò, Arcobaleno e decine di colori e sfumature.",
+    "<b>Modalità palco</b>: schermo intero, orizzontale, luminosità massima, schermo sempre acceso, blocco.",
+    "Gratis, senza abbonamento, registrazione o pubblicità, e funziona senza internet."
+  ],
+  "cta_note": "Hypeboard funziona senza il permesso internet e i tuoi cartelli restano sul telefono.",
+  "play_button": "Scarica da Google Play",
+  "video_title": "Video di presentazione di Hypeboard",
+  "faq_title": "Domande frequenti",
+  "faq": [
+    {
+      "q": "È gratis?",
+      "a": "Sì. Hypeboard non ha abbonamenti, paywall né pubblicità."
+    },
+    {
+      "q": "Funziona senza campo nel locale?",
+      "a": "Sì. Hypeboard non usa internet, quindi funziona anche se nel locale non c'è connessione dati."
+    },
+    {
+      "q": "Il testo lungo scorre senza tagliarsi?",
+      "a": "Sì. I messaggi lunghi scorrono in modo fluido a qualsiasi velocità, senza spezzarsi o sparire."
+    },
+    {
+      "q": "Posso usare una scritta LED sul telefono a un concerto?",
+      "a": "Di solito sì, ma ogni locale ha le sue regole sui cartelli, quindi controlla prima. Tienilo sotto l'altezza degli occhi per non coprire la vista a chi sta dietro."
+    }
+  ],
+  "back_home": "Torna alla home di Mudol Labs"
+}

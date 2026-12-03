@@ -1,0 +1,72 @@
+{
+  "lang_name": "Magyar",
+  "lang_switch_label": "Nyelv",
+  "title": "Horkolás és alvás közbeni beszéd felvétele Androidon",
+  "meta_description": "Horkolsz vagy beszélsz álmodban? Vedd fel Android telefonnal: hová tedd, hogyan hallgasd vissza reggel, és hogyan találj mintákat.",
+  "og_title": "Horkolás és alvás közbeni beszéd felvétele Androidon",
+  "og_description": "Hová tedd a telefont, hogyan hallgasd vissza reggel a klipeket, és hogyan vedd észre a mintákat néhány éjszaka után.",
+  "h1_main": "Vedd fel a horkolásod és az alvás közbeni beszéded",
+  "h1_accent": "Androidon",
+  "intro": [
+    "Mielőtt megkérdezed a párodat, hogy „horkolok?” vagy „beszéltem álmomban?”, magad is ellenőrizheted. Egy Android telefon egész éjjel felvesz, reggel pedig visszahallgathatod.",
+    "Ebben a sorrendben készülj fel, és már az első éjszaka tiszta felvételt kapsz."
+  ],
+  "howto_name": "Hogyan vedd fel a horkolásod és az alvás közbeni beszéded Android telefonnal",
+  "howto_description": "Vedd fel a horkolást és az alvás közbeni beszédet egész éjjel Android telefonnal, hallgasd vissza reggel, és keress mintákat több éjszakán át.",
+  "steps": [
+    {
+      "title": "Tedd a telefont a fejed közelébe",
+      "body": "Helyezd <b>nagyjából 1 méteren belülre</b> a fejedtől, az éjjeliszekrényre vagy a matracra, kijelzővel felfelé, hogy a mikrofon ne a takaró alatt legyen. Egész éjjel rögzít, ezért <b>hagyd töltőn</b>."
+    },
+    {
+      "title": "Csökkentsd a háttérzajt",
+      "body": "A ventilátor, a légtisztító és a tévé elnyomhatja a horkolást. Kapcsold ki vagy tedd távolabb őket, ha tudod. Kapcsold be a <b>Ne zavarjanak</b> módot, hogy az értesítések ne ébresszenek fel."
+    },
+    {
+      "title": "Indítsd el a felvételt és aludj",
+      "body": "Nyiss meg egy alvásfelvevő appot, és közvetlenül lefekvés előtt indítsd el. A SleepSonarban elég a <b>Megyek aludni</b> gombra koppintani. Egy sima diktafon is jó, de egy 8 órás fájlban kell keresgélned."
+    },
+    {
+      "title": "Hallgasd meg a klipeket reggel",
+      "body": "Az alvásfelvevő appok csak a zajos pillanatokat őrzik meg <b>rövid klipekként</b>, így egyből a horkolásra és az alvás közbeni beszédre ugorhatsz. Nézd meg, mikor történt és meddig tartott."
+    },
+    {
+      "title": "Ismételd néhány éjszakán át, és keress mintákat",
+      "body": "Egy éjszaka kevés. Vegyél fel <b>több éjszakát</b>, és jegyezd fel, mi volt más, például alkohol, koffein, késői edzés vagy alvópozíció, így kiderül, mely éjszakák a rosszabbak."
+    }
+  ],
+  "note": "Megjegyzés: A telefonos felvevő appok nem orvosi eszközök, és nem tudják diagnosztizálni vagy kezelni az alvászavarokat. Ha légzéskimaradást vagy erős nappali álmosságot tapasztalsz, fordulj egészségügyi szakemberhez.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Horkolás- és alvásbeszéd-felvevő",
+  "cta_title": "A felvételtől a reggeli jelentésig",
+  "cta_intro": "A <b>SleepSonar</b> egész éjjel figyeli a horkolást, az alvás közbeni beszédet és a köhögést, miután a „Megyek aludni” gombra koppintasz, reggel pedig lejátszható klipeket és alvási pontszámot mutat.",
+  "features": [
+    "<b>Horkolás- és alvásbeszéd-klipek</b>: csak a zajos pillanatok, reggel azonnal lejátszhatók.",
+    "<b>0–100 közötti alvási pontszám</b> az indokokkal együtt.",
+    "<b>Okos ébresztő</b>, amely a megadott ébresztési ablakon belül könnyű alvás közben ébreszt.",
+    "Nincs hirdetés, nincs fiók. A felvételek a telefonodon maradnak, és te döntöd el, meddig őrződnek a klipek."
+  ],
+  "cta_note": "A SleepSonar nem orvosi eszköz, és nem diagnosztizál, illetve nem kezel semmilyen betegséget.",
+  "play_button": "Letöltés a Google Playen",
+  "video_title": "SleepSonar bemutatóvideó",
+  "faq_title": "Gyakori kérdések",
+  "faq": [
+    {
+      "q": "Feltöltődnek a felvételeim egy szerverre?",
+      "a": "A SleepSonar soha nem küld felvételt szerverre; azok a telefonodon maradnak. A jelenlegi verzió az internet-engedélyt sem használja."
+    },
+    {
+      "q": "Az egész éjszakás felvétel nem meríti le az akkut és nem tölti meg a tárhelyet?",
+      "a": "A mikrofon egész éjjeli használata fogyasztja az akkut, ezért hagyd töltőn a telefont. A SleepSonar csak rövid klipeket őriz a zajos pillanatokról, és te választod meg, mennyi ideig, így kevés tárhelyet foglal."
+    },
+    {
+      "q": "A párom horkolását is felveszi?",
+      "a": "A telefon nem tudja megkülönböztetni, kié a hang, ezért a szobában bárki hangja felvételre kerülhet. Ha a telefon közelebb van a fejedhez, a saját hangjaid hangosabbak lesznek."
+    },
+    {
+      "q": "Miért alvásfelvevő app és nem diktafon?",
+      "a": "A diktafon egyetlen 8 órás fájlt hagy, amiben keresgélned kell. Az alvásfelvevő app csak a horkolást és az alvás közbeni beszédet őrzi meg klipekként, és összegzi, mikor és milyen gyakran fordult elő."
+    }
+  ],
+  "back_home": "Vissza a Mudol Labs főoldalára"
+}

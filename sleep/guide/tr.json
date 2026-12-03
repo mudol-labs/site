@@ -1,0 +1,72 @@
+{
+  "lang_name": "Türkçe",
+  "lang_switch_label": "Dil",
+  "title": "Android Telefonla Horlama ve Uykuda Konuşma Nasıl Kaydedilir",
+  "meta_description": "Horluyor musun, uykuda konuşuyor musun? Android telefonla kaydet: telefonu nereye koyacağın, sabah nasıl dinleyeceğin ve kalıpları nasıl göreceğin.",
+  "og_title": "Android Telefonla Horlama ve Uykuda Konuşma Nasıl Kaydedilir",
+  "og_description": "Telefonu nereye koyacağın, sabah nasıl dinleyeceğin ve birkaç gecede kalıpları nasıl göreceğin.",
+  "h1_main": "Horlamanı ve uykuda konuşmanı kaydet",
+  "h1_accent": "Android ile",
+  "intro": [
+    "Eşine “Horluyor muyum?” ya da “Uykumda konuştum mu?” diye sormadan önce kendin kontrol edebilirsin. Bir Android telefon bütün gece kayıt alır, sabah geri dinlersin.",
+    "Hazırlığı bu sırayla yap, ilk geceden temiz bir kayıt elde edersin."
+  ],
+  "howto_name": "Android telefonla kendi horlamanı ve uykuda konuşmanı kaydetme",
+  "howto_description": "Android telefonla gece boyunca horlama ve uykuda konuşmayı kaydet, sabah geri dinle ve birkaç gece boyunca kalıpları ara.",
+  "steps": [
+    {
+      "title": "Telefonu başına yakın koy",
+      "body": "Başından <b>yaklaşık 1 m içinde</b>, komodinin ya da yatağın üzerine, mikrofon yorganın altında kalmasın diye ekranı yukarı bakacak şekilde koy. Bütün gece kayıt aldığı için <b>şarja takılı bırak</b>."
+    },
+    {
+      "title": "Arka plan gürültüsünü azalt",
+      "body": "Vantilatör, hava temizleyici ve televizyon horlamayı bastırabilir. Mümkünse kapat ya da uzaklaştır. Bildirimler uyandırmasın diye <b>Rahatsız Etmeyin</b> modunu aç."
+    },
+    {
+      "title": "Kaydı başlat ve uyu",
+      "body": "Bir uyku kaydı uygulaması aç ve uyumadan hemen önce başlat. SleepSonar’da yalnızca <b>Uyumaya git</b> düğmesine dokunman yeterli. Sade bir ses kaydedici de olur ama 8 saatlik bir dosyayı baştan sona taramak zorunda kalırsın."
+    },
+    {
+      "title": "Sabah klipleri dinle",
+      "body": "Uyku kaydı uygulamaları yalnızca gürültülü anları <b>kısa klipler</b> olarak saklar, böylece doğrudan horlama ve uykuda konuşma bölümlerine atlarsın. Ne zaman ve ne kadar sürdüğüne bak."
+    },
+    {
+      "title": "Birkaç gece tekrarla ve kalıpları ara",
+      "body": "Bir gece yetmez. <b>Birkaç gece</b> kaydet ve nelerin farklı olduğunu not et: alkol, kafein, geç saatte spor ya da uyku pozisyonu gibi. Hangi gecelerin daha kötü olduğunu görmeye başlarsın."
+    }
+  ],
+  "note": "Not: Telefon kayıt uygulamaları tıbbi cihaz değildir ve uyku bozukluklarını teşhis edemez ya da tedavi edemez. Nefes duraklamaları ya da gün içinde şiddetli uyku hali fark edersen bir sağlık uzmanıyla konuş.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Horlama ve uykuda konuşma kaydedici",
+  "cta_title": "Kayıttan sabah raporuna",
+  "cta_intro": "<b>SleepSonar</b>, “Uyumaya git”e dokunduktan sonra bütün gece horlama, uykuda konuşma ve öksürüğü dinler; sabah oynatabileceğin klipleri ve bir uyku puanı gösterir.",
+  "features": [
+    "<b>Horlama ve uykuda konuşma klipleri</b>: yalnızca gürültülü anlar, sabah oynatmaya hazır.",
+    "<b>0–100 arası uyku puanı</b> ve arkasındaki nedenler.",
+    "<b>Akıllı alarm</b>: uyanma aralığın içinde hafif uyku anında seni uyandırır.",
+    "Reklam yok, hesap yok. Kayıtlar telefonunda kalır ve kliplerin ne kadar saklanacağını sen seçersin."
+  ],
+  "cta_note": "SleepSonar tıbbi cihaz değildir ve hiçbir durumu teşhis etmez ya da tedavi etmez.",
+  "play_button": "Google Play’den indir",
+  "video_title": "SleepSonar tanıtım videosu",
+  "faq_title": "Sık sorulan sorular",
+  "faq": [
+    {
+      "q": "Kayıtlarım bir sunucuya yükleniyor mu?",
+      "a": "SleepSonar kayıtları hiçbir zaman sunucuya göndermez; telefonunda kalırlar. Mevcut sürüm internet iznini bile kullanmıyor."
+    },
+    {
+      "q": "Bütün gece kayıt pilimi bitirmez ya da depolamayı doldurmaz mı?",
+      "a": "Mikrofonu bütün gece kullanmak pil harcar, bu yüzden telefonu şarjda bırak. SleepSonar yalnızca gürültülü anların kısa kliplerini saklar ve ne kadar süre saklanacağını seçmene izin verir, böylece depolama küçük kalır."
+    },
+    {
+      "q": "Eşimin horlamasını da kaydeder mi?",
+      "a": "Telefon sesin kime ait olduğunu ayırt edemez, bu yüzden odadaki herkesin sesi kaydedilebilir. Telefonu başına yaklaştırmak kendi seslerini daha yüksek yapar."
+    },
+    {
+      "q": "Neden ses kaydedici yerine uyku kaydı uygulaması?",
+      "a": "Ses kaydedici, içinde arama yapman gereken tek bir 8 saatlik dosya bırakır. Uyku kaydı uygulaması yalnızca horlama ve uykuda konuşmayı klip olarak saklar, ne zaman ve ne sıklıkla olduğunu özetler."
+    }
+  ],
+  "back_home": "Mudol Labs ana sayfasına dön"
+}

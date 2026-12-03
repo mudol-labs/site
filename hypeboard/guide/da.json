@@ -1,0 +1,75 @@
+{
+  "lang_name": "Dansk",
+  "lang_switch_label": "Sprog",
+  "title": "Sådan laver du et LED-skilt til koncerten på din telefon",
+  "meta_description": "Lav et LED-skilt med løbende tekst til koncerter og kampe på din telefon: vælg tekst, stil, hastighed og lysstyrke, og tjek stedets regler.",
+  "og_title": "Sådan laver du et LED-skilt til koncerten på din telefon",
+  "og_description": "Vælg tekst, stil, hastighed og lysstyrke, og tjek stedets regler. Gør din telefon til et LED-skilt til koncerter og kampe.",
+  "h1_main": "Lav et LED-skilt til koncerten",
+  "h1_accent": "på din telefon",
+  "intro": [
+    "Forreste række til koncerten, tribunen til kampen eller ankomsthallen i lufthavnen. Du behøver ikke købe et LED-skilt: din telefon kan vise lysende, løbende tekst.",
+    "Følg trinene her, så får du et skilt, der kan læses på afstand."
+  ],
+  "howto_name": "Sådan laver du et LED-skilt til koncerten på en Android-telefon",
+  "howto_description": "Gør en Android-telefon til et LED-skilt med løbende tekst til koncerter og kampe, og brug det på stedet.",
+  "steps": [
+    {
+      "title": "Hold beskeden kort",
+      "body": "<b>Kortere er nemmere</b> at læse på afstand. Et navn, et kort hepperåb og måske én emoji er rigeligt."
+    },
+    {
+      "title": "Vælg stil og farver",
+      "body": "Vælg en stil som <b>Neon, LED-prikker, Retro eller Regnbue</b>, og find tekst- og baggrundsfarver, der passer til dit hold eller din fandom. Lys tekst på mørk baggrund læses bedst."
+    },
+    {
+      "title": "Indstil hastighed og retning",
+      "body": "Tekst, der kører for hurtigt, er svær at læse. <b>Sæt farten ned</b>, eller lad en kort besked stå stille."
+    },
+    {
+      "title": "Fuld lysstyrke og skærmen tændt",
+      "body": "Der er mørkt, men scenelysene er kraftige. Slå <b>maks. lysstyrke</b> til, og hold <b>skærmen tændt</b>, så den ikke dæmper midt i showet."
+    },
+    {
+      "title": "Brug landskab, fuld skærm og lås",
+      "body": "Hold telefonen på siden, og vis skiltet i <b>fuld skærm</b>. Slå <b>lås</b> til, så skiltet ikke lukker, mens du vifter med det."
+    },
+    {
+      "title": "Tjek før showet",
+      "body": "Oplad batteriet, og tag en powerbank med. Spillesteder kan have <b>regler for skiltes størrelse og lysstyrke</b>, så tjek dem i forvejen."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "LED-skilt & banner",
+  "cta_title": "Skriv en besked, få et skilt",
+  "cta_intro": "<b>Hypeboard</b> gør din telefon til et LED-skilt med løbende tekst, så snart du skriver. Der dukker ingen reklamer op, mens du hepper.",
+  "features": [
+    "<b>Live-forhåndsvisning</b>, mens du skriver.",
+    "<b>Stilarter</b>: Neon, LED-prikker, Retro, Regnbue og snesevis af farver og gradienter.",
+    "<b>Scenetilstand</b>: fuld skærm, landskab, maks. lysstyrke, skærmen tændt, lås.",
+    "Gratis uden abonnement, login eller reklamer, og det virker uden internet."
+  ],
+  "cta_note": "Hypeboard virker uden internettilladelse, og dine skilte bliver på din telefon.",
+  "play_button": "Hent på Google Play",
+  "video_title": "Introduktionsvideo til Hypeboard",
+  "faq_title": "Ofte stillede spørgsmål",
+  "faq": [
+    {
+      "q": "Er det gratis?",
+      "a": "Ja. Hypeboard har intet abonnement, ingen betalingsmur og ingen reklamer."
+    },
+    {
+      "q": "Virker det uden dækning på stedet?",
+      "a": "Ja. Hypeboard bruger ikke internettet, så det virker, selv når der ikke er data."
+    },
+    {
+      "q": "Kan lang tekst løbe uden at blive afskåret?",
+      "a": "Ja. Lange beskeder kører jævnt i enhver hastighed uden at gå i stykker eller forsvinde."
+    },
+    {
+      "q": "Må jeg bruge et LED-skilt på telefonen til en koncert?",
+      "a": "Som regel ja, men hvert sted har egne regler for skilte, så tjek dem først. Hold det under øjenhøjde, så du ikke blokerer udsigten for dem bagved."
+    }
+  ],
+  "back_home": "Tilbage til forsiden af Mudol Labs"
+}

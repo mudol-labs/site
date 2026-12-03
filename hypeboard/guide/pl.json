@@ -1,0 +1,75 @@
+{
+  "lang_name": "Polski",
+  "lang_switch_label": "Język",
+  "title": "Jak zrobić koncertowy baner LED na telefonie",
+  "meta_description": "Zrób przewijany baner LED na koncert lub mecz na telefonie: wybierz tekst, styl, prędkość i jasność, a potem sprawdź regulamin miejsca.",
+  "og_title": "Jak zrobić koncertowy baner LED na telefonie",
+  "og_description": "Wybierz tekst, styl, prędkość i jasność, a potem sprawdź regulamin miejsca. Zamień telefon w przewijany baner LED na koncert lub mecz.",
+  "h1_main": "Zrób koncertowy baner LED",
+  "h1_accent": "na telefonie",
+  "intro": [
+    "Pierwszy rząd na koncercie, trybuna na meczu albo hala przylotów na lotnisku. Nie musisz kupować tablicy LED: telefon pokaże jasny, przewijany napis.",
+    "Wykonaj te kroki, a dostaniesz baner czytelny z daleka."
+  ],
+  "howto_name": "Jak zrobić koncertowy baner LED na telefonie z Androidem",
+  "howto_description": "Zamień telefon z Androidem w przewijany baner LED na koncerty i mecze oraz użyj go na miejscu.",
+  "steps": [
+    {
+      "title": "Napisz krótką wiadomość",
+      "body": "<b>Im krócej, tym łatwiej</b> przeczytać z daleka. Imię, krótki okrzyk i ewentualnie jedno emoji w zupełności wystarczą."
+    },
+    {
+      "title": "Wybierz styl i kolory",
+      "body": "Wybierz styl, np. <b>neon, kropki LED, retro lub tęcza</b>, i dobierz kolor tekstu oraz tła do swojej drużyny lub idola. Jasny tekst na ciemnym tle czyta się najlepiej."
+    },
+    {
+      "title": "Ustaw prędkość i kierunek",
+      "body": "Zbyt szybki napis trudno przeczytać. <b>Zwolnij go</b> albo zostaw krótką wiadomość w bezruchu."
+    },
+    {
+      "title": "Maksymalna jasność i ekran zawsze włączony",
+      "body": "W hali jest ciemno, ale światła sceniczne są mocne. Włącz <b>maksymalną jasność</b> i <b>zostaw ekran włączony</b>, żeby nie przygasał w trakcie występu."
+    },
+    {
+      "title": "Obróć poziomo, pełny ekran i blokada",
+      "body": "Trzymaj telefon poziomo i pokaż baner na <b>pełnym ekranie</b>. Włącz <b>blokadę</b>, żeby baner się nie zamknął, gdy będziesz nim machać."
+    },
+    {
+      "title": "Sprawdź wszystko przed występem",
+      "body": "Naładuj baterię i zabierz powerbank. Miejsca mogą mieć <b>zasady dotyczące rozmiaru i jasności banerów</b>, więc sprawdź je wcześniej."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Baner LED",
+  "cta_title": "Wpisz tekst i gotowe",
+  "cta_intro": "<b>Hypeboard</b> zamienia telefon w przewijany baner LED, gdy tylko zaczniesz pisać. Żadne reklamy nie wyskoczą w trakcie dopingu.",
+  "features": [
+    "<b>Podgląd na żywo</b> podczas pisania.",
+    "<b>Style</b>: neon, kropki LED, retro, tęcza oraz dziesiątki kolorów i gradientów.",
+    "<b>Tryb sceniczny</b>: pełny ekran, tryb poziomy, maksymalna jasność, ekran zawsze włączony, blokada.",
+    "Za darmo, bez subskrypcji, rejestracji i reklam, działa bez internetu."
+  ],
+  "cta_note": "Hypeboard działa bez uprawnienia do internetu, a Twoje banery zostają na telefonie.",
+  "play_button": "Pobierz z Google Play",
+  "video_title": "Film przedstawiający Hypeboard",
+  "faq_title": "Najczęstsze pytania",
+  "faq": [
+    {
+      "q": "Czy jest za darmo?",
+      "a": "Tak. Hypeboard nie ma subskrypcji, płatnej bramki ani reklam."
+    },
+    {
+      "q": "Czy działa bez zasięgu na miejscu?",
+      "a": "Tak. Hypeboard nie korzysta z internetu, więc działa nawet wtedy, gdy na miejscu nie ma danych."
+    },
+    {
+      "q": "Czy długi tekst przewija się bez ucinania?",
+      "a": "Tak. Długie wiadomości przewijają się płynnie z każdą prędkością, bez przerw i znikania."
+    },
+    {
+      "q": "Czy mogę użyć banera LED na telefonie na koncercie?",
+      "a": "Zwykle tak, ale każde miejsce ma własne zasady dotyczące banerów, więc najpierw to sprawdź. Trzymaj baner poniżej poziomu oczu, żeby nie zasłaniać widoku osobom za Tobą."
+    }
+  ],
+  "back_home": "Wróć do strony głównej Mudol Labs"
+}

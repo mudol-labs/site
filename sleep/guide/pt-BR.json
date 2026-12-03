@@ -1,0 +1,72 @@
+{
+  "lang_name": "Português (Brasil)",
+  "lang_switch_label": "Idioma",
+  "title": "Como gravar ronco e fala dormindo com o celular Android",
+  "meta_description": "Será que você ronca ou fala dormindo? Grave com o celular Android: onde deixar o aparelho, como ouvir de manhã e como achar padrões ao longo das noites.",
+  "og_title": "Como gravar ronco e fala dormindo com o celular Android",
+  "og_description": "Onde deixar o celular, como ouvir as gravações de manhã e como achar padrões depois de algumas noites.",
+  "h1_main": "Grave seu ronco e sua fala dormindo",
+  "h1_accent": "no Android",
+  "intro": [
+    "Antes de perguntar ao parceiro “Eu ronco?” ou “Eu falei dormindo?”, você pode conferir sozinho. Um celular Android grava a noite toda e você ouve de manhã.",
+    "Siga esta ordem e a gravação já sai limpa na primeira noite."
+  ],
+  "howto_name": "Como gravar seu ronco e sua fala dormindo com um celular Android",
+  "howto_description": "Grave ronco e fala dormindo a noite toda com um celular Android, ouça de manhã e procure padrões ao longo de várias noites.",
+  "steps": [
+    {
+      "title": "Deixe o celular perto da cabeça",
+      "body": "Coloque-o a <b>cerca de 1 m</b> da cabeça, na mesa de cabeceira ou no colchão, com a tela para cima para o microfone não ficar embaixo da coberta. Ele grava a noite toda, então <b>deixe no carregador</b>."
+    },
+    {
+      "title": "Reduza o barulho de fundo",
+      "body": "Ventilador, purificador de ar e TV podem abafar o ronco. Desligue ou afaste se puder. Ative o <b>Não perturbe</b> para as notificações não acordarem você."
+    },
+    {
+      "title": "Comece a gravar e vá dormir",
+      "body": "Abra um app de gravação do sono e inicie logo antes de dormir. No SleepSonar, basta tocar em <b>Ir dormir</b>. Um gravador de voz comum também serve, mas você terá que percorrer um arquivo de 8 horas."
+    },
+    {
+      "title": "Ouça os trechos de manhã",
+      "body": "Apps de gravação do sono guardam só os momentos com barulho como <b>trechos curtos</b>, e você vai direto ao ronco e à fala dormindo. Veja quando aconteceu e por quanto tempo."
+    },
+    {
+      "title": "Repita por algumas noites e procure padrões",
+      "body": "Uma noite não basta. Grave por <b>várias noites</b> e anote o que mudou, como álcool, cafeína, exercício tarde ou posição de dormir, e você vai perceber quais noites são piores."
+    }
+  ],
+  "note": "Aviso: apps de gravação no celular não são dispositivos médicos e não diagnosticam nem tratam distúrbios do sono. Se notar pausas na respiração ou muita sonolência durante o dia, converse com um profissional de saúde.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Gravador de ronco e fala dormindo",
+  "cta_title": "Da gravação ao relatório da manhã",
+  "cta_intro": "O <b>SleepSonar</b> escuta ronco, fala dormindo e tosse a noite toda depois que você toca em “Ir dormir” e, de manhã, mostra trechos para ouvir e uma pontuação do sono.",
+  "features": [
+    "<b>Trechos de ronco e fala dormindo</b>: só os momentos com barulho, prontos para ouvir de manhã.",
+    "<b>Pontuação do sono de 0 a 100</b> com os motivos.",
+    "<b>Alarme inteligente</b> que acorda você num momento de sono leve dentro da sua janela de despertar.",
+    "Sem anúncios e sem conta. As gravações ficam no seu celular e você escolhe por quanto tempo os trechos são guardados."
+  ],
+  "cta_note": "O SleepSonar não é um dispositivo médico e não diagnostica nem trata nenhuma condição.",
+  "play_button": "Baixar no Google Play",
+  "video_title": "Vídeo de apresentação do SleepSonar",
+  "faq_title": "Perguntas frequentes",
+  "faq": [
+    {
+      "q": "Minhas gravações são enviadas para um servidor?",
+      "a": "O SleepSonar nunca envia gravações para um servidor; elas ficam no seu celular. A versão atual nem usa a permissão de internet."
+    },
+    {
+      "q": "Gravar a noite toda não vai gastar a bateria nem encher o armazenamento?",
+      "a": "Usar o microfone a noite toda gasta bateria, então deixe o celular no carregador. O SleepSonar guarda só trechos curtos dos momentos com barulho e deixa você escolher por quanto tempo, então o armazenamento fica pequeno."
+    },
+    {
+      "q": "Ele também vai gravar o ronco do meu parceiro?",
+      "a": "O celular não sabe de quem é o som, então sons de qualquer pessoa no quarto podem ser gravados. Deixar o celular mais perto da sua cabeça deixa os seus sons mais altos."
+    },
+    {
+      "q": "Por que usar um app de gravação do sono em vez de um gravador de voz?",
+      "a": "Um gravador de voz deixa um arquivo de 8 horas para você procurar. Um app de gravação do sono guarda só o ronco e a fala dormindo como trechos e resume quando e quantas vezes aconteceu."
+    }
+  ],
+  "back_home": "Voltar à página inicial da Mudol Labs"
+}

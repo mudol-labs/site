@@ -1,0 +1,75 @@
+{
+  "lang_name": "Čeština",
+  "lang_switch_label": "Jazyk",
+  "title": "Jak si udělat LED běžící text na koncert v mobilu",
+  "meta_description": "Udělejte si v mobilu LED běžící text na koncert i zápas: vyberte text, styl, rychlost a jas a před akcí si ověřte pravidla místa.",
+  "og_title": "Jak si udělat LED běžící text na koncert v mobilu",
+  "og_description": "Vyberte text, styl, rychlost a jas a ověřte si pravidla místa. Z mobilu uděláte LED běžící text na koncert i zápas.",
+  "h1_main": "LED běžící text na koncert",
+  "h1_accent": "v mobilu",
+  "intro": [
+    "V první řadě na koncertě, na tribuně u zápasu nebo v příletové hale. LED tabuli kupovat nemusíte: váš mobil umí zobrazit jasný běžící text.",
+    "Postupujte podle kroků níže a budete mít nápis čitelný i z dálky."
+  ],
+  "howto_name": "Jak si udělat LED běžící text na koncert v telefonu s Androidem",
+  "howto_description": "Z telefonu s Androidem udělejte LED běžící text na koncert nebo zápas a použijte ho na místě.",
+  "steps": [
+    {
+      "title": "Zprávu držte krátkou",
+      "body": "<b>Čím kratší</b>, tím lépe se čte z dálky. Stačí jméno, krátké povzbuzení a třeba jedno emoji."
+    },
+    {
+      "title": "Vyberte styl a barvy",
+      "body": "Zvolte styl jako <b>Neon, LED tečky, Retro nebo Duha</b> a barvy textu a pozadí přizpůsobte svému týmu nebo fandomu. Nejlépe se čte světlý text na tmavém pozadí."
+    },
+    {
+      "title": "Nastavte rychlost a směr",
+      "body": "Příliš rychlý text se špatně čte. <b>Zpomalte ho</b> nebo nechte krátkou zprávu stát."
+    },
+    {
+      "title": "Maximální jas a zapnutá obrazovka",
+      "body": "V sále je tma, ale světla na pódiu jsou silná. Zapněte <b>maximální jas</b> a <b>ponechání obrazovky zapnuté</b>, aby se během vystoupení nezhasla."
+    },
+    {
+      "title": "Naležato, na celou obrazovku a zamknout",
+      "body": "Držte telefon na šířku a zobrazte nápis na <b>celou obrazovku</b>. Zapněte <b>zámek</b>, aby se nezavřel, když s ním mávate."
+    },
+    {
+      "title": "Zkontrolujte před akcí",
+      "body": "Nabijte baterii a vezměte powerbanku. Místo může mít <b>pravidla pro velikost a jas nápisů</b>, tak je zjistěte předem."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "LED běžící text",
+  "cta_title": "Napište zprávu, hotovo",
+  "cta_intro": "<b>Hypeboard</b> promění váš mobil v LED běžící text, jakmile začnete psát. Při fandění vám nevyskočí žádná reklama.",
+  "features": [
+    "<b>Živý náhled</b> během psaní.",
+    "<b>Styly</b>: Neon, LED tečky, Retro, Duha a desítky barev a přechodů.",
+    "<b>Režim pódia</b>: celá obrazovka, na šířku, maximální jas, obrazovka stále zapnutá, zámek.",
+    "Zdarma, bez předplatného, registrace i reklam a funguje bez internetu."
+  ],
+  "cta_note": "Hypeboard funguje bez oprávnění k internetu a vaše nápisy zůstávají ve vašem telefonu.",
+  "play_button": "Stáhnout z Google Play",
+  "video_title": "Úvodní video k Hypeboard",
+  "faq_title": "Časté dotazy",
+  "faq": [
+    {
+      "q": "Je to zdarma?",
+      "a": "Ano. Hypeboard nemá předplatné, paywall ani reklamy."
+    },
+    {
+      "q": "Funguje to bez signálu v hale?",
+      "a": "Ano. Hypeboard nepoužívá internet, takže funguje i tam, kde nejsou data."
+    },
+    {
+      "q": "Posouvá se dlouhý text bez ořezání?",
+      "a": "Ano. Dlouhé zprávy plynule běží jakoukoli rychlostí, nerozpadají se ani nemizí."
+    },
+    {
+      "q": "Smím mít na koncertě LED nápis v telefonu?",
+      "a": "Obvykle ano, ale každé místo má vlastní pravidla pro nápisy, takže je předem ověřte. Držte ho pod úrovní očí, ať nezakrýváte výhled lidem za sebou."
+    }
+  ],
+  "back_home": "Zpět na úvodní stránku Mudol Labs"
+}

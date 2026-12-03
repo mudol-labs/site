@@ -1,0 +1,72 @@
+{
+  "lang_name": "Čeština",
+  "lang_switch_label": "Jazyk",
+  "title": "Jak se nahrát při chrápání a mluvení ze spaní na Androidu",
+  "meta_description": "Chrápete nebo mluvíte ze spaní? Nahrajte se telefonem s Androidem: kam ho dát, jak si ráno nahrávky poslechnout a jak poznat vzorce za pár nocí.",
+  "og_title": "Jak se nahrát při chrápání a mluvení ze spaní na Androidu",
+  "og_description": "Kam dát telefon, jak si ráno poslechnout nahrávky a jak za pár nocí poznat vzorce.",
+  "h1_main": "Nahrajte své chrápání a mluvení ze spaní",
+  "h1_accent": "na Androidu",
+  "intro": [
+    "Než se zeptáte partnera „Chrápu?“ nebo „Mluvil jsem ze spaní?“, můžete si to ověřit sami. Telefon s Androidem umí nahrávat celou noc a ráno si to poslechnete.",
+    "Připravte vše v tomto pořadí a získáte čistou nahrávku už první noc."
+  ],
+  "howto_name": "Jak se nahrát při chrápání a mluvení ze spaní telefonem s Androidem",
+  "howto_description": "Nahrajte chrápání a mluvení ze spaní přes noc telefonem s Androidem, ráno si je poslechněte a za několik nocí hledejte vzorce.",
+  "steps": [
+    {
+      "title": "Dejte telefon blízko hlavy",
+      "body": "Položte ho <b>do vzdálenosti zhruba 1 m</b> od hlavy, na noční stolek nebo na matraci, displejem nahoru, aby mikrofon nebyl pod peřinou. Nahrává celou noc, takže ho <b>nechte na nabíječce</b>."
+    },
+    {
+      "title": "Omezte hluk okolí",
+      "body": "Ventilátory, čističky vzduchu a televize mohou chrápání přehlušit. Pokud jde, vypněte je nebo je dejte dál. Zapněte <b>Nerušit</b>, aby vás nebudila oznámení."
+    },
+    {
+      "title": "Spusťte nahrávání a jděte spát",
+      "body": "Otevřete aplikaci pro nahrávání spánku a spusťte ji těsně před usnutím. V SleepSonar stačí klepnout na <b>Jdu spát</b>. Funguje i obyčejný diktafon, ale budete procházet 8hodinový soubor."
+    },
+    {
+      "title": "Ráno si poslechněte klipy",
+      "body": "Aplikace pro nahrávání spánku si nechávají jen hlučné chvíle jako <b>krátké klipy</b>, takže skočíte rovnou na chrápání a mluvení ze spaní. Zjistíte, kdy k tomu došlo a jak dlouho."
+    },
+    {
+      "title": "Opakujte několik nocí a hledejte vzorce",
+      "body": "Jedna noc nestačí. Nahrávejte <b>několik nocí</b> a poznamenávejte si, co bylo jinak, třeba alkohol, kofein, pozdní cvičení nebo poloha při spaní. Brzy uvidíte, které noci jsou horší."
+    }
+  ],
+  "note": "Poznámka: Aplikace pro nahrávání na telefonu nejsou zdravotnické prostředky a nemohou diagnostikovat ani léčit poruchy spánku. Všimnete-li si zástav dechu nebo silné denní ospalosti, promluvte si s lékařem nebo jiným zdravotnickým odborníkem.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Záznam chrápání a mluvení ze spaní",
+  "cta_title": "Od nahrávky k ranní zprávě",
+  "cta_intro": "<b>SleepSonar</b> po klepnutí na „Jdu spát“ přes noc poslouchá chrápání, mluvení ze spaní a kašel a ráno ukáže klipy k přehrání a skóre spánku.",
+  "features": [
+    "<b>Klipy chrápání a mluvení ze spaní</b>: jen hlučné chvíle, ráno hned k poslechu.",
+    "<b>Skóre spánku 0–100</b> i s důvody.",
+    "<b>Chytrý budík</b>, který vás vzbudí v lehké fázi spánku v rámci vašeho časového okna.",
+    "Žádné reklamy ani účet. Nahrávky zůstávají ve vašem telefonu a sami určíte, jak dlouho se klipy uchovají."
+  ],
+  "cta_note": "SleepSonar není zdravotnický prostředek a nediagnostikuje ani neléčí žádné onemocnění.",
+  "play_button": "Stáhnout z Google Play",
+  "video_title": "Úvodní video SleepSonar",
+  "faq_title": "Časté dotazy",
+  "faq": [
+    {
+      "q": "Nahrávají se moje nahrávky na server?",
+      "a": "SleepSonar nikdy neposílá nahrávky na server; zůstávají ve vašem telefonu. Současná verze nepoužívá ani oprávnění k internetu."
+    },
+    {
+      "q": "Nevybije celonoční nahrávání baterii a nezaplní úložiště?",
+      "a": "Celonoční používání mikrofonu baterii spotřebovává, proto nechte telefon na nabíječce. SleepSonar uchovává jen krátké klipy hlučných chvil a délku uchování si zvolíte, takže úložiště zůstává malé."
+    },
+    {
+      "q": "Zachytí i chrápání partnera?",
+      "a": "Telefon nepozná, čí zvuk to je, takže se mohou nahrát zvuky kohokoli v místnosti. Když je telefon blíž vaší hlavě, jsou vaše zvuky hlasitější."
+    },
+    {
+      "q": "Proč používat aplikaci pro nahrávání spánku místo diktafonu?",
+      "a": "Diktafon vytvoří jeden 8hodinový soubor, ve kterém musíte hledat. Aplikace pro nahrávání spánku ponechá chrápání a mluvení ze spaní jako klipy a shrne, kdy a jak často se to dělo."
+    }
+  ],
+  "back_home": "Zpět na úvod Mudol Labs"
+}

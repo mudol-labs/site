@@ -1,0 +1,75 @@
+{
+  "lang_name": "Español",
+  "lang_switch_label": "Idioma",
+  "title": "Cómo hacer un cartel LED para conciertos con tu móvil",
+  "meta_description": "Haz un cartel LED con texto en movimiento para conciertos y partidos con tu móvil: elige estilo, velocidad y brillo y revisa las normas del recinto.",
+  "og_title": "Cómo hacer un cartel LED para conciertos con tu móvil",
+  "og_description": "Elige texto, estilo, velocidad y brillo y revisa las normas del recinto. Convierte tu móvil en un cartel LED para conciertos y partidos.",
+  "h1_main": "Haz un cartel LED para conciertos",
+  "h1_accent": "con tu móvil",
+  "intro": [
+    "Primera fila en el concierto, grada en el estadio o puerta de llegadas del aeropuerto. No hace falta comprar un letrero LED: tu móvil puede mostrar texto luminoso en movimiento.",
+    "Sigue estos pasos y tendrás un cartel que se lee desde lejos."
+  ],
+  "howto_name": "Cómo hacer un cartel LED para conciertos en un móvil Android",
+  "howto_description": "Convierte un móvil Android en un cartel LED con texto en movimiento para conciertos y partidos, y úsalo en el recinto.",
+  "steps": [
+    {
+      "title": "Que el mensaje sea corto",
+      "body": "<b>Cuanto más corto</b>, más fácil de leer desde lejos. Con un nombre, un lema breve y quizá un emoji basta."
+    },
+    {
+      "title": "Elige estilo y colores",
+      "body": "Escoge un estilo como <b>Neón, Puntos LED, Retro o Arcoíris</b> y ajusta el color del texto y del fondo a tu equipo o a tu grupo favorito. El texto claro sobre fondo oscuro es lo que mejor se lee."
+    },
+    {
+      "title": "Ajusta velocidad y dirección",
+      "body": "El texto que va demasiado rápido cuesta de leer. <b>Hazlo más lento</b> o deja quieto un mensaje corto."
+    },
+    {
+      "title": "Brillo máximo y pantalla encendida",
+      "body": "El recinto está oscuro, pero las luces del escenario son potentes. Activa el <b>brillo máximo</b> y mantén la <b>pantalla encendida</b> para que no se atenúe en mitad del show."
+    },
+    {
+      "title": "Horizontal, pantalla completa y bloqueo",
+      "body": "Sujeta el móvil en horizontal y muestra el cartel en <b>pantalla completa</b>. Activa el <b>bloqueo</b> para que no se cierre mientras lo agitas."
+    },
+    {
+      "title": "Revisa todo antes del show",
+      "body": "Carga la batería y lleva una batería externa. Los recintos pueden tener <b>normas sobre el tamaño y el brillo de los carteles</b>, así que consúltalas con antelación."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Letrero LED Banner",
+  "cta_title": "Escribe un mensaje y listo",
+  "cta_intro": "<b>Hypeboard</b> convierte tu móvil en un cartel LED con texto en movimiento en cuanto escribes. No salen anuncios mientras animas.",
+  "features": [
+    "<b>Vista previa en directo</b> mientras escribes.",
+    "<b>Estilos</b>: Neón, Puntos LED, Retro, Arcoíris y decenas de colores y degradados.",
+    "<b>Modo escenario</b>: pantalla completa, horizontal, brillo máximo, pantalla encendida, bloqueo.",
+    "Gratis, sin suscripción, registro ni anuncios, y funciona sin internet."
+  ],
+  "cta_note": "Hypeboard funciona sin el permiso de internet y tus carteles se quedan en tu móvil.",
+  "play_button": "Disponible en Google Play",
+  "video_title": "Vídeo de presentación de Hypeboard",
+  "faq_title": "Preguntas frecuentes",
+  "faq": [
+    {
+      "q": "¿Es gratis?",
+      "a": "Sí. Hypeboard no tiene suscripción, ni muro de pago, ni anuncios."
+    },
+    {
+      "q": "¿Funciona sin cobertura en el recinto?",
+      "a": "Sí. Hypeboard no usa internet, así que funciona aunque en el recinto no haya datos."
+    },
+    {
+      "q": "¿Se desplaza el texto largo sin cortarse?",
+      "a": "Sí. Los mensajes largos se desplazan con fluidez a cualquier velocidad, sin cortarse ni desaparecer."
+    },
+    {
+      "q": "¿Puedo usar un cartel LED en el móvil en un concierto?",
+      "a": "Normalmente sí, pero cada recinto tiene sus propias normas sobre carteles, así que consúltalas antes. Sostenlo por debajo de la altura de los ojos para no tapar a quien está detrás."
+    }
+  ],
+  "back_home": "Volver al inicio de Mudol Labs"
+}
