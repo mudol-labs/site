@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>콘서트 응원 전광판 만드는 법: 폰으로 LED 글씨 띄우기 | Mudol Labs</title>
+<meta name="description" content="콘서트·야구장 응원 전광판, 폰으로 바로 만들 수 있어요. 문구 정하기부터 스타일, 속도, 밝기, 공연 전 체크까지 순서대로 정리했어요.">
+<link rel="canonical" href="https://mudol-labs.github.io/site/hypeboard/concert-led-sign.html">
+<link rel="alternate" hreflang="en" href="https://mudol-labs.github.io/site/hypeboard/concert-led-sign-en.html">
+<link rel="alternate" hreflang="ko" href="https://mudol-labs.github.io/site/hypeboard/concert-led-sign.html">
+<link rel="alternate" hreflang="x-default" href="https://mudol-labs.github.io/site/hypeboard/concert-led-sign-en.html">
+<meta property="og:title" content="콘서트 응원 전광판 만드는 법: 폰으로 LED 글씨 띄우기">
+<meta property="og:description" content="문구 정하기부터 스타일, 속도, 밝기, 공연 전 체크까지. 폰으로 콘서트 응원 LED 전광판을 만드는 방법이에요.">
+<meta property="og:image" content="https://mudol-labs.github.io/site/assets/og.jpg">
+<meta property="og:url" content="https://mudol-labs.github.io/site/hypeboard/concert-led-sign.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="theme-color" content="#1e2133">
+<link rel="icon" type="image/png" href="../assets/mudol-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+  /* 로고(어두운 남색 + 분홍·보라·하늘·주황 그라데이션)에 맞춘 어두운 한 장짜리 소개 페이지 */
+  :root {
+    --bg: #14161f;
+    --bg-hero: #1e2133;
+    --surface: #1b1e2b;
+    --surface-2: #232737;
+    --fg: #f3f3f6;
+    --muted: #a3a6b8;
+    --line: #2c3043;
+    --pink: #e64ea0;
+    --violet: #8b5cf6;
+    --cyan: #3cc8d8;
+    --orange: #ff9a4a;
+    --amber: #ffc531;
+    --brand-grad: linear-gradient(100deg, var(--pink), var(--violet) 35%, var(--cyan) 65%, var(--orange));
+    --font: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans", "Noto Sans Arabic", "Noto Sans Thai", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans SC", "Noto Sans TC", "Noto Sans JP", system-ui, -apple-system, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box }
+  html { -webkit-text-size-adjust: 100% }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 var(--font); overflow-x: hidden }
+  a { color: inherit }
+  img { display: block; max-width: 100% }
+  .wrap { max-width: 64rem; margin: 0 auto; padding-inline: max(16px, env(safe-area-inset-left), env(safe-area-inset-right)) }
+
+  /* 위쪽 바 */
+  .top { position: absolute; inset: 0 0 auto; z-index: 2 }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px }
+  .mark { display: flex; align-items: center; gap: .6rem; font-weight: 700; text-decoration: none; letter-spacing: -.01em }
+  .mark img { width: 30px; height: 30px }
+
+  /* 첫 화면 */
+  .hero { position: relative; background: var(--bg-hero); overflow: hidden; padding: 128px 0 96px; text-align: center }
+  .hero::before, .hero::after { content: ""; position: absolute; border-radius: 50%; filter: blur(90px); opacity: .45; pointer-events: none }
+  .hero::before { width: 520px; height: 520px; left: 50%; top: 40px; transform: translateX(-75%); background: var(--violet) }
+  .hero::after { width: 420px; height: 420px; left: 50%; top: 140px; transform: translateX(10%); background: var(--cyan); opacity: .25 }
+  .hero > .wrap { position: relative }
+  .hero .logo { width: 132px; height: 132px; margin: 0 auto 28px; border-radius: 50%; box-shadow: 0 20px 60px rgba(0,0,0,.45) }
+  .hero h1 { margin: 0; font-size: clamp(2.4rem, 7vw, 4rem); line-height: 1.1; letter-spacing: -.03em }
+  .hero h1 span { background: var(--brand-grad); -webkit-background-clip: text; background-clip: text; color: transparent }
+  .hero p { margin: 1rem auto 0; max-width: 34rem; color: var(--muted); font-size: clamp(1.05rem, 2.6vw, 1.2rem) }
+  .values { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin: 2rem 0 0; padding: 0; list-style: none }
+  .values li { padding: .35rem .85rem; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.04); font-size: .9rem; color: var(--fg) }
+
+  section { padding: 80px 0 }
+  .eyebrow { font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--cyan); margin: 0 0 .75rem }
+  h2 { margin: 0 0 2rem; font-size: clamp(1.6rem, 4vw, 2.1rem); letter-spacing: -.02em; line-height: 1.25 }
+
+  /* 앱 카드 */
+  .app { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 40px; align-items: center;
+         background: var(--surface); border: 1px solid var(--line); border-radius: 28px; padding: 40px; overflow: hidden }
+  .app-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem }
+  .app-head img { width: 72px; height: 72px; border-radius: 18px; flex: none }
+  .app-head h3 { margin: 0; font-size: 1.45rem; letter-spacing: -.01em; line-height: 1.25 }
+  .app-head .sub { color: var(--muted); font-size: .95rem }
+  .app .lead { margin: 0 0 1.25rem; font-size: 1.05rem }
+  .features { margin: 0 0 1.75rem; padding: 0; list-style: none; display: grid; gap: .55rem }
+  .features li { display: flex; gap: .65rem; color: var(--muted) }
+  .features li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: .62em; border-radius: 50%; background: var(--amber) }
+  .features b { color: var(--fg); font-weight: 600 }
+  .badges { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center }
+  .btn { display: inline-flex; align-items: center; gap: .45rem; padding: .7rem 1.15rem; border-radius: 999px; font-weight: 600; font-size: .95rem; text-decoration: none }
+  .btn.soon { background: var(--amber); color: #1a1400; cursor: default }
+  .btn.ghost { border: 1px solid var(--line); color: var(--fg) }
+  .btn.ghost:hover { border-color: var(--muted) }
+  .btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px }
+
+  .shots { display: flex; align-items: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 12px; margin: -4px;
+           scrollbar-width: thin; scrollbar-color: var(--line) transparent }
+  .shots img { flex: none; width: 46%; max-width: 216px; height: auto; aspect-ratio: 9 / 16; border-radius: 16px;
+               border: 1px solid var(--line); scroll-snap-align: start; background: var(--surface-2) }
+
+  /* 원칙 */
+  .principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px }
+  .principle { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 24px }
+  .principle .dot { width: 36px; height: 36px; border-radius: 12px; margin-bottom: 1rem }
+  .principle h3 { margin: 0 0 .35rem; font-size: 1.1rem }
+  .principle p { margin: 0; color: var(--muted); font-size: .95rem }
+
+  /* 연락처 */
+  .contact { text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: 28px; padding: 48px 24px }
+  .contact h2 { margin-bottom: .75rem }
+  .contact p { margin: 0 0 1.5rem; color: var(--muted) }
+  .mail { font-size: clamp(1.1rem, 3.5vw, 1.4rem); font-weight: 600; text-decoration: none;
+          background: var(--brand-grad); -webkit-background-clip: text; background-clip: text; color: transparent }
+
+  footer { padding: 40px 0 56px; color: var(--muted); font-size: .85rem; text-align: center }
+
+  html[lang="ko"] body { word-break: keep-all; overflow-wrap: anywhere } /* 한국어는 어절 단위로 줄바꿈 */
+
+  @media (max-width: 760px) {
+    .hero { padding: 104px 0 72px }
+    section { padding: 56px 0 }
+    .app { grid-template-columns: minmax(0, 1fr); padding: 24px; gap: 28px; border-radius: 22px }
+    .principles { grid-template-columns: minmax(0, 1fr) }
+  }
+  @media (prefers-reduced-motion: no-preference) { .btn, .shots img { transition: transform .2s } .btn.ghost:hover { transform: translateY(-1px) } }
+
+  /* 안내 글 페이지 전용 */
+  .top { position: static; background: var(--bg-hero); border-bottom: 1px solid var(--line) }
+  .lang { position: relative }
+  .lang summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .45rem; padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 999px;
+                  background: rgba(255,255,255,.06); font-size: .85rem; color: var(--fg) }
+  .lang summary::-webkit-details-marker { display: none }
+  .lang summary::after { content: ""; width: .45em; height: .45em; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.1em) rotate(45deg) }
+  .lang summary:focus-visible, .lang a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px }
+  .lang ul { position: absolute; inset-block-start: calc(100% + 8px); inset-inline-end: 0; z-index: 5; margin: 0; padding: 8px; list-style: none; width: min(22rem, calc(100vw - 32px));
+             display: grid; grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr)); gap: 2px; max-height: 70vh; overflow-y: auto;
+             background: var(--surface-2); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 16px 40px rgba(0,0,0,.5) }
+  .lang a { display: block; padding: .4rem .7rem; border-radius: 10px; font-size: .88rem; color: var(--muted); text-decoration: none }
+  .lang a:hover { background: rgba(255,255,255,.06); color: var(--fg) }
+  .lang a[aria-current="page"] { background: var(--fg); color: var(--bg); font-weight: 600 }
+  .guide { padding: 56px 0 24px }
+  .guide .wrap { max-width: 46rem }
+  .guide h1 { margin: 0 0 1rem; font-size: clamp(1.9rem, 6vw, 2.8rem); line-height: 1.2; letter-spacing: -.03em; text-wrap: balance }
+  .guide h1 span { background: var(--brand-grad); -webkit-background-clip: text; background-clip: text; color: transparent }
+  .guide .intro { color: var(--muted); font-size: 1.08rem; margin: 0 0 .75rem }
+  .guide h2 { margin: 3rem 0 1.25rem; font-size: clamp(1.4rem, 4vw, 1.8rem) }
+  .guide p { margin: 0 0 1rem }
+  .steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 14px }
+  .steps li { counter-increment: s; position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding-block: 18px; padding-inline: 64px 20px }
+  .steps li::before { content: counter(s); position: absolute; inset-inline-start: 18px; top: 18px; width: 30px; height: 30px; border-radius: 50%; background: var(--brand-grad); color: #14161f; font-weight: 700; display: grid; place-items: center; font-size: .95rem }
+  .steps h3 { margin: 0 0 .3rem; font-size: 1.1rem; line-height: 1.35 }
+  .steps p { margin: 0; color: var(--muted); font-size: .97rem }
+  .steps b, .faq b { color: var(--fg); font-weight: 600 }
+  .note { background: var(--surface-2); border-inline-start: 3px solid var(--amber); border-radius: 10px; padding: .9rem 1.1rem; color: var(--muted); font-size: .95rem }
+  .step-note { margin: 1.25rem 0 0 }
+  .cta { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 28px; margin-top: 2.5rem }
+  .cta .app-head { margin-bottom: 1rem }
+  .cta h2 { margin: 0 0 1rem }
+  .btn.play { background: var(--amber); color: #1a1400 }
+  .btn.play:hover { filter: brightness(1.06) }
+  .video { position: relative; aspect-ratio: 16 / 9; margin-top: 1.5rem; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #000 }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0 }
+  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px }
+  .faq summary { cursor: pointer; font-weight: 600; line-height: 1.45 }
+  .faq summary:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; border-radius: 4px }
+  .faq details p { margin: .7rem 0 0; color: var(--muted) }
+  .back { margin: 2.5rem 0 0; text-align: center }
+</style>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "폰으로 콘서트 응원 LED 전광판을 만드는 방법",
+    "description": "안드로이드 폰으로 콘서트·야구장 응원용 흐르는 LED 글씨 전광판을 만들고 공연장에서 쓰는 방법이에요.",
+    "inLanguage": "ko",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "position": 1,
+        "name": "문구를 짧게 정해요",
+        "text": "멀리서 읽히려면 짧을수록 좋아요. 멤버 이름, 짧은 응원 문구, 이모지 하나 정도면 충분해요.",
+        "url": "https://mudol-labs.github.io/site/hypeboard/concert-led-sign.html#step-1"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 2,
+        "name": "스타일과 색을 골라요",
+        "text": "전광판 앱에서 네온·LED 도트·레트로·무지개 같은 스타일을 고르고, 응원 색에 맞춰 글자색과 배경색을 정해요. 어두운 배경에 밝은 글씨가 가장 잘 보여요.",
+        "url": "https://mudol-labs.github.io/site/hypeboard/concert-led-sign.html#step-2"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 3,
+        "name": "속도와 방향을 맞춰요",
+        "text": "글씨가 너무 빨리 흐르면 읽기 어려워요. 천천히 흐르게 하거나, 짧은 문구라면 멈춰 두는 것도 방법이에요.",
+        "url": "https://mudol-labs.github.io/site/hypeboard/concert-led-sign.html#step-3"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 4,
+        "name": "밝기를 최대로 하고 화면 꺼짐을 막아요",
+        "text": "공연장은 어둡지만 조명이 강해요. 밝기 최대, 화면 꺼짐 방지를 켜 두면 공연 중에 화면이 어두워지지 않아요.",
+        "url": "https://mudol-labs.github.io/site/hypeboard/concert-led-sign.html#step-4"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 5,
+        "name": "가로 전체 화면으로 띄우고 잠가요",
+        "text": "폰을 가로로 들고 전체 화면으로 띄워요. 흔들다가 실수로 닫히지 않게 잠금을 켜 두면 안심이에요.",
+        "url": "https://mudol-labs.github.io/site/hypeboard/concert-led-sign.html#step-5"
+      },
+      {
+        "@type": "HowToStep",
+        "position": 6,
+        "name": "공연 전에 한 번 더 확인해요",
+        "text": "배터리를 충분히 채우고, 보조배터리도 챙기세요. 공연장마다 응원 도구의 크기·밝기 규정이 다를 수 있으니 미리 확인해요.",
+        "url": "https://mudol-labs.github.io/site/hypeboard/concert-led-sign.html#step-6"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "ko",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "무료인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 하이프보드는 구독도, 유료 잠금도, 광고도 없어요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "공연장에서 인터넷이 안 터져도 되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 하이프보드는 인터넷을 쓰지 않아서 데이터가 잘 안 잡히는 공연장에서도 그대로 써요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "긴 문구도 끊기지 않고 흐르나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 어떤 속도에서도 긴 문구가 끊기거나 사라지지 않고 부드럽게 흐르도록 만들었어요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "공연장에서 폰 전광판을 써도 되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "대부분 괜찮지만 공연장마다 응원 도구 규정이 달라요. 미리 확인하고, 뒷사람 시야를 가리지 않도록 눈높이 아래로 들어 주세요."
+        }
+      }
+    ]
+  }
+]
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="../"><img src="../assets/mudol-logo.png" alt="" width="30" height="30">Mudol Labs</a>
+    <nav aria-label="언어">
+      <details class="lang">
+        <summary lang="ko">한국어</summary>
+        <ul>
+          <li><a href="concert-led-sign-en.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="concert-led-sign.html" hreflang="ko" lang="ko" aria-current="page">한국어</a></li>
+        </ul>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="guide">
+  <div class="wrap">
+    <h1>콘서트 응원 전광판 <span>만드는 법</span></h1>
+    <p class="intro">콘서트 맨 앞줄, 야구장 응원석, 공항 마중까지. 따로 LED 피켓을 사지 않아도 폰 화면에 흐르는 LED 글씨를 띄울 수 있어요.</p>
+    <p class="intro">아래 순서대로 준비하면 공연장에서 멀리서도 잘 보이는 전광판이 돼요.</p>
+
+    <ol class="steps" style="margin-top:2rem">
+      <li id="step-1"><h3>문구를 짧게 정해요</h3><p>멀리서 읽히려면 <b>짧을수록</b> 좋아요. 멤버 이름, 짧은 응원 문구, 이모지 하나 정도면 충분해요.</p></li>
+      <li id="step-2"><h3>스타일과 색을 골라요</h3><p>전광판 앱에서 <b>네온·LED 도트·레트로·무지개</b> 같은 스타일을 고르고, 응원 색에 맞춰 글자색과 배경색을 정해요. 어두운 배경에 밝은 글씨가 가장 잘 보여요.</p></li>
+      <li id="step-3"><h3>속도와 방향을 맞춰요</h3><p>글씨가 너무 빨리 흐르면 읽기 어려워요. <b>천천히 흐르게</b> 하거나, 짧은 문구라면 멈춰 두는 것도 방법이에요.</p></li>
+      <li id="step-4"><h3>밝기를 최대로 하고 화면 꺼짐을 막아요</h3><p>공연장은 어둡지만 조명이 강해요. <b>밝기 최대</b>, <b>화면 꺼짐 방지</b>를 켜 두면 공연 중에 화면이 어두워지지 않아요.</p></li>
+      <li id="step-5"><h3>가로 전체 화면으로 띄우고 잠가요</h3><p>폰을 가로로 들고 <b>전체 화면</b>으로 띄워요. 흔들다가 실수로 닫히지 않게 <b>잠금</b>을 켜 두면 안심이에요.</p></li>
+      <li id="step-6"><h3>공연 전에 한 번 더 확인해요</h3><p>배터리를 충분히 채우고, 보조배터리도 챙기세요. 공연장마다 응원 도구의 <b>크기·밝기 규정</b>이 다를 수 있으니 미리 확인해요.</p></li>
+    </ol>
+
+    <aside class="cta" aria-labelledby="cta-title">
+      <div class="app-head">
+        <img src="../assets/hypeboard-icon.png" alt="" width="72" height="72">
+        <div><div style="font-weight:700;font-size:1.25rem">하이프보드</div><div class="sub">콘서트 응원 LED 전광판</div></div>
+      </div>
+      <h2 id="cta-title">문구만 입력하면 바로 전광판</h2>
+      <p><b>하이프보드</b>는 문구를 입력하면 폰이 흐르는 LED 전광판이 되는 앱이에요. 응원하다 광고가 튀어나오지 않아요.</p>
+      <ul class="features">
+        <li><span><b>실시간 미리보기</b>: 입력하는 동안 전광판이 바로 움직여요.</span></li>
+        <li><span><b>스타일</b>: 네온·LED 도트·레트로·무지개, 수십 가지 색과 그라데이션.</span></li>
+        <li><span><b>무대 모드</b>: 전체 화면, 가로, 밝기 최대, 화면 꺼짐 방지, 잠금.</span></li>
+        <li><span>구독·가입·광고 없이 무료, 인터넷 없이도 돼요.</span></li>
+      </ul>
+      <p class="note">하이프보드는 인터넷 권한 없이 동작하고, 만든 전광판은 폰에만 저장돼요.</p>
+      <div class="badges" style="margin-top:1.25rem">
+        <a class="btn play" href="https://play.google.com/store/apps/details?id=com.mudol.hypeboard&amp;hl=ko" rel="noopener">Google Play에서 설치</a>
+      </div>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/npXJFpSf7-A" title="하이프보드 소개 영상" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </aside>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">자주 묻는 질문</h2>
+      <details><summary>무료인가요?</summary><p>네. 하이프보드는 구독도, 유료 잠금도, 광고도 없어요.</p></details>
+      <details><summary>공연장에서 인터넷이 안 터져도 되나요?</summary><p>네. 하이프보드는 인터넷을 쓰지 않아서 데이터가 잘 안 잡히는 공연장에서도 그대로 써요.</p></details>
+      <details><summary>긴 문구도 끊기지 않고 흐르나요?</summary><p>네. 어떤 속도에서도 긴 문구가 끊기거나 사라지지 않고 부드럽게 흐르도록 만들었어요.</p></details>
+      <details><summary>공연장에서 폰 전광판을 써도 되나요?</summary><p>대부분 괜찮지만 공연장마다 응원 도구 규정이 달라요. 미리 확인하고, 뒷사람 시야를 가리지 않도록 눈높이 아래로 들어 주세요.</p></details>
+    </section>
+
+    <p class="back"><a class="btn ghost" href="../">Mudol Labs 홈으로</a></p>
+  </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Mudol Labs</div>
+</footer>
+</body>
+</html>

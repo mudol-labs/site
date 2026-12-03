@@ -65,7 +65,7 @@ STRING_KEYS = [
     "lang_name", "lang_switch_label", "title", "meta_description", "og_title", "og_description",
     "h1_main", "h1_accent", "howto_name", "howto_description", "app_name", "app_tagline",
     "cta_title", "cta_intro", "cta_note", "play_button", "video_title", "faq_title", "back_home",
-]
+]  # 선택 키: note (단계 아래 참고 박스, 예: 의료 고지)
 BOLD = re.compile(r"</?b>")
 
 
@@ -176,6 +176,7 @@ def render(g, code, data, codes, names):
         "play_hl": play_hl, "play_button": esc(data["play_button"]),
         "video_id": g["video_ko"] if code == "ko" else g["video_other"],
         "app_key": g["app"], "package": g["package"], "video_title": attr(data["video_title"]),
+        "note": f'\n    <p class="note step-note">{esc(data["note"])}</p>' if data.get("note") else "",
         "faq_title": esc(data["faq_title"]), "faq": "\n".join(faq_html), "back_home": esc(data["back_home"]),
     }
     out = TEMPLATE.read_text(encoding="utf-8")

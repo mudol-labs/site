@@ -1,0 +1,75 @@
+{
+  "lang_name": "English",
+  "lang_switch_label": "Language",
+  "title": "How to Make a Concert LED Banner Sign on Your Phone",
+  "meta_description": "Make a scrolling LED banner sign for concerts and games on your phone: pick the text, style, speed and brightness, then check the venue rules.",
+  "og_title": "How to Make a Concert LED Banner Sign on Your Phone",
+  "og_description": "Pick the text, style, speed and brightness, then check the venue rules. Turn your phone into a scrolling LED banner for concerts and games.",
+  "h1_main": "Make a concert LED banner sign",
+  "h1_accent": "on your phone",
+  "intro": [
+    "Front row at a concert, the stands at a game, or the arrivals gate at the airport. You don't need to buy an LED sign: your phone can show bright scrolling text.",
+    "Follow these steps and you'll have a sign people can read from far away."
+  ],
+  "howto_name": "How to make a concert LED banner sign on an Android phone",
+  "howto_description": "Turn an Android phone into a scrolling LED banner sign for concerts and games, and use it at the venue.",
+  "steps": [
+    {
+      "title": "Keep the message short",
+      "body": "<b>Shorter is easier</b> to read from a distance. A name, a short cheer and maybe one emoji is plenty."
+    },
+    {
+      "title": "Choose a style and colors",
+      "body": "Pick a style like <b>neon, LED dots, retro or rainbow</b> and set the text and background colors to match your team or fandom. Bright text on a dark background reads best."
+    },
+    {
+      "title": "Set the speed and direction",
+      "body": "Text that scrolls too fast is hard to read. <b>Slow it down</b>, or keep a short message still."
+    },
+    {
+      "title": "Max brightness and keep the screen on",
+      "body": "Venues are dark but the stage lights are strong. Turn on <b>max brightness</b> and <b>keep the screen on</b> so it doesn't dim mid-show."
+    },
+    {
+      "title": "Go landscape, full screen, and lock it",
+      "body": "Hold the phone sideways and show the sign in <b>full screen</b>. Turn on the <b>lock</b> so it doesn't close while you wave it."
+    },
+    {
+      "title": "Check before the show",
+      "body": "Charge the battery and bring a power bank. Venues can have <b>rules on sign size and brightness</b>, so check them ahead of time."
+    }
+  ],
+  "app_name": "Hypeboard",
+  "app_tagline": "Concert LED banner",
+  "cta_title": "Type a message, get a sign",
+  "cta_intro": "<b>Hypeboard</b> turns your phone into a scrolling LED banner as soon as you type. No ads pop up while you cheer.",
+  "features": [
+    "<b>Live preview</b> while you type.",
+    "<b>Styles</b>: neon, LED dots, retro, rainbow, dozens of colors and gradients.",
+    "<b>Stage mode</b>: full screen, landscape, max brightness, keep screen on, lock.",
+    "Free with no subscription, sign-up or ads, and it works without internet."
+  ],
+  "cta_note": "Hypeboard works without the internet permission, and your signs stay on your phone.",
+  "play_button": "Get it on Google Play",
+  "video_title": "Hypeboard intro video",
+  "faq_title": "FAQ",
+  "faq": [
+    {
+      "q": "Is it free?",
+      "a": "Yes. Hypeboard has no subscription, no paywall and no ads."
+    },
+    {
+      "q": "Does it work without signal at the venue?",
+      "a": "Yes. Hypeboard doesn't use the internet, so it works even when the venue has no data."
+    },
+    {
+      "q": "Does long text scroll without cutting off?",
+      "a": "Yes. Long messages scroll smoothly at any speed without breaking up or disappearing."
+    },
+    {
+      "q": "Can I use a phone LED sign at a concert?",
+      "a": "Usually yes, but every venue has its own rules for signs, so check first, and hold it below eye level so you don't block the people behind you."
+    }
+  ],
+  "back_home": "Back to Mudol Labs home"
+}

@@ -1,0 +1,72 @@
+{
+  "lang_name": "English",
+  "lang_switch_label": "Language",
+  "title": "How to Record Yourself Snoring & Sleep Talking on Android",
+  "meta_description": "Wondering if you snore or talk in your sleep? Record it with your Android phone: where to put it, how to listen back, and how to spot patterns.",
+  "og_title": "How to Record Yourself Snoring & Sleep Talking on Android",
+  "og_description": "Where to put your phone, how to listen back in the morning, and how to spot patterns over a few nights.",
+  "h1_main": "Record your snoring and sleep talking",
+  "h1_accent": "on Android",
+  "intro": [
+    "Before asking your partner “Do I snore?” or “Did I talk in my sleep?”, you can check for yourself. An Android phone can record overnight and let you listen back in the morning.",
+    "Set things up in this order and you'll get a clean recording from the first night."
+  ],
+  "howto_name": "How to record yourself snoring and sleep talking with an Android phone",
+  "howto_description": "Record snoring and sleep talking overnight with an Android phone, listen back in the morning, and look for patterns over several nights.",
+  "steps": [
+    {
+      "title": "Put the phone close to your head",
+      "body": "Place it <b>within about 1 m (3 ft)</b> of your head, on the nightstand or the mattress, screen up so the mic isn't under the blanket. It records all night, so <b>keep it on the charger</b>."
+    },
+    {
+      "title": "Reduce background noise",
+      "body": "Fans, air purifiers and a TV can drown out snoring. Turn them off or move them away if you can. Turn on <b>Do Not Disturb</b> so notifications don't wake you."
+    },
+    {
+      "title": "Start recording and go to sleep",
+      "body": "Open a sleep recording app and start it right before you sleep. In SleepSonar, just tap <b>Go to sleep</b>. A plain voice recorder works too, but you'll have to scrub through an 8-hour file."
+    },
+    {
+      "title": "Listen to the clips in the morning",
+      "body": "Sleep recording apps keep only the noisy moments as <b>short clips</b>, so you can jump straight to the snoring and sleep talk. Check when it happened and for how long."
+    },
+    {
+      "title": "Repeat for a few nights and look for patterns",
+      "body": "One night isn't enough. Record for <b>several nights</b> and jot down what was different, like alcohol, caffeine, late workouts or sleeping position, and you'll start to see which nights are worse."
+    }
+  ],
+  "note": "Note: Phone recording apps are not medical devices and cannot diagnose or treat sleep disorders. If you notice breathing pauses or severe daytime sleepiness, talk to a healthcare professional.",
+  "app_name": "SleepSonar",
+  "app_tagline": "Snore & sleep talk recorder",
+  "cta_title": "From recording to a morning report",
+  "cta_intro": "<b>SleepSonar</b> listens overnight for snoring, sleep talk and coughs after you tap “Go to sleep”, then shows clips to play back and a sleep score in the morning.",
+  "features": [
+    "<b>Snore &amp; sleep talk clips</b>: only the noisy moments, ready to play in the morning.",
+    "<b>Sleep score 0–100</b> with the reasons behind it.",
+    "<b>Smart alarm</b> that wakes you in a light-sleep moment inside your wake window.",
+    "No ads, no account. Recordings stay on your phone and you choose how long clips are kept."
+  ],
+  "cta_note": "SleepSonar is not a medical device and does not diagnose or treat any condition.",
+  "play_button": "Get it on Google Play",
+  "video_title": "SleepSonar intro video",
+  "faq_title": "FAQ",
+  "faq": [
+    {
+      "q": "Are my recordings uploaded to a server?",
+      "a": "SleepSonar never sends recordings to a server; they stay on your phone. The current version doesn't even use the internet permission."
+    },
+    {
+      "q": "Won't recording all night drain my battery or fill my storage?",
+      "a": "Using the mic all night does use battery, so keep the phone on the charger. SleepSonar keeps only short clips of the noisy moments and lets you choose how long they're kept, so storage stays small."
+    },
+    {
+      "q": "Will it pick up my partner's snoring too?",
+      "a": "A phone can't tell whose sound it is, so sounds from anyone in the room may be recorded. Keeping the phone closer to your head makes your own sounds louder."
+    },
+    {
+      "q": "Why use a sleep recording app instead of a voice recorder?",
+      "a": "A voice recorder leaves one 8-hour file you have to search through. A sleep recording app keeps only the snoring and sleep talk as clips and sums up when and how often they happened."
+    }
+  ],
+  "back_home": "Back to Mudol Labs home"
+}
