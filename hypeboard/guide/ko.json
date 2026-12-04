@@ -71,5 +71,32 @@
       "a": "대부분 괜찮지만 공연장마다 응원 도구 규정이 달라요. 미리 확인하고, 뒷사람 시야를 가리지 않도록 눈높이 아래로 들어 주세요."
     }
   ],
-  "back_home": "Mudol Labs 홈으로"
+  "back_home": "Mudol Labs 홈으로",
+  "presets_title": "이 문구로 바로 만들기",
+  "presets": [
+    [
+      "preset_encore",
+      "앵콜!!"
+    ],
+    [
+      "preset_love",
+      "사랑해요"
+    ],
+    [
+      "preset_birthday",
+      "생일 축하해!"
+    ],
+    [
+      "preset_overhere",
+      "여기예요! 👋"
+    ],
+    [
+      "preset_letsgo",
+      "홈런 가자 ⚾"
+    ],
+    [
+      "preset_thanks",
+      "고마워요"
+    ]
+  ]
 }

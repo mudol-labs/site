@@ -151,6 +151,8 @@
   .btn.soon { background: var(--amber); color: #1a1400; cursor: default }
   .btn.ghost { border: 1px solid var(--line); color: var(--fg) }
   .btn.ghost:hover { border-color: var(--muted) }
+  .presets-title { margin: 1.25rem 0 .5rem; font-size: 1rem }
+  .presets { gap: .5rem }
   .btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px }
 
   .shots { display: flex; align-items: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 12px; margin: -4px;
@@ -400,6 +402,16 @@
         <li><span>구독·가입·광고 없이 무료, 인터넷 없이도 돼요.</span></li>
       </ul>
       <p class="note">하이프보드는 인터넷 권한 없이 동작하고, 만든 전광판은 폰에만 저장돼요.</p>
+      <h3 class="presets-title">이 문구로 바로 만들기</h3>
+      <div class="badges presets">
+        <a class="btn ghost preset" href="open/?preset=preset_encore" data-preset="preset_encore">앵콜!!</a>
+        <a class="btn ghost preset" href="open/?preset=preset_love" data-preset="preset_love">사랑해요</a>
+        <a class="btn ghost preset" href="open/?preset=preset_birthday" data-preset="preset_birthday">생일 축하해!</a>
+        <a class="btn ghost preset" href="open/?preset=preset_overhere" data-preset="preset_overhere">여기예요! 👋</a>
+        <a class="btn ghost preset" href="open/?preset=preset_letsgo" data-preset="preset_letsgo">홈런 가자 ⚾</a>
+        <a class="btn ghost preset" href="open/?preset=preset_thanks" data-preset="preset_thanks">고마워요</a>
+      </div>
+      <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.preset').forEach(function(a){var open=new URL(a.getAttribute('href'),location.href);a.href='intent://'+open.host+open.pathname+open.search+'#Intent;scheme=https;package=com.mudol.hypeboard;S.browser_fallback_url='+encodeURIComponent(open.href)+';end';});})();</script>
       <div class="badges" style="margin-top:1.25rem">
         <a class="btn play" href="https://play.google.com/store/apps/details?id=com.mudol.hypeboard&amp;hl=ko&amp;referrer=utm_source%3Dmudol_site%26utm_medium%3Dguide%26utm_campaign%3Dconcert-led-sign_ko" rel="noopener">Google Play에서 설치</a>
       </div>

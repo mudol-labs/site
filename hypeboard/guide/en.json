@@ -71,5 +71,32 @@
       "a": "Usually yes, but every venue has its own rules for signs, so check first, and hold it below eye level so you don't block the people behind you."
     }
   ],
-  "back_home": "Back to Mudol Labs home"
+  "back_home": "Back to Mudol Labs home",
+  "presets_title": "Start from a phrase",
+  "presets": [
+    [
+      "preset_encore",
+      "ENCORE!!"
+    ],
+    [
+      "preset_love",
+      "We love you"
+    ],
+    [
+      "preset_birthday",
+      "Happy birthday!"
+    ],
+    [
+      "preset_overhere",
+      "Over here! 👋"
+    ],
+    [
+      "preset_letsgo",
+      "Let's go!"
+    ],
+    [
+      "preset_thanks",
+      "Thank you!"
+    ]
+  ]
 }

@@ -85,6 +85,8 @@
   .btn.soon { background: var(--amber); color: #1a1400; cursor: default }
   .btn.ghost { border: 1px solid var(--line); color: var(--fg) }
   .btn.ghost:hover { border-color: var(--muted) }
+  .presets-title { margin: 1.25rem 0 .5rem; font-size: 1rem }
+  .presets { gap: .5rem }
   .btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px }
 
   .shots { display: flex; align-items: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 12px; margin: -4px;
@@ -201,7 +203,7 @@
 {{features}}
       </ul>
       <p class="note">{{cta_note}}</p>
-      <div class="badges" style="margin-top:1.25rem">
+{{presets}}      <div class="badges" style="margin-top:1.25rem">
         <a class="btn play" href="https://play.google.com/store/apps/details?id={{package}}&amp;hl={{play_hl}}&amp;referrer={{play_referrer}}" rel="noopener">{{play_button}}</a>
       </div>
       <div class="video">

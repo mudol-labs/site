@@ -151,6 +151,8 @@
   .btn.soon { background: var(--amber); color: #1a1400; cursor: default }
   .btn.ghost { border: 1px solid var(--line); color: var(--fg) }
   .btn.ghost:hover { border-color: var(--muted) }
+  .presets-title { margin: 1.25rem 0 .5rem; font-size: 1rem }
+  .presets { gap: .5rem }
   .btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px }
 
   .shots { display: flex; align-items: flex-start; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 12px; margin: -4px;
@@ -400,6 +402,16 @@
         <li><span>Free with no subscription, sign-up or ads, and it works without internet.</span></li>
       </ul>
       <p class="note">Hypeboard works without the internet permission, and your signs stay on your phone.</p>
+      <h3 class="presets-title">Start from a phrase</h3>
+      <div class="badges presets">
+        <a class="btn ghost preset" href="open/?preset=preset_encore" data-preset="preset_encore">ENCORE!!</a>
+        <a class="btn ghost preset" href="open/?preset=preset_love" data-preset="preset_love">We love you</a>
+        <a class="btn ghost preset" href="open/?preset=preset_birthday" data-preset="preset_birthday">Happy birthday!</a>
+        <a class="btn ghost preset" href="open/?preset=preset_overhere" data-preset="preset_overhere">Over here! 👋</a>
+        <a class="btn ghost preset" href="open/?preset=preset_letsgo" data-preset="preset_letsgo">Let's go!</a>
+        <a class="btn ghost preset" href="open/?preset=preset_thanks" data-preset="preset_thanks">Thank you!</a>
+      </div>
+      <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.preset').forEach(function(a){var open=new URL(a.getAttribute('href'),location.href);a.href='intent://'+open.host+open.pathname+open.search+'#Intent;scheme=https;package=com.mudol.hypeboard;S.browser_fallback_url='+encodeURIComponent(open.href)+';end';});})();</script>
       <div class="badges" style="margin-top:1.25rem">
         <a class="btn play" href="https://play.google.com/store/apps/details?id=com.mudol.hypeboard&amp;hl=en&amp;referrer=utm_source%3Dmudol_site%26utm_medium%3Dguide%26utm_campaign%3Dconcert-led-sign_en" rel="noopener">Get it on Google Play</a>
       </div>

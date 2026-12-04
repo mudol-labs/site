@@ -77,6 +77,10 @@ def url(g, code):
     return f"{SITE}/{g['app']}/{filename(g, code)}"
 
 
+# 언어마다 있을 필요가 없는 키 (en.json 에 있어도 다른 언어에서 빠져도 된다).
+OPTIONAL_KEYS = {"note", "presets", "presets_title"}
+
+
 def esc(text):
     """일반 글자는 이스케이프하고 <b>만 살린다."""
     out = html.escape(text, quote=False)
@@ -101,7 +105,7 @@ def check_shape(code, data, ref):
                 errors.append(f"{path}: 객체여야 합니다")
                 return
             for k, v in r.items():
-                if k.startswith("_"):
+                if k.startswith("_") or (path == "" and k in OPTIONAL_KEYS):
                     continue
                 if k not in d:
                     errors.append(f"{path}{k}: 키가 없습니다")
@@ -124,6 +128,32 @@ def check_shape(code, data, ref):
         errors.append(f"meta_description: {len(data['meta_description'])}자 (최대 {META_MAX})")
     if errors:
         sys.exit(f"[{code}.json] 오류:\n  " + "\n  ".join(errors))
+
+
+def presets_html(g, data):
+    """선택 키 presets: 앱 안 문구로 바로 여는 App Link 버튼 (하이프보드 ko/en 파일럿).
+
+    slug 는 앱의 docs/landing-links.md 목록과 같아야 한다. 링크는 open/?preset=<slug> 이고,
+    안드로이드 크롬에서는 아래 스크립트가 intent: 주소로 바꿔 같은 사이트 안에서도 앱이 열리게 한다.
+    """
+    if not data.get("presets"):
+        return ""
+    buttons = "\n".join(
+        f'        <a class="btn ghost preset" href="open/?preset={attr(slug)}" data-preset="{attr(slug)}">{esc(label)}</a>'
+        for slug, label in data["presets"]
+    )
+    return (f'      <h3 class="presets-title">{esc(data["presets_title"])}</h3>\n'
+            f'      <div class="badges presets">\n{buttons}\n      </div>\n'
+            f'      <script>{PRESET_SCRIPT % g["package"]}</script>\n')
+
+
+PRESET_SCRIPT = (
+    "(function(){if(!/Android/i.test(navigator.userAgent))return;"
+    "document.querySelectorAll('a.preset').forEach(function(a){"
+    "var open=new URL(a.getAttribute('href'),location.href);"
+    "a.href='intent://'+open.host+open.pathname+open.search+'#Intent;scheme=https;package=%s;"
+    "S.browser_fallback_url='+encodeURIComponent(open.href)+';end';});})();"
+)
 
 
 def render(g, code, data, codes, names):
@@ -180,6 +210,7 @@ def render(g, code, data, codes, names):
         "video_id": g["video_ko"] if code == "ko" else g["video_other"],
         "app_key": g["app"], "package": g["package"], "video_title": attr(data["video_title"]),
         "note": f'\n    <p class="note step-note">{esc(data["note"])}</p>' if data.get("note") else "",
+        "presets": presets_html(g, data),
         "faq_title": esc(data["faq_title"]), "faq": "\n".join(faq_html), "back_home": esc(data["back_home"]),
     }
     out = TEMPLATE.read_text(encoding="utf-8")
