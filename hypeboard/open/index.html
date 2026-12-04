@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hypeboard</title>
+<!-- 하이프보드 App Link 착지 페이지.
+     앱이 깔려 있으면 Android 가 이 주소를 앱으로 바로 연다(assetlinks.json, autoVerify).
+     앱이 없으면 이 페이지가 열리고, 같은 프리셋 슬러그를 Play referrer(utm_content)로 넘겨
+     설치 후 첫 실행에서 같은 문구가 에디터에 채워진다. 슬러그 목록은 Hypeboard docs/landing-links.md 와 같아야 한다. -->
+<style>
+  :root { color-scheme: dark }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #14161f; color: #f3f3f6;
+         font: 16px/1.6 "Noto Sans", system-ui, -apple-system, sans-serif; text-align: center }
+  main { padding: 32px 20px; max-width: 28rem }
+  img { width: 96px; height: 96px; border-radius: 50%; margin: 0 auto 20px; display: block }
+  h1 { font-size: 1.5rem; margin: 0 0 .5rem }
+  p { color: #a3a6b8; margin: 0 0 1.5rem }
+  a.btn { display: inline-block; padding: .8rem 1.4rem; border-radius: 999px; text-decoration: none; font-weight: 600;
+          background: linear-gradient(100deg, #e64ea0, #8b5cf6 35%, #3cc8d8 65%, #ff9a4a); color: #fff }
+</style>
+</head>
+<body>
+<main>
+  <img src="../../assets/mudol-logo.png" alt="">
+  <h1 id="t">Hypeboard</h1>
+  <p id="d">Opening Google Play…</p>
+  <a class="btn" id="go" href="https://play.google.com/store/apps/details?id=com.mudol.hypeboard&amp;referrer=utm_source%3Dmudol_site%26utm_medium%3Dopen">Get it on Google Play</a>
+</main>
+<script>
+  (function () {
+    var PRESETS = ["preset_encore", "preset_love", "preset_birthday", "preset_overhere", "preset_letsgo", "preset_thanks"];
+    var preset = new URLSearchParams(location.search).get("preset");
+    var ref = "utm_source=mudol_site&utm_medium=open";
+    if (PRESETS.indexOf(preset) >= 0) ref += "&utm_content=" + preset;
+    var ko = (navigator.language || "").toLowerCase().indexOf("ko") === 0;
+    var url = "https://play.google.com/store/apps/details?id=com.mudol.hypeboard&referrer=" + encodeURIComponent(ref) + (ko ? "&hl=ko" : "");
+    var go = document.getElementById("go");
+    go.href = url;
+    if (ko) {
+      document.documentElement.lang = "ko";
+      document.getElementById("t").textContent = "하이프보드";
+      document.getElementById("d").textContent = "앱을 설치하면 고른 문구가 바로 전광판에 채워져요.";
+      go.textContent = "Google Play에서 받기";
+    } else {
+      document.getElementById("d").textContent = "Install the app and your phrase is ready on the LED board.";
+    }
+    setTimeout(function () { location.replace(url); }, 1200);
+  })();
+</script>
+</body>
+</html>
