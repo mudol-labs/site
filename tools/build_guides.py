@@ -174,6 +174,9 @@ def render(g, code, data, codes, names):
         "features": "\n".join(f"        <li><span>{esc(f)}</span></li>" for f in data["features"]),
         "cta_note": esc(data["cta_note"]),
         "play_hl": play_hl, "play_button": esc(data["play_button"]),
+        # Play Console 획득 리포트에서 가이드·언어별 설치를 나눠 보려고 referrer UTM 을 붙인다.
+        # utm_content 는 앱 안 랜딩 슬러그용이라 여기선 쓰지 않는다(docs: research/play-oct2025-tools).
+        "play_referrer": "utm_source%3Dmudol_site%26utm_medium%3Dguide%26utm_campaign%3D" + g["base"] + "_" + code,
         "video_id": g["video_ko"] if code == "ko" else g["video_other"],
         "app_key": g["app"], "package": g["package"], "video_title": attr(data["video_title"]),
         "note": f'\n    <p class="note step-note">{esc(data["note"])}</p>' if data.get("note") else "",
